@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 De uitvoer bevat een beslissing en een resultaat voor elk veld:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ De uitvoer bevat een beslissing en een resultaat voor elk veld:
 ] }
 ```
 
-De uitvoer hierboven is ingekort. `sex` ontbreekt, dus de gelijkenis is `null` en het veld wordt uit de score gelaten.
+De uitvoer hierboven is ingekort. `sex` ontbreekt, dus de gelijkenis is `null` en het veld wordt uit de score gelaten. De beslissing is `review`, hoewel de score hoog is: de records delen geen geverifieerde identificatie, dus een mens moet beslissen. `conflicts` geeft de reden: `no verified identifier is shared, so a person must decide`.
 
 ## Stap 4: een veld verwijderen
 
-Verwijder het veld `"birth_date"` uit `b.json`, zodat de JSON geldig blijft, en voer het opnieuw uit. De namen komen nog steeds overeen en de score blijft hoog, maar de beslissing verandert in `review`, wat vereist dat een mens het controleert. `conflicts` geeft de reden: `birth date not available to confirm the link`.
+Verwijder het veld `"birth_date"` uit `b.json`, zodat de JSON geldig blijft, en voer het opnieuw uit. De namen komen nog steeds overeen en de score blijft hoog. De beslissing blijft `review`, en `conflicts` geeft nog een reden: `birth date not available to confirm the link`.
 
 Deze drempels zijn niet gevalideerd.
 

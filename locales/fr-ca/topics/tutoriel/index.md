@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 La sortie contient une décision et un résultat pour chaque champ :
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ La sortie contient une décision et un résultat pour chaque champ :
 ] }
 ```
 
-La sortie ci-dessus est abrégée. `sex` est manquant ; sa similarité est donc `null` et il est exclu du score.
+La sortie ci-dessus est abrégée. `sex` est manquant ; sa similarité est donc `null` et il est exclu du score. La décision est `review`, bien que le score soit élevé : les dossiers ne partagent aucun identifiant vérifié ; une personne doit donc décider. `conflicts` en donne la raison : `no verified identifier is shared, so a person must decide`.
 
 ## Étape 4 : retirer un champ
 
-Supprimez le champ `"birth_date"` de `b.json` en gardant un JSON valide, puis relancez. Les noms concordent toujours et le score reste élevé, mais la décision devient `review`, ce qui exige qu’une personne vérifie. `conflicts` en donne la raison : `birth date not available to confirm the link`.
+Supprimez le champ `"birth_date"` de `b.json` en gardant un JSON valide, puis relancez. Les noms concordent toujours et le score reste élevé. La décision reste `review`, et `conflicts` donne une raison de plus : `birth date not available to confirm the link`.
 
 Ces seuils n’ont pas été validés.
 

@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Towe lina uamuzi na matokeo kwa kila sehemu:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Towe lina uamuzi na matokeo kwa kila sehemu:
 ] }
 ```
 
-Towe lililo juu limefupishwa. `sex` inakosekana, kwa hiyo mfanano wake ni `null` na hutengwa kwenye alama.
+Towe lililo juu limefupishwa. `sex` inakosekana, kwa hiyo mfanano wake ni `null` na hutengwa kwenye alama. Uamuzi ni `review`, ingawa alama iko juu: rekodi hazina kitambulisho kilichothibitishwa kinachofanana, kwa hiyo mtu lazima aamue. `conflicts` inatoa sababu: `no verified identifier is shared, so a person must decide`.
 
 ## Hatua ya 4: ondoa sehemu moja
 
-Futa sehemu `"birth_date"` kutoka `b.json`, ukiweka JSON halali, kisha endesha tena. Majina bado yanalingana na alama inabaki juu, lakini uamuzi unabadilika kuwa `review`, unaohitaji mtu akague. `conflicts` inatoa sababu: `birth date not available to confirm the link`.
+Futa sehemu `"birth_date"` kutoka `b.json`, ukiweka JSON halali, kisha endesha tena. Majina bado yanalingana na alama inabaki juu. Uamuzi unabaki `review`, na `conflicts` inatoa sababu moja zaidi: `birth date not available to confirm the link`.
 
 Vizingiti hivi havijathibitishwa.
 

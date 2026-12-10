@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 يتضمن الناتج قرارًا ونتيجة لكل حقل:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-الناتج أعلاه مختصر. الحقل `sex` مفقود، فقيمة تشابهه `null` ويُستبعد من الدرجة.
+الناتج أعلاه مختصر. الحقل `sex` مفقود، فقيمة تشابهه `null` ويُستبعد من الدرجة. القرار هو `review` مع أن الدرجة مرتفعة: لا يشترك السجلان في أي معرّف موثَّق، فعلى شخص أن يقرر. ويعطي الحقل `conflicts` السبب: `no verified identifier is shared, so a person must decide`.
 
 ## الخطوة 4: احذف حقلًا
 
-احذف الحقل `"birth_date"` من `b.json`، مع إبقاء JSON صالحًا، ثم شغّل الأداة مرة أخرى. تظل الأسماء متطابقة وتبقى الدرجة مرتفعة، لكن القرار يتغير إلى `review`، أي أن على شخص أن يتحقق منه. ويعطي الحقل `conflicts` السبب: `birth date not available to confirm the link`.
+احذف الحقل `"birth_date"` من `b.json`، مع إبقاء JSON صالحًا، ثم شغّل الأداة مرة أخرى. تظل الأسماء متطابقة وتبقى الدرجة مرتفعة. يبقى القرار `review`، ويعطي الحقل `conflicts` سببًا إضافيًا: `birth date not available to confirm the link`.
 
 لم يجرِ التحقق من صحة هذه العتبات.
 

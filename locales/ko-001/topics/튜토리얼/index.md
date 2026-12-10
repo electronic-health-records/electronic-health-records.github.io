@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 출력에는 결정과 각 필드의 결과가 들어 있습니다.
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-위 출력은 줄인 것입니다. `sex`가 없으므로 유사도는 `null`이고 점수에서 제외됩니다.
+위 출력은 줄인 것입니다. `sex`가 없으므로 유사도는 `null`이고 점수에서 제외됩니다. 점수는 높지만 결정은 `review`입니다. 두 기록에 공통된 검증된 식별자가 없으므로 사람이 결정해야 합니다. `conflicts`가 이유를 알려 줍니다: `no verified identifier is shared, so a person must decide`.
 
 ## 4단계: 필드 하나 제거하기
 
-`b.json`에서 `"birth_date"` 필드를 JSON이 유효하도록 유지하면서 삭제한 뒤 다시 실행하세요. 이름은 여전히 일치하고 점수도 높게 유지되지만, 결정은 `review`로 바뀌어 사람이 확인해야 합니다. `conflicts`가 이유를 알려 줍니다: `birth date not available to confirm the link`.
+`b.json`에서 `"birth_date"` 필드를 JSON이 유효하도록 유지하면서 삭제한 뒤 다시 실행하세요. 이름은 여전히 일치하고 점수도 높게 유지됩니다. 결정은 여전히 `review`이며, `conflicts`가 이유를 하나 더 알려 줍니다: `birth date not available to confirm the link`.
 
 이 임계값은 검증되지 않았습니다.
 

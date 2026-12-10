@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Mae’r allbwn yn cynnwys penderfyniad a chanlyniad ar gyfer pob maes:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Mae’r allbwn yn cynnwys penderfyniad a chanlyniad ar gyfer pob maes:
 ] }
 ```
 
-Mae’r allbwn uchod wedi’i fyrhau. Mae `sex` ar goll, felly `null` yw ei debygrwydd ac mae wedi’i eithrio o’r sgôr.
+Mae’r allbwn uchod wedi’i fyrhau. Mae `sex` ar goll, felly `null` yw ei debygrwydd ac mae wedi’i eithrio o’r sgôr. `review` yw’r penderfyniad, er bod y sgôr yn uchel: nid yw’r cofnodion yn rhannu dynodydd wedi’i wirio, felly rhaid i berson benderfynu. Mae `conflicts` yn rhoi’r rheswm: `no verified identifier is shared, so a person must decide`.
 
 ## Cam 4: dileu maes
 
-Dilëwch y maes `"birth_date"` o `b.json`, gan gadw’r JSON yn ddilys, a’i redeg eto. Mae’r enwau’n dal i baru ac mae’r sgôr yn parhau’n uchel, ond mae’r penderfyniad yn newid i `review`, sy’n gofyn i berson ei wirio. Mae `conflicts` yn rhoi’r rheswm: `birth date not available to confirm the link`.
+Dilëwch y maes `"birth_date"` o `b.json`, gan gadw’r JSON yn ddilys, a’i redeg eto. Mae’r enwau’n dal i baru ac mae’r sgôr yn parhau’n uchel. `review` yw’r penderfyniad o hyd, ac mae `conflicts` yn rhoi un rheswm arall: `birth date not available to confirm the link`.
 
 Nid yw’r trothwyon hyn wedi’u dilysu.
 

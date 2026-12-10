@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 A saída contém uma decisão e um resultado para cada campo:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ A saída contém uma decisão e um resultado para cada campo:
 ] }
 ```
 
-A saída acima está abreviada. O campo `sex` está ausente, então sua similaridade é `null` e ele é excluído da pontuação.
+A saída acima está abreviada. O campo `sex` está ausente, então sua similaridade é `null` e ele é excluído da pontuação. A decisão é `review`, embora a pontuação seja alta: os registros não compartilham nenhum identificador verificado, então uma pessoa precisa decidir. `conflicts` dá o motivo: `no verified identifier is shared, so a person must decide`.
 
 ## Passo 4: remover um campo
 
-Apague o campo `"birth_date"` de `b.json`, mantendo o JSON válido, e execute de novo. Os nomes ainda correspondem e a pontuação continua alta, mas a decisão muda para `review`, que exige que uma pessoa confira. `conflicts` dá o motivo: `birth date not available to confirm the link`.
+Apague o campo `"birth_date"` de `b.json`, mantendo o JSON válido, e execute de novo. Os nomes ainda correspondem e a pontuação continua alta. A decisão continua sendo `review`, e `conflicts` dá mais um motivo: `birth date not available to confirm the link`.
 
 Esses limiares não foram validados.
 

@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Utdata innehåller ett beslut och ett resultat för varje fält:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Utdata innehåller ett beslut och ett resultat för varje fält:
 ] }
 ```
 
-Utdatat ovan är förkortat. `sex` saknas, så dess likhet är `null` och det lämnas utanför poängen.
+Utdatat ovan är förkortat. `sex` saknas, så dess likhet är `null` och det lämnas utanför poängen. Beslutet är `review`, trots att poängen är hög: posterna delar ingen verifierad identifierare, så en människa måste avgöra. `conflicts` anger skälet: `no verified identifier is shared, so a person must decide`.
 
 ## Steg 4: ta bort ett fält
 
-Ta bort fältet `"birth_date"` ur `b.json`, så att JSON förblir giltig, och kör igen. Namnen stämmer fortfarande och poängen förblir hög, men beslutet ändras till `review`, vilket kräver att en människa kontrollerar. `conflicts` anger skälet: `birth date not available to confirm the link`.
+Ta bort fältet `"birth_date"` ur `b.json`, så att JSON förblir giltig, och kör igen. Namnen stämmer fortfarande och poängen förblir hög. Beslutet är fortfarande `review`, och `conflicts` anger ytterligare ett skäl: `birth date not available to confirm the link`.
 
 De här tröskelvärdena har inte validerats.
 

@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 آؤٹ پٹ میں ایک فیصلہ اور ہر خانے کا نتیجہ ہوتا ہے:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-اوپر کا آؤٹ پٹ مختصر کیا گیا ہے۔ `sex` غائب ہے، اس لیے اس کی مماثلت `null` ہے اور اسے اسکور سے خارج کیا جاتا ہے۔
+اوپر کا آؤٹ پٹ مختصر کیا گیا ہے۔ `sex` غائب ہے، اس لیے اس کی مماثلت `null` ہے اور اسے اسکور سے خارج کیا جاتا ہے۔ اسکور اونچا ہونے کے باوجود فیصلہ `review` ہے: دونوں ریکارڈ میں کوئی تصدیق شدہ شناخت کنندہ مشترک نہیں، اس لیے کسی شخص کو فیصلہ کرنا ہوتا ہے۔ `conflicts` وجہ بتاتا ہے: `no verified identifier is shared, so a person must decide`۔
 
 ## مرحلہ 4: ایک خانہ ہٹائیں
 
-`b.json` سے `"birth_date"` خانہ حذف کریں، JSON کو درست رکھتے ہوئے، اور دوبارہ چلائیں۔ نام اب بھی ملتے ہیں اور اسکور اونچا رہتا ہے، لیکن فیصلہ `review` ہو جاتا ہے، جس میں کسی شخص کو جانچنا ہوتا ہے۔ `conflicts` وجہ بتاتا ہے: `birth date not available to confirm the link`۔
+`b.json` سے `"birth_date"` خانہ حذف کریں، JSON کو درست رکھتے ہوئے، اور دوبارہ چلائیں۔ نام اب بھی ملتے ہیں اور اسکور اونچا رہتا ہے۔ فیصلہ اب بھی `review` ہے، اور `conflicts` ایک اور وجہ بتاتا ہے: `birth date not available to confirm the link`۔
 
 ان حدوں کی توثیق نہیں ہوئی۔
 

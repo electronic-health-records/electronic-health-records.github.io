@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Uddata indeholder en afgørelse og et resultat for hvert felt:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Uddata indeholder en afgørelse og et resultat for hvert felt:
 ] }
 ```
 
-Uddata ovenfor er forkortet. `sex` mangler, så dets lighed er `null`, og det udelades af scoren.
+Uddata ovenfor er forkortet. `sex` mangler, så dets lighed er `null`, og det udelades af scoren. Afgørelsen er `review`, selv om scoren er høj: posterne deler ingen verificeret identifikator, så et menneske skal afgøre det. `conflicts` giver begrundelsen: `no verified identifier is shared, so a person must decide`.
 
 ## Trin 4: fjern et felt
 
-Slet feltet `"birth_date"` fra `b.json`, så JSON forbliver gyldig, og kør igen. Navnene stemmer stadig overens, og scoren forbliver høj, men afgørelsen skifter til `review`, hvilket kræver, at et menneske kontrollerer det. `conflicts` giver begrundelsen: `birth date not available to confirm the link`.
+Slet feltet `"birth_date"` fra `b.json`, så JSON forbliver gyldig, og kør igen. Navnene stemmer stadig overens, og scoren forbliver høj. Afgørelsen er stadig `review`, og `conflicts` giver endnu en begrundelse: `birth date not available to confirm the link`.
 
 Disse tærskler er ikke blevet valideret.
 

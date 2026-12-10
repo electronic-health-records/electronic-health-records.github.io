@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Вывод содержит решение и результат по каждому полю:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-Вывод выше сокращён. Поле `sex` отсутствует, поэтому его сходство равно `null`, и оно исключается из оценки.
+Вывод выше сокращён. Поле `sex` отсутствует, поэтому его сходство равно `null`, и оно исключается из оценки. Решение — `review`, хотя оценка высока: у записей нет общего проверенного идентификатора, поэтому решать должен человек. `conflicts` указывает причину: `no verified identifier is shared, so a person must decide`.
 
 ## Шаг 4: уберите поле
 
-Удалите поле `"birth_date"` из `b.json`, сохранив корректный JSON, и запустите снова. Имена по-прежнему совпадают, оценка остаётся высокой, но решение меняется на `review`, то есть требуется проверка человеком. `conflicts` указывает причину: `birth date not available to confirm the link`.
+Удалите поле `"birth_date"` из `b.json`, сохранив корректный JSON, и запустите снова. Имена по-прежнему совпадают, оценка остаётся высокой. Решение остаётся `review`, а `conflicts` указывает ещё одну причину: `birth date not available to confirm the link`.
 
 Эти пороги не валидированы.
 

@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Đầu ra gồm một quyết định và một kết quả cho từng trường:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-Đầu ra ở trên đã được rút gọn. Trường `sex` bị thiếu, nên độ tương đồng của nó là `null` và nó bị loại khỏi điểm.
+Đầu ra ở trên đã được rút gọn. Trường `sex` bị thiếu, nên độ tương đồng của nó là `null` và nó bị loại khỏi điểm. Quyết định là `review`, dù điểm cao: hai hồ sơ không có chung mã định danh đã xác minh nào, nên một người phải quyết định. `conflicts` cho biết lý do: `no verified identifier is shared, so a person must decide`.
 
 ## Bước 4: bỏ một trường
 
-Xóa trường `"birth_date"` khỏi `b.json`, giữ cho JSON hợp lệ, rồi chạy lại. Tên vẫn khớp và điểm vẫn cao, nhưng quyết định đổi thành `review`, tức là cần một người kiểm tra. `conflicts` cho biết lý do: `birth date not available to confirm the link`.
+Xóa trường `"birth_date"` khỏi `b.json`, giữ cho JSON hợp lệ, rồi chạy lại. Tên vẫn khớp và điểm vẫn cao. Quyết định vẫn là `review`, và `conflicts` cho biết thêm một lý do: `birth date not available to confirm the link`.
 
 Các ngưỡng này chưa được xác nhận.
 

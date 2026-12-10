@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Die Ausgabe enthält eine Entscheidung und ein Ergebnis für jedes Feld:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Die Ausgabe enthält eine Entscheidung und ein Ergebnis für jedes Feld:
 ] }
 ```
 
-Die obige Ausgabe ist gekürzt. `sex` fehlt, daher ist seine Ähnlichkeit `null` und es wird aus der Bewertung ausgeschlossen.
+Die obige Ausgabe ist gekürzt. `sex` fehlt, daher ist seine Ähnlichkeit `null` und es wird aus der Bewertung ausgeschlossen. Die Entscheidung lautet `review`, obwohl die Bewertung hoch ist: Die Datensätze haben keine gemeinsame verifizierte Kennung, daher muss ein Mensch entscheiden. `conflicts` nennt den Grund: `no verified identifier is shared, so a person must decide`.
 
 ## Schritt 4: ein Feld entfernen
 
-Löschen Sie das Feld `"birth_date"` aus `b.json`, sodass das JSON gültig bleibt, und führen Sie den Abgleich erneut aus. Die Namen stimmen weiterhin überein und die Bewertung bleibt hoch, aber die Entscheidung wechselt zu `review`, was eine Prüfung durch einen Menschen verlangt. `conflicts` nennt den Grund: `birth date not available to confirm the link`.
+Löschen Sie das Feld `"birth_date"` aus `b.json`, sodass das JSON gültig bleibt, und führen Sie den Abgleich erneut aus. Die Namen stimmen weiterhin überein und die Bewertung bleibt hoch. Die Entscheidung lautet weiterhin `review`, und `conflicts` nennt einen weiteren Grund: `birth date not available to confirm the link`.
 
 Diese Schwellenwerte wurden nicht validiert.
 

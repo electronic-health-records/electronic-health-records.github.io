@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 The output contains a decision and a result for each field:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ The output contains a decision and a result for each field:
 ] }
 ```
 
-The output above is shortened. `sex` is missing, so its similarity is `null` and it is excluded from the score.
+The output above is shortened. `sex` is missing, so its similarity is `null` and it is excluded from the score. The decision is `review`, although the score is high: the records share no verified identifier, so a person must decide. `conflicts` gives the reason: `no verified identifier is shared, so a person must decide`.
 
 ## Step 4: remove a field
 
-Delete the `"birth_date"` field from `b.json`, keeping the JSON valid, and run it again. The names still match and the score remains high, but the decision changes to `review`, which requires a person to check it. `conflicts` gives the reason: `birth date not available to confirm the link`.
+Delete the `"birth_date"` field from `b.json`, keeping the JSON valid, and run it again. The names still match and the score remains high. The decision is still `review`, and `conflicts` gives one more reason: `birth date not available to confirm the link`.
 
 These thresholds have not been validated.
 

@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 输出包含一个决定和每个字段的结果：
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-以上输出已缩短。`sex` 缺失，因此相似度为 `null`，不计入得分。
+以上输出已缩短。`sex` 缺失，因此相似度为 `null`，不计入得分。 尽管得分较高，决定仍为 `review`：两条记录没有共同的已验证标识符，因此必须由人来决定。`conflicts` 给出了原因：`no verified identifier is shared, so a person must decide`。
 
 ## 第 4 步：删除一个字段
 
-从 `b.json` 中删除 `"birth_date"` 字段，保持 JSON 有效，然后再次运行。姓名仍然匹配，得分仍然较高，但决定变为 `review`，需要人工检查。`conflicts` 给出了原因：`birth date not available to confirm the link`。
+从 `b.json` 中删除 `"birth_date"` 字段，保持 JSON 有效，然后再次运行。姓名仍然匹配，得分仍然较高。决定仍为 `review`，`conflicts` 又给出一个原因：`birth date not available to confirm the link`。
 
 这些阈值尚未经过验证。
 

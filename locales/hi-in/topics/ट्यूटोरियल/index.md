@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 आउटपुट में एक निर्णय और हर फ़ील्ड का परिणाम होता है:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-ऊपर का आउटपुट संक्षिप्त किया गया है। `sex` अनुपस्थित है, इसलिए उसकी समानता `null` है और उसे स्कोर से बाहर रखा गया है।
+ऊपर का आउटपुट संक्षिप्त किया गया है। `sex` अनुपस्थित है, इसलिए उसकी समानता `null` है और उसे स्कोर से बाहर रखा गया है। स्कोर ऊँचा होने पर भी निर्णय `review` है: दोनों रिकॉर्ड में कोई सत्यापित पहचानकर्ता साझा नहीं है, इसलिए किसी व्यक्ति को निर्णय लेना होता है। `conflicts` कारण बताता है: `no verified identifier is shared, so a person must decide`।
 
 ## चरण 4: एक फ़ील्ड हटाएँ
 
-`b.json` से `"birth_date"` फ़ील्ड हटाएँ, JSON को मान्य रखते हुए, और इसे फिर से चलाएँ। नाम अब भी मेल खाते हैं और स्कोर ऊँचा रहता है, लेकिन निर्णय बदलकर `review` हो जाता है, जिसके लिए किसी व्यक्ति को जाँच करनी होती है। `conflicts` कारण बताता है: `birth date not available to confirm the link`।
+`b.json` से `"birth_date"` फ़ील्ड हटाएँ, JSON को मान्य रखते हुए, और इसे फिर से चलाएँ। नाम अब भी मेल खाते हैं और स्कोर ऊँचा रहता है। निर्णय अब भी `review` है, और `conflicts` एक और कारण बताता है: `birth date not available to confirm the link`।
 
 इन सीमाओं को मान्य नहीं किया गया है।
 

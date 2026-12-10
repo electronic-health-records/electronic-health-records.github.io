@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 出力には、判定と各フィールドの結果が含まれます。
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ cargo run -- a.json b.json
 ] }
 ```
 
-上の出力は短縮してあります。`sex` は欠けているため、類似度は `null` となり、スコアから除外されます。
+上の出力は短縮してあります。`sex` は欠けているため、類似度は `null` となり、スコアから除外されます。 スコアは高いものの、判定は `review` です。2 つの記録には共通する検証済みの識別子がないため、人が判断する必要があります。`conflicts` が理由を示します: `no verified identifier is shared, so a person must decide`。
 
 ## ステップ 4: フィールドを 1 つ取り除く
 
-`b.json` から `"birth_date"` フィールドを、JSON が正しいまま削除して、もう一度実行します。名前は一致し、スコアも高いままですが、判定は `review` に変わり、人による確認が必要になります。`conflicts` が理由を示します: `birth date not available to confirm the link`。
+`b.json` から `"birth_date"` フィールドを、JSON が正しいまま削除して、もう一度実行します。名前は一致し、スコアも高いままです。判定は `review` のままで、`conflicts` にもう 1 つ理由が加わります: `birth date not available to confirm the link`。
 
 これらのしきい値は検証されていません。
 

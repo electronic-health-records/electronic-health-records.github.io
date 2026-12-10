@@ -34,7 +34,7 @@ cargo run -- a.json b.json
 Keluarannya berisi keputusan dan hasil untuk setiap bidang:
 
 ```json
-{ "score": 0.98, "decision": "auto_link", "fields": [
+{ "score": 0.98, "decision": "review", "fields": [
   { "field": "family_name", "similarity": 1.0, "note": "similarity 1.00" },
   { "field": "given_name", "similarity": 0.93, "note": "similarity 0.93" },
   { "field": "birth_date", "similarity": 1.0, "note": "similarity 1.00" },
@@ -42,11 +42,11 @@ Keluarannya berisi keputusan dan hasil untuk setiap bidang:
 ] }
 ```
 
-Keluaran di atas dipersingkat. `sex` hilang, sehingga kemiripannya `null` dan dikecualikan dari skor.
+Keluaran di atas dipersingkat. `sex` hilang, sehingga kemiripannya `null` dan dikecualikan dari skor. Keputusannya `review`, meskipun skornya tinggi: kedua rekaman tidak memiliki pengenal terverifikasi yang sama, sehingga manusia harus memutuskan. `conflicts` memberi alasannya: `no verified identifier is shared, so a person must decide`.
 
 ## Langkah 4: hapus satu bidang
 
-Hapus bidang `"birth_date"` dari `b.json`, dengan menjaga JSON tetap valid, lalu jalankan lagi. Nama masih cocok dan skor tetap tinggi, tetapi keputusannya berubah menjadi `review`, yang memerlukan pemeriksaan oleh manusia. `conflicts` memberi alasannya: `birth date not available to confirm the link`.
+Hapus bidang `"birth_date"` dari `b.json`, dengan menjaga JSON tetap valid, lalu jalankan lagi. Nama masih cocok dan skor tetap tinggi. Keputusannya tetap `review`, dan `conflicts` memberi satu alasan lagi: `birth date not available to confirm the link`.
 
 Ambang batas ini belum divalidasi.
 
