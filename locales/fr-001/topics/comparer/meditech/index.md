@@ -24,4 +24,4 @@ Les soins aigus et les petits hôpitaux ou hôpitaux ruraux sont son implantatio
 
 Les petits sites peuvent avoir besoin d’une option hébergée ; le déploiement minimal devrait donc être documenté. Tout résumé généré nécessiterait des liens vers les sources et la validation d’un clinicien.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Toutes les comparaisons](@/comparer/)

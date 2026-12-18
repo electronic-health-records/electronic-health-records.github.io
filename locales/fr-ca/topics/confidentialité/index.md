@@ -8,8 +8,8 @@ Ce site conserve deux réglages dans le stockage local de votre navigateur, et s
 
 | Clé | Ce qu’elle contient | Exemple |
 |---|---|---|
-| `epr-theme` | Le thème de couleur que vous avez choisi, ou `system` pour suivre le réglage clair ou sombre de votre appareil | `dark` |
-| `epr-text-size` | La taille de texte que vous avez choisie | `large` |
+| `ehr-theme` | Le thème de couleur que vous avez choisi, ou `system` pour suivre le réglage clair ou sombre de votre appareil | `dark` |
+| `ehr-text-size` | La taille de texte que vous avez choisie | `large` |
 
 Chaque valeur est un mot tiré d’une courte liste. Elle désigne un réglage, pas une personne : elle ne contient ni nom, ni compte, ni adresse, ni identifiant, ni trace des pages que vous lisez. Une première visite ne stocke rien tant que vous ne modifiez pas un réglage.
 

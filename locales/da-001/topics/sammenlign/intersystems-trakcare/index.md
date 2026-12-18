@@ -24,4 +24,4 @@ Akut og ambulant behandling er kernen. Brug i psykiatrien rapporteres i Skotland
 
 De rapporterede vanskeligheder ved ibrugtagningen drejede sig om datakvalitet og rapportering af ventetider, så migreringsdata bør testes tidligt. Udrulningen board for board i Skotland er en model for trinvis indførelse efter miljø.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Alle sammenligninger](@/sammenlign/)

@@ -24,4 +24,4 @@ Psykiatrin är kärnmarknaden, med Mental Health Act som drivkraft för designen
 
 Rättslig status bör vara en daterad post med sin grund. Utskrivning från ett team bör inte avsluta vårdförloppet. En enda journal med flera profiler ligger nära det här projektets plan.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Alla jämförelser](@/jämför/)

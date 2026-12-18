@@ -24,4 +24,4 @@ Huduma ya papo hapo na ya wagonjwa wa nje ndilo soko kuu. Matumizi ya jamii yame
 
 Upana unaolingana ungechukua miaka, kwa hiyo mpangilio wa kazi katika vipimo unabaki. Modeli yoyote ya kusaidia maamuzi ingehitaji uthibitishaji wa ndani, na ujumbe wa kiotomatiki unapaswa kuwekewa mipaka.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Ulinganisho wote](@/linganisha/)

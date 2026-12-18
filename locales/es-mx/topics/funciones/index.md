@@ -55,7 +55,7 @@ Cada uno de estos elementos tiene una especificación o una página de investiga
 - Vías asistenciales diseñadas y rediseñadas por clínicos
 - Perfiles de entorno para atención aguda, comunitaria y de salud mental, y vistas por especialidad
 - Diseños para celular de el registro
-- Un entorno de formación y una [superposición de formación](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Un entorno de formación y una [superposición de formación](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Importación masiva y exportación masiva FHIR
 - Copia de seguridad y restauración
 

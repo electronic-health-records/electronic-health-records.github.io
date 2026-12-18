@@ -15,16 +15,16 @@
 - **تُدوَّن المخاطر السريرية في سجل المخاطر.** ولا يجوز قبول خطر أو إغلاقه إلا لمسؤول السلامة السريرية.
 - **تصميم دولي.** تُحفظ القواعد الوطنية في حزم، لا في النواة.
 
-يُنجز جزء كبير من العمل بواسطة وكلاء برمجة بالذكاء الاصطناعي. و[بيان الذكاء الاصطناعي](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) و[تعليمات الوكلاء](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) عامة.
+يُنجز جزء كبير من العمل بواسطة وكلاء برمجة بالذكاء الاصطناعي. و[بيان الذكاء الاصطناعي](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) و[تعليمات الوكلاء](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) عامة.
 
 ## كيفية المساهمة
 
 يحتاج المشروع إلى أطباء، وإلى مسؤول سلامة سريرية، وإلى مراجعين لأعماله في الخصوصية والتحكم في الوصول.
 
-- ابدأ بـ[الأسئلة المفتوحة](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- اقرأ [كيفية المساهمة](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- افتح [مسألة](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- ابدأ بـ[الأسئلة المفتوحة](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- اقرأ [كيفية المساهمة](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- افتح [مسألة](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## الترخيص
 
-متاح بموجب أي واحد من MIT أو Apache-2.0 أو BSD-3-Clause أو GPL-2.0-only أو GPL-3.0-only، حسب اختيارك. راجع [الترخيص](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+متاح بموجب أي واحد من MIT أو Apache-2.0 أو BSD-3-Clause أو GPL-2.0-only أو GPL-3.0-only، حسب اختيارك. راجع [الترخيص](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

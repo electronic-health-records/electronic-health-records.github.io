@@ -24,4 +24,4 @@ Acute klinische zorg en de stroom op de spoedeisende hulp zijn de aangetoonde st
 
 Apart aangeschafte modules zijn een mogelijke route naar adoptie. Het ontwerp van verwijzingen met gesloten lus zou ook voor uitslagen kunnen gelden, en een evaluatie moet vroeg worden gepland.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Alle vergelijkingen](@/vergelijken/)

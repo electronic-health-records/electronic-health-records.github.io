@@ -8,8 +8,8 @@ Este site guarda duas configurações no armazenamento local do seu navegador, e
 
 | Chave | O que contém | Exemplo |
 |---|---|---|
-| `epr-theme` | O tema de cores que você escolheu, ou `system` para seguir a configuração clara ou escura do seu dispositivo | `dark` |
-| `epr-text-size` | O tamanho de texto que você escolheu | `large` |
+| `ehr-theme` | O tema de cores que você escolheu, ou `system` para seguir a configuração clara ou escura do seu dispositivo | `dark` |
+| `ehr-text-size` | O tamanho de texto que você escolheu | `large` |
 
 Cada valor é uma palavra de uma lista curta. Ele nomeia uma configuração, não uma pessoa: não contém nome, conta, endereço, identificador nem registo das páginas que você lê. Uma primeira visita não guarda nada até você mudar uma configuração.
 

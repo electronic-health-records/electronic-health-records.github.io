@@ -24,4 +24,4 @@ Akut slutenvård och flödet på akuten är de belagda styrkorna. Journaler för
 
 Moduler som köps separat är en möjlig väg till införande. Utformningen av remisser med sluten loop skulle också kunna gälla svar, och en utvärdering bör planeras tidigt.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Alla jämförelser](@/jämför/)

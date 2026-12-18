@@ -24,4 +24,4 @@ TrakCare को बोस्टन स्थित निजी स्वाम�
 
 गो-लाइव की बताई गई कठिनाइयाँ डेटा गुणवत्ता और प्रतीक्षा समय की रिपोर्टिंग पर केंद्रित थीं, इसलिए माइग्रेशन डेटा का परीक्षण जल्दी होना चाहिए। स्कॉटलैंड में बोर्ड-दर-बोर्ड रोलआउट स्थिति के अनुसार चरणबद्ध करने का एक मॉडल है।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [सभी तुलनाएँ](@/तुलना/)

@@ -15,16 +15,16 @@
 - **ক্লিনিক্যাল ঝুঁকি যায় ঝুঁকির লগে।** শুধু ক্লিনিক্যাল সুরক্ষা কর্মকর্তা একটি ঝুঁকি গ্রহণ বা বন্ধ করতে পারেন।
 - **আন্তর্জাতিক নকশা।** জাতীয় নিয়ম মূল অংশে নয়, প্যাকে রাখা হয়।
 
-কাজের বড় অংশ AI কোডিং এজেন্ট দিয়ে করা হয়। [AI বিবৃতি](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) ও [এজেন্টের নির্দেশনা](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) প্রকাশ্য।
+কাজের বড় অংশ AI কোডিং এজেন্ট দিয়ে করা হয়। [AI বিবৃতি](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) ও [এজেন্টের নির্দেশনা](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) প্রকাশ্য।
 
 ## কীভাবে অবদান রাখবেন
 
 প্রকল্পের ক্লিনিশিয়ান, একজন ক্লিনিক্যাল সুরক্ষা কর্মকর্তা এবং গোপনীয়তা ও প্রবেশের কাজের জন্য পর্যালোচক দরকার।
 
-- [খোলা প্রশ্ন](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md) দিয়ে শুরু করুন।
-- [কীভাবে অবদান রাখবেন](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md) পড়ুন।
-- একটি [ইস্যু](https://github.com/electronic-patient-record/electronic-patient-record/issues) খুলুন।
+- [খোলা প্রশ্ন](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md) দিয়ে শুরু করুন।
+- [কীভাবে অবদান রাখবেন](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md) পড়ুন।
+- একটি [ইস্যু](https://github.com/electronic-health-records/electronic-health-records/issues) খুলুন।
 
 ## লাইসেন্স
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only বা GPL-3.0-only-এর যেকোনো একটির অধীনে, আপনার পছন্দে পাওয়া যায়। [লাইসেন্স](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md) দেখুন।
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only বা GPL-3.0-only-এর যেকোনো একটির অধীনে, আপনার পছন্দে পাওয়া যায়। [লাইসেন্স](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md) দেখুন।

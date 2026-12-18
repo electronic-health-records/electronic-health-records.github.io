@@ -24,4 +24,4 @@
 
 الوحدات التي تُشترى منفصلة طريق محتمل للاعتماد. ويمكن أيضًا تطبيق تصميم الإحالة بحلقة مغلقة على النتائج، وينبغي التخطيط مبكرًا للتقييم.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [كل المقارنات](@/المقارنة/)

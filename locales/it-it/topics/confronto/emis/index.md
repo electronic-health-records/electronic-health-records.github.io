@@ -24,4 +24,4 @@ Le cure primarie sono il suo mercato principale. L’assistenza territoriale è 
 
 Sono stati segnalati disservizi nel 2024 e nel 2026, quindi andrebbe specificata una modalità degradata, con accesso in sola lettura e un ripiego su carta. Le lettere non consegnate dovrebbero essere segnalate e l’accordo alla base di ogni condivisione registrato.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Tutti i confronti](@/confronto/)

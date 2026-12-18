@@ -1,5 +1,5 @@
 {
-	"brand": "Elektronisch patiëntendossier",
+	"brand": "Elektronisch gezondheidsdossier",
 	"notice": "Software vóór de release. Niet voor klinisch gebruik. Voer geen echte patiëntgegevens in.",
 	"machineNotice": "Deze vertaling is door een machine geschreven en nog niet nagekeken door een Nederlandstalige. De Engelse versie is leidend.",
 	"skip": "Naar de inhoud",
@@ -41,7 +41,7 @@
 		"source": "Broncode op GitHub",
 		"licence": "Licentie",
 		"privacy": "Privacy",
-		"independent": "Onafhankelijk project. Het is niet verbonden aan of goedgekeurd door de NHS, een overheid of een leverancier van elektronische patiëntendossiers. Niet voor klinisch gebruik."
+		"independent": "Onafhankelijk project. Het is niet verbonden aan of goedgekeurd door de NHS, een overheid of een leverancier van elektronische gezondheidsdossiers. Niet voor klinisch gebruik."
 	},
 	"search": {
 		"empty": "Gebruik de zoekknop in de koptekst.",

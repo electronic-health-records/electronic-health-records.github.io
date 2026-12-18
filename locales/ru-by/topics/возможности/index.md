@@ -55,7 +55,7 @@ SvelteKit с серверной частью для клиентской: бра
 - Маршруты помощи, проектируемые и перепроектируемые клиницистами
 - Профили условий для неотложной, общинной и психиатрической помощи и представления по специальностям
 - Мобильные макеты карты
-- Среда обучения и [обучающий слой](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Среда обучения и [обучающий слой](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Массовый импорт и массовый экспорт FHIR
 - Резервное копирование и восстановление
 

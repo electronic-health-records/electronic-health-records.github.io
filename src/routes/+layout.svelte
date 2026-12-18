@@ -48,8 +48,8 @@
 	// only when the choice changes. The text-size picker would also write its default on first load, so it is given
 	// no key: the stored size is read here, and kept only when the visitor changes it (its first `onChange` is the
 	// size it applied on load).
-	const THEME_KEY = 'epr-theme';
-	const TEXT_SIZE_KEY = 'epr-text-size';
+	const THEME_KEY = 'ehr-theme';
+	const TEXT_SIZE_KEY = 'ehr-text-size';
 	function readTextSize(): string {
 		try {
 			return localStorage.getItem(TEXT_SIZE_KEY) ?? '';

@@ -1,12 +1,12 @@
 # Compare
 
-How this project differs from other electronic patient records, including where they are more advanced.
+How this project differs from other electronic health records, including where they are more advanced.
 
 Established systems are in clinical use, and this project is a scaffold. This page compares approaches, not quality, and does not rank any system. Organisations that need a record for patient care today should use an established system.
 
 ## Summary
 
-| | This project | Commercial EPRs (typical) | Open-source EPRs (varies) |
+| | This project | Commercial EHRs (typical) | Open-source EHRs (varies) |
 |---|---|---|---|
 | In clinical use | **No** | Yes, at scale | Many are |
 | Certified or assured | **No** | Usually, where required | Some are |
@@ -21,7 +21,7 @@ The commercial column is a generalisation from public sources. Read it as typica
 
 ## Where established systems are ahead
 
-As of the project's own [benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) of twelve open-source systems (30 October 2026), other systems are substantially ahead on functionality. OpenEMR is certified in the US, OpenMRS is a long-established platform, and Medplum has its own certifications. Those systems also had operational strengths that this project was missing, such as published performance numbers. The benchmark names each gap.
+As of the project's own [benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) of twelve open-source systems (30 October 2026), other systems are substantially ahead on functionality. OpenEMR is certified in the US, OpenMRS is a long-established platform, and Medplum has its own certifications. Those systems also had operational strengths that this project was missing, such as published performance numbers. The benchmark names each gap.
 
 ## Engineering practices
 

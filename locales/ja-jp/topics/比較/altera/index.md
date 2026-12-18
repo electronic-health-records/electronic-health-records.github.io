@@ -24,4 +24,4 @@ NHS トラストでの Sunrise の中核は急性期ケアです。TouchWorks �
 
 同等の幅を持つには、ベンダーでも数十年かかっています。そのため範囲は狭く保つべきです。AI が下書きしたノートは臨床リスクを伴う機能として扱い、ハザードログへの記載と、独自の来歴状態を設けるべきです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [すべての比較](@/比較/)

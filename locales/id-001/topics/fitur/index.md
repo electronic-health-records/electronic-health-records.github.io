@@ -55,7 +55,7 @@ Masing-masing dari ini memiliki spesifikasi atau halaman riset, dan belum ada ko
 - Alur perawatan yang dirancang dan dirancang ulang oleh klinisi
 - Profil lingkungan untuk perawatan akut, komunitas, dan kesehatan jiwa, serta tampilan menurut spesialisasi
 - Tata letak seluler untuk rekam medis
-- Lingkungan pelatihan dan [lapisan pelatihan](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Lingkungan pelatihan dan [lapisan pelatihan](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Impor massal dan ekspor massal FHIR
 - Pencadangan dan pemulihan
 

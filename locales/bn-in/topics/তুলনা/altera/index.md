@@ -24,4 +24,4 @@ NHS ট্রাস্টে Sunrise-এর মূল হলো তীব্র 
 
 তুলনীয় বিস্তার অর্জনে সরবরাহকারীদের কয়েক দশক লেগেছে, তাই পরিসর সংকীর্ণ রাখা উচিত। AI-খসড়া করা নোটকে ক্লিনিক্যাল-ঝুঁকির বৈশিষ্ট্য হিসেবে দেখা উচিত, ঝুঁকির লগের এন্ট্রি ও আলাদা উৎস-অবস্থাসহ।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [সব তুলনা](@/তুলনা/)

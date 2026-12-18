@@ -1,12 +1,12 @@
 # Jämför
 
-Hur det här projektet skiljer sig från andra elektroniska patientjournaler, också där de ligger längre fram.
+Hur det här projektet skiljer sig från andra elektroniska hälsojournaler, också där de ligger längre fram.
 
 Etablerade system är i klinisk användning, och det här projektet är en stomme. Den här sidan jämför tillvägagångssätt, inte kvalitet, och rangordnar inget system. Organisationer som behöver en journal för patientvård i dag bör använda ett etablerat system.
 
 ## Sammanfattning
 
-| | Det här projektet | Kommersiella EPJ (typiskt) | EPJ med öppen källkod (varierar) |
+| | Det här projektet | Kommersiella EHR (typiskt) | EHR med öppen källkod (varierar) |
 |---|---|---|---|
 | I klinisk användning | **Nej** | Ja, i stor skala | Många är det |
 | Certifierat eller kvalitetssäkrat | **Nej** | Oftast, där det krävs | Vissa |
@@ -21,7 +21,7 @@ Den kommersiella kolumnen är en generalisering utifrån offentliga källor. Lä
 
 ## Där etablerade system ligger före
 
-Enligt projektets egen [jämförelse](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) av tolv system med öppen källkod (30 oktober 2026) ligger andra system betydligt före i funktionalitet. OpenEMR är certifierat i USA, OpenMRS är en sedan länge etablerad plattform och Medplum har egna certifieringar. De systemen hade också driftmässiga styrkor som det här projektet saknade, till exempel publicerade prestandasiffror. Jämförelsen pekar ut varje lucka.
+Enligt projektets egen [jämförelse](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) av tolv system med öppen källkod (30 oktober 2026) ligger andra system betydligt före i funktionalitet. OpenEMR är certifierat i USA, OpenMRS är en sedan länge etablerad plattform och Medplum har egna certifieringar. De systemen hade också driftmässiga styrkor som det här projektet saknade, till exempel publicerade prestandasiffror. Jämförelsen pekar ut varje lucka.
 
 ## Ingenjörspraxis
 

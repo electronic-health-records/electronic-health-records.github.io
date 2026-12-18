@@ -7,8 +7,8 @@ Các bước dùng dữ liệu mẫu. Đừng dùng dữ liệu bệnh nhân th�
 ## Bước 1: lấy mã
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Bước 2: tạo hai hồ sơ
@@ -58,7 +58,7 @@ cargo test
 
 ## Bước 6: các bước tiếp theo
 
-- **Giao diện cho bác sĩ lâm sàng:** trong `electronic-patient-record-ui-with-svelte`, chạy `pnpm install` rồi `pnpm dev`. Cần Node 26 và pnpm, cùng API cho dữ liệu trực tiếp.
-- **API:** nó bắt buộc đăng nhập, nên cần một nhà cung cấp danh tính. [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) có các lệnh, và [Keycloak cho phát triển](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) có phần còn lại.
-- **Đặc tả:** bắt đầu từ [mục lục](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Giao diện cho bác sĩ lâm sàng:** trong `electronic-health-record-ui-with-svelte`, chạy `pnpm install` rồi `pnpm dev`. Cần Node 26 và pnpm, cùng API cho dữ liệu trực tiếp.
+- **API:** nó bắt buộc đăng nhập, nên cần một nhà cung cấp danh tính. [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) có các lệnh, và [Keycloak cho phát triển](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) có phần còn lại.
+- **Đặc tả:** bắt đầu từ [mục lục](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Đóng góp:** xem [giới thiệu](@/giới-thiệu/).

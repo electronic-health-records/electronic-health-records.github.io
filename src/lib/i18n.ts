@@ -1,6 +1,6 @@
 // UI chrome by locale. Page content lives in locales/<code>/ as Markdown.
 const en = {
-	brand: 'Electronic Patient Record',
+	brand: 'Electronic Health Record',
 	notice: 'Pre-release software. Not for clinical use. Do not enter real patient data.',
 	machineNotice: '',
 	skip: 'Skip to content',
@@ -38,7 +38,7 @@ const en = {
 		source: 'Source on GitHub',
 		licence: 'Licence',
 		privacy: 'Privacy',
-		independent: 'Independent project. Not affiliated with or endorsed by the NHS, any government or any EPR supplier. Not for clinical use.'
+		independent: 'Independent project. Not affiliated with or endorsed by the NHS, any government or any EHR supplier. Not for clinical use.'
 	},
 	search: {
 		empty: 'Use the search button in the header.',
@@ -52,7 +52,7 @@ const en = {
 type Ui = typeof en;
 
 const cy: Ui = {
-	brand: 'Cofnod Cleifion Electronig',
+	brand: 'Cofnod Iechyd Electronig',
 	notice: 'Meddalwedd cyn-ryddhau. Nid at ddefnydd clinigol. Peidiwch â rhoi data cleifion go iawn.',
 	machineNotice: 'Peiriant a ysgrifennodd y cyfieithiad hwn, ac nid oes siaradwr Cymraeg wedi’i adolygu. Y fersiwn Saesneg sy’n cyfrif.',
 	skip: 'Neidio i’r cynnwys',
@@ -90,7 +90,7 @@ const cy: Ui = {
 		source: 'Y cod ar GitHub',
 		licence: 'Trwydded',
 		privacy: 'Preifatrwydd',
-		independent: 'Prosiect annibynnol. Nid yw’n gysylltiedig â’r GIG, unrhyw lywodraeth nac unrhyw gyflenwr EPR, ac nid oes yr un ohonynt yn ei gymeradwyo. Nid at ddefnydd clinigol.'
+		independent: 'Prosiect annibynnol. Nid yw’n gysylltiedig â’r GIG, unrhyw lywodraeth nac unrhyw gyflenwr EHR, ac nid oes yr un ohonynt yn ei gymeradwyo. Nid at ddefnydd clinigol.'
 	},
 	search: {
 		empty: 'Defnyddiwch y botwm chwilio yn y pennyn.',
@@ -102,7 +102,7 @@ const cy: Ui = {
 };
 
 const zh: Ui = {
-	brand: '电子病历',
+	brand: '电子健康记录',
 	notice: '预发布软件。不得用于临床。请勿输入真实患者数据。',
 	machineNotice: '本译文由机器撰写，尚未经中文使用者审校。以英文版为准。',
 	skip: '跳到正文',
@@ -140,7 +140,7 @@ const zh: Ui = {
 		source: 'GitHub 上的源代码',
 		licence: '许可证',
 		privacy: '隐私',
-		independent: '独立项目。与 NHS、任何政府或任何电子病历供应商均无关联，也未获其认可。不得用于临床。'
+		independent: '独立项目。与 NHS、任何政府或任何电子健康记录供应商均无关联，也未获其认可。不得用于临床。'
 	},
 	search: {
 		empty: '请使用页眉中的搜索按钮。',
@@ -152,7 +152,7 @@ const zh: Ui = {
 };
 
 const ar: Ui = {
-	brand: 'سجل المريض الإلكتروني',
+	brand: 'السجل الصحي الإلكتروني',
 	notice: 'برنامج قبل الإصدار. ليس للاستخدام السريري. لا تُدخل بيانات مرضى حقيقية.',
 	machineNotice: 'كتبت آلة هذه الترجمة، ولم يراجعها متحدث بالعربية. والنسخة الإنجليزية هي المعتمدة.',
 	skip: 'انتقل إلى المحتوى',
@@ -190,7 +190,7 @@ const ar: Ui = {
 		source: 'المصدر على GitHub',
 		licence: 'الترخيص',
 		privacy: 'الخصوصية',
-		independent: 'مشروع مستقل. لا ينتسب إلى NHS أو أي حكومة أو أي مورّد لسجلات المرضى الإلكترونية، ولا يحظى بتأييد أي منها. ليس للاستخدام السريري.'
+		independent: 'مشروع مستقل. لا ينتسب إلى NHS أو أي حكومة أو أي مورّد للسجلات الصحية الإلكترونية، ولا يحظى بتأييد أي منها. ليس للاستخدام السريري.'
 	},
 	search: {
 		empty: 'استخدم زر البحث في رأس الصفحة.',
@@ -202,7 +202,7 @@ const ar: Ui = {
 };
 
 const hi: Ui = {
-	brand: 'इलेक्ट्रॉनिक रोगी रिकॉर्ड',
+	brand: 'इलेक्ट्रॉनिक स्वास्थ्य रिकॉर्ड',
 	notice: 'रिलीज़-पूर्व सॉफ़्टवेयर। नैदानिक उपयोग के लिए नहीं। वास्तविक रोगी डेटा दर्ज न करें।',
 	machineNotice: 'यह अनुवाद मशीन ने लिखा है और किसी हिन्दी वक्ता ने इसकी समीक्षा नहीं की है। अंग्रेज़ी संस्करण ही मान्य है।',
 	skip: 'सामग्री पर जाएँ',
@@ -240,7 +240,7 @@ const hi: Ui = {
 		source: 'GitHub पर स्रोत',
 		licence: 'लाइसेंस',
 		privacy: 'गोपनीयता',
-		independent: 'स्वतंत्र परियोजना। NHS, किसी सरकार या किसी EPR आपूर्तिकर्ता से संबद्ध या उनके द्वारा समर्थित नहीं। नैदानिक उपयोग के लिए नहीं।'
+		independent: 'स्वतंत्र परियोजना। NHS, किसी सरकार या किसी EHR आपूर्तिकर्ता से संबद्ध या उनके द्वारा समर्थित नहीं। नैदानिक उपयोग के लिए नहीं।'
 	},
 	search: {
 		empty: 'हेडर में खोज बटन का उपयोग करें।',

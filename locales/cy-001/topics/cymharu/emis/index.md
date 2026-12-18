@@ -24,4 +24,4 @@ Gofal sylfaenol yw ei brif farchnad. Mae cymuned yn gynnyrch a enwir. Ni chanfuw
 
 Adroddwyd am doriadau yn 2024 a 2026, felly dylid nodi modd diraddiedig, gyda mynediad darllen yn unig a phapur wrth gefn. Dylid nodi llythyrau na chyrhaeddodd, a chofnodi’r cytundeb y tu ôl i bob rhannu.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Pob cymhariaeth](@/cymharu/)

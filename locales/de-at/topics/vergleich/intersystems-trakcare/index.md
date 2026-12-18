@@ -24,4 +24,4 @@ Die Akut- und die ambulante Versorgung sind der Kern. Ein Einsatz in der psychis
 
 Die gemeldeten Schwierigkeiten beim Produktivstart betrafen Datenqualität und die Berichte zu Wartezeiten, daher sollten Migrationsdaten früh getestet werden. Die Einführung Board für Board in Schottland ist ein Modell für ein Vorgehen in Stufen je Einrichtungsart.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Alle Vergleiche](@/vergleich/)

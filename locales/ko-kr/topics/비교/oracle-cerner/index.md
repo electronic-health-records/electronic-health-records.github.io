@@ -24,4 +24,4 @@ Oracle은 1979년에 설립된 Cerner를 인수했고 2022년 6월에 완료되�
 
 미국 감사관은 2022년에 라우팅 결함으로 오더가 감시되지 않는 대기열에 남았다고 보고했습니다. 따라서 이 프로젝트는 소유자가 없는 대상으로 보낸 오더를 테스트하고, 가동 중단 시의 동작을 일찍 정의해야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [모든 비교](@/비교/)

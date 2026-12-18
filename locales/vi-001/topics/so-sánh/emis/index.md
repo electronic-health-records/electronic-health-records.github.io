@@ -24,4 +24,4 @@ Chăm sóc ban đầu là thị trường cốt lõi. Chăm sóc cộng đồng 
 
 Sự cố ngừng hoạt động được báo cáo năm 2024 và 2026, nên cần đặc tả một chế độ suy giảm, với quyền chỉ đọc và phương án dự phòng bằng giấy. Thư không giao được nên được đánh dấu, và thỏa thuận đằng sau mỗi lần chia sẻ cần được ghi lại.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Tất cả các so sánh](@/so-sánh/)

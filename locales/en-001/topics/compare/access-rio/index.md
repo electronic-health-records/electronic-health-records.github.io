@@ -24,4 +24,4 @@ Mental health is its core market, with the Mental Health Act as a design driver.
 
 Legal status should be a dated record with its authority. Discharge from one team should not close the pathway. A single record with several profiles is close to this project’s plan.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [All comparisons](@/compare/)

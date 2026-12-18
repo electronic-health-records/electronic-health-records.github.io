@@ -2,7 +2,7 @@
 
 تعمیر کی صورتِ حال، جائزے کی صورتِ حال اور منصوبے کے اعداد۔
 
-5 نومبر 2026 کی ایک جھلک۔ تازہ ترین ورژن تیار کردہ [نفاذ کی صورتِ حال](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) ہے، اور [تبدیلیوں کا لاگ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) بتاتا ہے کہ ہر تبدیلی نے کیا نہیں کیا یا کیا پرکھا نہیں۔
+5 نومبر 2026 کی ایک جھلک۔ تازہ ترین ورژن تیار کردہ [نفاذ کی صورتِ حال](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) ہے، اور [تبدیلیوں کا لاگ](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) بتاتا ہے کہ ہر تبدیلی نے کیا نہیں کیا یا کیا پرکھا نہیں۔
 
 ## خلاصہ
 
@@ -14,7 +14,7 @@
 - کرداروں اور اجازتوں کے جدول پہلا مسودہ ہیں اور ان کا طبی جائزہ نہیں ہوا۔
 - کسی معالج، وکیل یا ڈیٹا تحفظ افسر نے تفصیلات کا جائزہ نہیں لیا۔
 - تراجم بولنے والے کے جائزے تک مشین کے لکھے ہوئے ہیں۔
-- [خطرات کا لاگ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) عوامی ہے۔
+- [خطرات کا لاگ](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) عوامی ہے۔
 
 ## اعداد
 

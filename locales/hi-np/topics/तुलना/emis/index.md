@@ -24,4 +24,4 @@ EMIS, EMIS Web, EMIS-X और Patient Access ऐप बनाता है। �
 
 2024 और 2026 में व्यवधानों की सूचना मिली, इसलिए सीमित कार्यक्षमता वाला मोड निर्दिष्ट होना चाहिए, जिसमें केवल पढ़ने की पहुँच और काग़ज़ी विकल्प हो। जो पत्र नहीं पहुँचे उन्हें चिह्नित करना चाहिए, और हर साझाकरण के पीछे का समझौता दर्ज होना चाहिए।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [सभी तुलनाएँ](@/तुलना/)

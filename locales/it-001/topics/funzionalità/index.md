@@ -55,7 +55,7 @@ Ognuno di questi elementi ha una specifica o una pagina di ricerca, e ancora nes
 - Percorsi di cura progettati e riprogettati dai clinici
 - Profili di contesto per l’assistenza acuta, territoriale e di salute mentale, e viste per specialità
 - Layout mobili per la cartella
-- Un ambiente di formazione e un [livello di formazione](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Un ambiente di formazione e un [livello di formazione](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Importazione massiva ed esportazione massiva FHIR
 - Backup e ripristino
 

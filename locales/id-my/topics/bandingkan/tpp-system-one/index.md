@@ -24,4 +24,4 @@ Layanan primer adalah pasar inti. Modul komunitas dan kesehatan jiwa digunakan. 
 
 Kesalahan yang terdokumentasi pada 2018 menunjukkan bahwa preferensi yang dicatat perlu diuji dari ujung ke ujung. Berbagi dapat dimodelkan sebagai dua arah yang eksplisit, masing-masing dengan dasar yang dicatat, dan status hukum kesehatan jiwa sebagai catatan, bukan penanda.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Semua perbandingan](@/bandingkan/)

@@ -24,4 +24,4 @@
 
 ينبغي أن يكون الوضع القانوني سجلًا مؤرخًا يذكر الجهة صاحبة السلطة. ولا ينبغي أن يؤدي خروج المريض من عهدة فريق واحد إلى إغلاق المسار. والسجل الواحد ذو الملفات المتعددة قريب من خطة هذا المشروع.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [كل المقارنات](@/المقارنة/)

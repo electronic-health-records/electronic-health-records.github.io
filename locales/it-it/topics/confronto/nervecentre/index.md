@@ -24,4 +24,4 @@ I reparti per acuti hanno le prove più solide. È usato in alcuni trust integra
 
 Le regole di escalation e la generazione dei compiti dovrebbero avere priorità sulla compilazione. I report da Nottingham indicano che Wi-Fi, supporto ai dispositivi e supporto fuori orario vanno trattati come requisiti per l’uso mobile.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/nervecentre/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/nervecentre/index.md) · [Tutti i confronti](@/confronto/)

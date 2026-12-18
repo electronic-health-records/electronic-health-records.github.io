@@ -24,4 +24,4 @@ Huduma ya msingi ndilo soko kuu. Moduli za jamii na afya ya akili zinatumika. Ki
 
 Makosa yaliyoandikwa mwaka 2018 yanaonyesha kwamba upendeleo uliorekodiwa unapaswa kujaribiwa kuanzia mwanzo hadi mwisho. Kushirikisha kunaweza kuigwa kama pande mbili wazi, kila moja na msingi uliorekodiwa, na hadhi ya kisheria ya afya ya akili kama rekodi na si alama.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Ulinganisho wote](@/linganisha/)

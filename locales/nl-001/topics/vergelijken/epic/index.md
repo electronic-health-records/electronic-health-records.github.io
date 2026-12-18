@@ -24,4 +24,4 @@ Acute en ambulante zorg zijn de kernmarkt. Gebruik in de wijkzorg wordt gemeld b
 
 Vergelijkbare breedte zou jaren duren, dus de volgorde van werk in de specificatie blijft staan. Elk beslissingsondersteunend model zou lokale validatie nodig hebben, en automatische berichten moeten worden beperkt.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Alle vergelijkingen](@/vergelijken/)

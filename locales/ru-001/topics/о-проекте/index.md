@@ -15,16 +15,16 @@
 - **Клинический риск попадает в журнал опасностей.** Принять или закрыть опасность может только специалист по клинической безопасности.
 - **Международное проектирование.** Национальные правила хранятся в пакетах, а не в ядре.
 
-Значительная часть работы выполняется с помощью ИИ-агентов для программирования. [Заявление об ИИ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) и [инструкции для агентов](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) открыты.
+Значительная часть работы выполняется с помощью ИИ-агентов для программирования. [Заявление об ИИ](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) и [инструкции для агентов](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) открыты.
 
 ## Как принять участие
 
 Проекту нужны клиницисты, специалист по клинической безопасности и рецензенты для работы над конфиденциальностью и доступом.
 
-- Начните с [открытых вопросов](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Прочитайте, [как участвовать](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Создайте [обращение](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Начните с [открытых вопросов](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Прочитайте, [как участвовать](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Создайте [обращение](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Лицензия
 
-Доступно по любой из следующих лицензий на ваш выбор: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only или GPL-3.0-only. См. [лицензию](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Доступно по любой из следующих лицензий на ваш выбор: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only или GPL-3.0-only. См. [лицензию](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

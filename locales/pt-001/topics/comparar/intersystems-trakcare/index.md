@@ -24,4 +24,4 @@ O cuidado agudo e ambulatorial é seu núcleo. Uso em saúde mental é relatado 
 
 As dificuldades relatadas na entrada em produção se concentraram na qualidade dos dados e nos relatórios de tempo de espera, então os dados de migração deveriam ser testados cedo. A implantação conselho a conselho na Escócia é um modelo para implantar por etapas segundo o contexto.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Todas as comparações](@/comparar/)

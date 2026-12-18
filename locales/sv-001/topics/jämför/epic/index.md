@@ -24,4 +24,4 @@ Akut vård och öppenvård är kärnmarknaden. Användning i närvård rapporter
 
 Jämförbar bredd skulle ta år, så specifikationens arbetsordning står fast. Varje beslutsstödsmodell skulle behöva lokal validering, och automatiska meddelanden behöver begränsas.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Alla jämförelser](@/jämför/)

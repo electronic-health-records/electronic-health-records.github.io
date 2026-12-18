@@ -24,4 +24,4 @@ Alcidion Group은 호주에 상장되어 있습니다. 주력 제품은 FHIR 이
 
 따로 구매하는 모듈은 도입의 한 가지 경로가 될 수 있습니다. 폐쇄 루프 의뢰의 설계는 결과에도 적용될 수 있으며, 평가는 일찍 계획해야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [모든 비교](@/비교/)

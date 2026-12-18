@@ -24,4 +24,4 @@ Altera وحدة أعمال تابعة لشركة Harris Healthcare، التي ا
 
 استغرق الموردون عقودًا لبلوغ اتساع مماثل، لذا ينبغي أن يبقى النطاق ضيقًا. وينبغي معاملة الملاحظات التي يصوغها الذكاء الاصطناعي على أنها ميزة ذات خطورة سريرية، مع إدخالات في سجل المخاطر وحالة مصدر مميزة.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [كل المقارنات](@/المقارنة/)

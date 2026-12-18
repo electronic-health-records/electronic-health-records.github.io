@@ -1,5 +1,5 @@
 {
-	"brand": "Registro Eletrônico do Paciente",
+	"brand": "Registro Eletrônico de Saúde",
 	"notice": "Software em pré-lançamento. Não para uso clínico. Não insira dados reais de pacientes.",
 	"machineNotice": "Esta tradução foi escrita por uma máquina e ainda não foi revisada por uma pessoa falante de português. Vale a versão em inglês.",
 	"skip": "Ir para o conteúdo",
@@ -41,7 +41,7 @@
 		"source": "Código no GitHub",
 		"licence": "Licença",
 		"privacy": "Privacidade",
-		"independent": "Projeto independente. Não é afiliado nem endossado pelo NHS, por nenhum governo ou por nenhum fornecedor de registros eletrônicos de pacientes. Não para uso clínico."
+		"independent": "Projeto independente. Não é afiliado nem endossado pelo NHS, por nenhum governo ou por nenhum fornecedor de registros eletrônicos de saúde. Não para uso clínico."
 	},
 	"search": {
 		"empty": "Use o botão de busca no cabeçalho.",

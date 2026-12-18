@@ -24,4 +24,4 @@ Huduma ya papo hapo na hospitali ndogo au za vijijini ndio uwepo wake mkuu. Muuz
 
 Maeneo madogo yanaweza kuhitaji chaguo la kuhifadhiwa kwa mwenyeji, kwa hiyo usambazaji wa chini kabisa unapaswa kuandikwa. Muhtasari wowote unaozalishwa ungehitaji viungo vya vyanzo na idhini ya mtaalamu wa kliniki.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Ulinganisho wote](@/linganisha/)

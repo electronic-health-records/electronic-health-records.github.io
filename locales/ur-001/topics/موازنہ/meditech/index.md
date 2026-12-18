@@ -24,4 +24,4 @@ MEDITECH 1969 میں قائم ہوئی اور نجی ملکیت ہے۔ Expanse،
 
 چھوٹی جگہوں کو میزبانی شدہ اختیار کی ضرورت ہو سکتی ہے، اس لیے کم از کم تعیناتی کی دستاویز بندی ہونی چاہیے۔ کسی بھی تیار کردہ خلاصے کو ماخذ کے لنکس اور معالج کی منظوری درکار ہوگی۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [تمام موازنے](@/موازنہ/)

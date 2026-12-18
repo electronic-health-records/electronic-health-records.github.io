@@ -24,4 +24,4 @@ Akut behandling er kernen i Sunrise i NHS-trusts. TouchWorks er et ambulant prod
 
 Tilsvarende bredde har taget leverandører årtier, så omfanget bør holdes snævert. AI-udarbejdede notater bør behandles som en funktion med klinisk risiko, med poster i risikologgen og en særskilt oprindelsestilstand.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Alle sammenligninger](@/sammenlign/)

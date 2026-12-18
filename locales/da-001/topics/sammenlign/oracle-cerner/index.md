@@ -24,4 +24,4 @@ Akut indlæggelse er kernemarkedet. Egnethed til skadestue, nærsundhed, psykiat
 
 En amerikansk generalinspektør rapporterede i 2022, at en routingfejl efterlod ordinationer i en uovervåget kø. Dette projekt bør derfor teste ordinationer sendt til modtagere uden ejer og definere adfærden ved nedetid tidligt.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Alle sammenligninger](@/sammenlign/)

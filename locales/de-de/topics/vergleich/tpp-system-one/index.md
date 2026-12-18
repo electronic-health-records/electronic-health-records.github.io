@@ -24,4 +24,4 @@ Die Primärversorgung ist der Kernmarkt. Module für Gemeinde und psychische Ges
 
 Dokumentierte Fehler im Jahr 2018 zeigen, dass eine festgehaltene Präferenz durchgängig getestet werden sollte. Die Weitergabe könnte als zwei ausdrückliche Richtungen modelliert werden, jede mit festgehaltener Grundlage, und der Rechtsstatus in der psychischen Gesundheit als Eintrag und nicht als Kennzeichen.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Alle Vergleiche](@/vergleich/)

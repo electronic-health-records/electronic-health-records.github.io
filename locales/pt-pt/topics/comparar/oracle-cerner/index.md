@@ -24,4 +24,4 @@ O cuidado hospitalar agudo é seu mercado principal. O encaixe em emergência, a
 
 Um inspetor-geral dos Estados Unidos relatou em 2022 que uma falha de roteamento deixava pedidos em uma fila não monitorada. Este projeto deveria, portanto, testar pedidos enviados a destinos sem responsável e definir cedo o comportamento durante indisponibilidades.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Todas as comparações](@/comparar/)

@@ -24,4 +24,4 @@ Almen praksis er kernemarkedet. Modulerne til nærsundhed og psykiatri er i brug
 
 Dokumenterede fejl i 2018 viser, at en registreret præference bør testes fra ende til anden. Deling kunne modelleres som to udtrykkelige retninger, hver med et registreret grundlag, og juridisk status i psykiatrien som en registrering og ikke et flag.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Alle sammenligninger](@/sammenlign/)

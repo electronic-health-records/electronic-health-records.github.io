@@ -55,7 +55,7 @@ Chacun de ces éléments a une spécification ou une page de recherche, et pas e
 - Des parcours de soins conçus et remaniés par des cliniciens
 - Des profils de cadre pour les soins aigus, communautaires et de santé mentale, et des vues par spécialité
 - Des mises en page mobiles pour le dossier
-- Un environnement de formation et une [surcouche de formation](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Un environnement de formation et une [surcouche de formation](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - L’import en masse et l’export en masse FHIR
 - La sauvegarde et la restauration
 

@@ -24,4 +24,4 @@ L’assistenza ospedaliera acuta è il suo mercato principale. L’adattamento a
 
 Nel 2022 un ispettore generale statunitense ha riferito che un difetto di instradamento lasciava gli ordini in una coda non monitorata. Questo progetto dovrebbe quindi testare gli ordini inviati a destinazioni senza responsabile e definire presto il comportamento durante i fermi di sistema.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Tutti i confronti](@/confronto/)

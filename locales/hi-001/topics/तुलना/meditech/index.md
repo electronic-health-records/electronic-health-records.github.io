@@ -24,4 +24,4 @@ MEDITECH की स्थापना 1969 में हुई और यह न
 
 छोटे स्थलों को होस्ट किए गए विकल्प की आवश्यकता हो सकती है, इसलिए न्यूनतम परिनियोजन का दस्तावेज़ीकरण होना चाहिए। किसी भी जनरेट किए गए सारांश के लिए स्रोत लिंक और चिकित्सक की स्वीकृति आवश्यक होगी।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [सभी तुलनाएँ](@/तुलना/)

@@ -24,4 +24,4 @@ Huduma ya wagonjwa wa kulazwa wa papo hapo ndilo soko kuu. Kufaa kwa dharura, ja
 
 Mkaguzi mkuu wa Marekani aliripoti mwaka 2022 kwamba dosari ya uelekezaji iliacha maagizo kwenye foleni isiyofuatiliwa. Kwa hiyo mradi huu unapaswa kujaribu maagizo yanayotumwa kwenye maeneo yasiyo na mmiliki, na kufafanua tabia wakati wa kusimama mapema.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Ulinganisho wote](@/linganisha/)

@@ -15,16 +15,16 @@ Usitumie programu hii kumhudumia mtu yeyote, na usiweke data halisi za wagonjwa.
 - **Hatari ya kliniki huingia kwenye kumbukumbu ya hatari.** Ni Afisa wa Usalama wa Kliniki tu anayeweza kukubali au kufunga hatari.
 - **Usanifu wa kimataifa.** Kanuni za kitaifa huhifadhiwa katika vifurushi, si kwenye kiini.
 
-Sehemu kubwa ya kazi inafanywa na mawakala wa uandishi wa msimbo wa AI. [Taarifa ya AI](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) na [maelekezo ya mawakala](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) ni ya umma.
+Sehemu kubwa ya kazi inafanywa na mawakala wa uandishi wa msimbo wa AI. [Taarifa ya AI](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) na [maelekezo ya mawakala](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) ni ya umma.
 
 ## Jinsi ya kuchangia
 
 Mradi unahitaji wataalamu wa kliniki, Afisa wa Usalama wa Kliniki na wakaguzi wa kazi yake ya faragha na ufikiaji.
 
-- Anza na [maswali yaliyo wazi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Soma [jinsi ya kuchangia](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Fungua [suala](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Anza na [maswali yaliyo wazi](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Soma [jinsi ya kuchangia](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Fungua [suala](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Leseni
 
-Inapatikana chini ya leseni yoyote kati ya MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only au GPL-3.0-only, kwa chaguo lako. Tazama [leseni](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Inapatikana chini ya leseni yoyote kati ya MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only au GPL-3.0-only, kwa chaguo lako. Tazama [leseni](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

@@ -55,7 +55,7 @@ Var och en av dessa har en specifikation eller en forskningssida, och ännu inge
 - Vårdförlopp som utformas och omformas av kliniker
 - Miljöprofiler för akut vård, närvård och psykiatri, och specialitetsvyer
 - Mobila layouter för journalen
-- En utbildningsmiljö och ett [utbildningsskikt](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- En utbildningsmiljö och ett [utbildningsskikt](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Massimport och FHIR-massexport
 - Säkerhetskopiering och återställning
 

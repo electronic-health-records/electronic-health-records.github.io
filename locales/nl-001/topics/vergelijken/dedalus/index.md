@@ -16,7 +16,7 @@ Acute zorg is de kern. Een module Care Manager dekt zorg van het wijktype. Spoed
 
 | Onderdeel | Dedalus | Dit project vandaag |
 |---|---|---|
-| Reikwijdte | Ziekenhuis-EPD, plus laboratorium, beeldvorming en geïntegreerde zorg | Geraamte: identiteit, toestemming, allergieën, waarnemingen, verwijzingen, audit |
+| Reikwijdte | Ziekenhuis-EGD, plus laboratorium, beeldvorming en geïntegreerde zorg | Geraamte: identiteit, toestemming, allergieën, waarnemingen, verwijzingen, audit |
 | Interoperabiliteit | HL7, FHIR en IHE geclaimd (leverancier) | FHIR R4- en R5-leestoegang voor drie resources; inkomende HL7 v2 ADT |
 | Mobiel en toegang voor patiënten | Niet gevonden in de gelezen bronnen | Mobiele indeling en patiëntenportaal niet gebouwd |
 
@@ -24,4 +24,4 @@ Acute zorg is de kern. Een module Care Manager dekt zorg van het wijktype. Spoed
 
 Onopgemerkte niet-aflevering is een belangrijk risico, dus het volgen met gesloten lus zou zich tot brieven moeten uitstrekken. Producten worden na verloop van tijd uitgefaseerd, dus het dossierformaat en een migratiepad moeten vanaf het begin worden gepland.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Alle vergelijkingen](@/vergelijken/)

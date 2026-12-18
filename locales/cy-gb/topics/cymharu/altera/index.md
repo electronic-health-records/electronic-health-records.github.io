@@ -24,4 +24,4 @@ Gofal acíwt yw craidd Sunrise mewn ymddiriedolaethau GIG. Cynnyrch cleifion all
 
 Mae ehangder tebyg wedi cymryd degawdau i gyflenwyr, felly dylai’r cwmpas aros yn gul. Dylid trin nodiadau a ddrafftiwyd gan AI fel nodwedd risg glinigol, gyda chofnodion yn y log peryglon a chyflwr tarddiad penodol.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Pob cymhariaeth](@/cymharu/)

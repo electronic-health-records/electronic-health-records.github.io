@@ -24,4 +24,4 @@ La santé mentale est son marché principal, avec la Mental Health Act comme mot
 
 Le statut légal devrait être un enregistrement daté, avec son autorité. La sortie d’une équipe ne devrait pas clore le parcours. Un dossier unique à plusieurs profils est proche du plan de ce projet.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Toutes les comparaisons](@/comparer/)

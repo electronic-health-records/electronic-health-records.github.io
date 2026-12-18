@@ -24,4 +24,4 @@ Les soins primaires sont son marché principal. Le communautaire est un produit 
 
 Des pannes ont été signalées en 2024 et 2026 ; un mode dégradé devrait donc être spécifié, avec un accès en lecture seule et un repli sur papier. Les courriers non remis devraient être signalés, et l’accord sous-jacent à chaque partage consigné.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Toutes les comparaisons](@/comparer/)

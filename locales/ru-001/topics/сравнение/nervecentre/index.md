@@ -24,4 +24,4 @@ Nervecentre начинался как мобильная платформа дл
 
 Правила эскалации и формирование задач следует ставить выше ведения записей. Сообщения из Ноттингема показывают, что Wi-Fi, поддержка устройств и поддержка в нерабочее время должны считаться требованиями к мобильному использованию.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/nervecentre/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/nervecentre/index.md) · [Все сравнения](@/сравнение/)

@@ -24,4 +24,4 @@ Perawatan akut dan rawat jalan adalah inti. Penggunaan di kesehatan jiwa dilapor
 
 Kesulitan yang dilaporkan saat mulai beroperasi berpusat pada kualitas data dan pelaporan waktu tunggu, sehingga data migrasi perlu diuji sejak awal. Peluncuran dewan demi dewan di Skotlandia adalah satu model untuk penahapan menurut lingkungan.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Semua perbandingan](@/bandingkan/)

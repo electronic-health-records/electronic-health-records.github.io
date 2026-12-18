@@ -24,4 +24,4 @@ Eerstelijnszorg is de kernmarkt. Wijkzorg is een benoemd product. Gebruik in de 
 
 In 2024 en 2026 zijn storingen gemeld, dus een gedegradeerde modus moet worden gespecificeerd, met alleen-lezen toegang en een papieren terugvaloptie. Niet-afgeleverde brieven moeten worden gemarkeerd, en de overeenkomst achter elke deling moet worden vastgelegd.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Alle vergelijkingen](@/vergelijken/)

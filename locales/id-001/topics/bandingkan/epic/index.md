@@ -24,4 +24,4 @@ Perawatan akut dan rawat jalan adalah pasar inti. Penggunaan di komunitas dilapo
 
 Keluasan yang sebanding akan memakan waktu bertahun-tahun, sehingga urutan pekerjaan dalam spesifikasi tetap berlaku. Setiap model dukungan keputusan memerlukan validasi lokal, dan pesan otomatis perlu dibatasi.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Semua perbandingan](@/bandingkan/)

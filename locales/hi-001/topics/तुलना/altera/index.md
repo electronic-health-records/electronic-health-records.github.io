@@ -24,4 +24,4 @@ NHS ट्रस्टों में Sunrise का मूल क्षेत�
 
 तुलनीय व्यापकता तक पहुँचने में आपूर्तिकर्ताओं को दशकों लगे हैं, इसलिए दायरा संकीर्ण रहना चाहिए। AI द्वारा तैयार नोटों को नैदानिक जोखिम वाली सुविधा माना जाना चाहिए, जिनके लिए जोखिम लॉग प्रविष्टियाँ और एक अलग उद्गम स्थिति हो।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [सभी तुलनाएँ](@/तुलना/)

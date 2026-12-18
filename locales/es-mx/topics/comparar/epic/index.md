@@ -24,4 +24,4 @@ La atención aguda y la ambulatoria son su mercado principal. Se informa de uso 
 
 Lograr una amplitud comparable llevaría años, por lo que se mantiene el orden de trabajo de la especificación. Cualquier modelo de apoyo a la decisión necesitaría validación local, y los mensajes automáticos deben limitarse.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Todas las comparaciones](@/comparar/)

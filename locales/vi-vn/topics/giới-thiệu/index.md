@@ -15,16 +15,16 @@ Dự án nhằm tạo ra một hồ sơ bệnh nhân có hành vi được đặ
 - **Rủi ro lâm sàng được ghi vào nhật ký nguy cơ.** Chỉ cán bộ an toàn lâm sàng mới có thể chấp nhận hoặc đóng một nguy cơ.
 - **Thiết kế quốc tế.** Các quy tắc quốc gia nằm trong các gói, không nằm trong lõi.
 
-Phần lớn công việc được thực hiện cùng các tác tử lập trình AI. [Tuyên bố về AI](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) và [hướng dẫn cho tác tử](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) là công khai.
+Phần lớn công việc được thực hiện cùng các tác tử lập trình AI. [Tuyên bố về AI](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) và [hướng dẫn cho tác tử](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) là công khai.
 
 ## Cách đóng góp
 
 Dự án đang cần các bác sĩ lâm sàng, một cán bộ an toàn lâm sàng và người xem xét cho công việc về quyền riêng tư và truy cập.
 
-- Bắt đầu với [các câu hỏi còn mở](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Đọc [cách đóng góp](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Mở một [issue](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Bắt đầu với [các câu hỏi còn mở](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Đọc [cách đóng góp](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Mở một [issue](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Giấy phép
 
-Có sẵn theo bất kỳ giấy phép nào sau đây, tùy bạn chọn: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only hoặc GPL-3.0-only. Xem [giấy phép](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Có sẵn theo bất kỳ giấy phép nào sau đây, tùy bạn chọn: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only hoặc GPL-3.0-only. Xem [giấy phép](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

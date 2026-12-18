@@ -2,7 +2,7 @@
 
 Estado da construção, estado da revisão e números do projeto.
 
-Um retrato de 5 de novembro de 2026. A versão atual é o [estado de implementação](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) gerado, e o [registro de alterações](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) informa o que cada alteração não fez ou não verificou.
+Um retrato de 5 de novembro de 2026. A versão atual é o [estado de implementação](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) gerado, e o [registro de alterações](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) informa o que cada alteração não fez ou não verificou.
 
 ## Resumo
 
@@ -14,7 +14,7 @@ O projeto é um esqueleto. Existe código para os itens em «Construído» na [p
 - As tabelas de papéis e permissões são um primeiro rascunho e não tiveram revisão clínica.
 - Nenhum clínico, advogado ou encarregado de proteção de dados revisou as especificações.
 - As traduções são escritas por máquina até que um falante as revise.
-- O [registro de perigos](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) é público.
+- O [registro de perigos](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) é público.
 
 ## Números
 

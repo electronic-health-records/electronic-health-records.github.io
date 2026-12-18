@@ -1,12 +1,12 @@
 # Vergleich
 
-Wie sich dieses Projekt von anderen elektronischen Patientenakten unterscheidet, auch dort, wo diese weiter sind.
+Wie sich dieses Projekt von anderen elektronischen Gesundheitsakten unterscheidet, auch dort, wo diese weiter sind.
 
 Etablierte Systeme sind im klinischen Einsatz, und dieses Projekt ist ein Gerüst. Diese Seite vergleicht Ansätze, nicht Qualität, und reiht kein System ein. Organisationen, die heute eine Akte für die Patientenversorgung brauchen, sollten ein etabliertes System verwenden.
 
 ## Zusammenfassung
 
-| | Dieses Projekt | Kommerzielle EPA (typisch) | Open-Source-EPA (unterschiedlich) |
+| | Dieses Projekt | Kommerzielle EGA (typisch) | Open-Source-EGA (unterschiedlich) |
 |---|---|---|---|
 | Im klinischen Einsatz | **Nein** | Ja, in großem Umfang | Viele sind es |
 | Zertifiziert oder abgesichert | **Nein** | Meist, wo erforderlich | Manche |
@@ -21,7 +21,7 @@ Die kommerzielle Spalte ist eine Verallgemeinerung aus öffentlichen Quellen. Le
 
 ## Wo etablierte Systeme voraus sind
 
-Nach dem projekteigenen [Benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) von zwölf Open-Source-Systemen (30. Oktober 2026) liegen andere Systeme bei den Funktionen deutlich vorn. OpenEMR ist in den USA zertifiziert, OpenMRS ist eine seit Langem etablierte Plattform, und Medplum hat eigene Zertifizierungen. Diese Systeme hatten zudem betriebliche Stärken, die diesem Projekt fehlten, etwa veröffentlichte Leistungszahlen. Der Benchmark benennt jede Lücke.
+Nach dem projekteigenen [Benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) von zwölf Open-Source-Systemen (30. Oktober 2026) liegen andere Systeme bei den Funktionen deutlich vorn. OpenEMR ist in den USA zertifiziert, OpenMRS ist eine seit Langem etablierte Plattform, und Medplum hat eigene Zertifizierungen. Diese Systeme hatten zudem betriebliche Stärken, die diesem Projekt fehlten, etwa veröffentlichte Leistungszahlen. Der Benchmark benennt jede Lücke.
 
 ## Engineering-Praktiken
 

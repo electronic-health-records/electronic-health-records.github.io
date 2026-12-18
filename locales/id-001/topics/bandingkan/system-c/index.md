@@ -16,7 +16,7 @@ Vendor menyebut perawatan akut, gawat darurat, kamar operasi, rawat jalan, dan f
 
 | Bidang | System C | Proyek ini saat ini |
 |---|---|---|
-| Cakupan | RME akut, farmasi, persalinan, dan perawatan sosial | Kerangka: identitas, persetujuan, alergi, observasi, rujukan, audit |
+| Cakupan | RKE akut, farmasi, persalinan, dan perawatan sosial | Kerangka: identitas, persetujuan, alergi, observasi, rujukan, audit |
 | Interoperabilitas | FHIR diklaim; standar data NHS | Pembacaan FHIR R4 dan R5 untuk tiga sumber daya; HL7 v2 ADT masuk |
 | Seluler dan akses pasien | Aplikasi Connect (vendor) | Tata letak seluler dan portal pasien belum dibuat |
 
@@ -24,4 +24,4 @@ Vendor menyebut perawatan akut, gawat darurat, kamar operasi, rawat jalan, dan f
 
 Cakupan sebaiknya tetap sempit, karena keluasan yang sebanding akan memakan waktu bertahun-tahun. Keselamatan obat memerlukan analisis bahayanya sendiri. Produk terpisah untuk persalinan dan onkologi menunjukkan bahwa tampilan menurut spesialisasi mungkin memerlukan struktur datanya sendiri.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Semua perbandingan](@/bandingkan/)

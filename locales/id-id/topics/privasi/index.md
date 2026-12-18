@@ -8,8 +8,8 @@ Situs ini menyimpan dua pengaturan di penyimpanan lokal browser Anda, dan hanya 
 
 | Kunci | Isinya | Contoh |
 |---|---|---|
-| `epr-theme` | Tema warna yang Anda pilih, atau `system` untuk mengikuti pengaturan terang atau gelap perangkat Anda | `dark` |
-| `epr-text-size` | Ukuran teks yang Anda pilih | `large` |
+| `ehr-theme` | Tema warna yang Anda pilih, atau `system` untuk mengikuti pengaturan terang atau gelap perangkat Anda | `dark` |
+| `ehr-text-size` | Ukuran teks yang Anda pilih | `large` |
 
 Setiap nilai adalah satu kata dari daftar pendek. Ia menyebut sebuah pengaturan, bukan seseorang: tidak berisi nama, akun, alamat, pengenal, atau catatan halaman yang Anda baca. Kunjungan pertama tidak menyimpan apa pun sampai Anda mengubah pengaturan.
 

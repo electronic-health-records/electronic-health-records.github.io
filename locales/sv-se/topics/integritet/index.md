@@ -8,8 +8,8 @@ Den här webbplatsen sparar två inställningar i webbläsarens lokala lagring, 
 
 | Nyckel | Vad den innehåller | Exempel |
 |---|---|---|
-| `epr-theme` | Det färgtema du valde, eller `system` för att följa enhetens ljusa eller mörka inställning | `dark` |
-| `epr-text-size` | Den textstorlek du valde | `large` |
+| `ehr-theme` | Det färgtema du valde, eller `system` för att följa enhetens ljusa eller mörka inställning | `dark` |
+| `ehr-text-size` | Den textstorlek du valde | `large` |
 
 Varje värde är ett ord ur en kort lista. Det namnger en inställning, inte en person: det innehåller inget namn, konto, adress, identifierare eller uppgift om vilka sidor du läser. Ett första besök sparar ingenting förrän du ändrar en inställning.
 

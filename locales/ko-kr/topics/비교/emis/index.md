@@ -24,4 +24,4 @@ EMIS는 EMIS Web, EMIS-X, Patient Access 앱을 만듭니다. 소유권은 2023�
 
 2024년과 2026년에 장애가 보고되었으므로, 읽기 전용 접근과 종이 대체 수단을 갖춘 축소 운영 모드를 명세해야 합니다. 전달되지 않은 서신은 표시해야 하며, 각 공유의 바탕이 된 합의를 기록해야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [모든 비교](@/비교/)

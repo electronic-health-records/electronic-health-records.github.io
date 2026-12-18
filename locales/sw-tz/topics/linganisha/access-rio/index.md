@@ -24,4 +24,4 @@ Afya ya akili ndiyo soko lake kuu, na Mental Health Act ni kichocheo cha usanifu
 
 Hadhi ya kisheria inapaswa kuwa rekodi yenye tarehe pamoja na mamlaka yake. Kuruhusiwa kutoka timu moja haipaswi kufunga njia ya huduma. Rekodi moja yenye wasifu kadhaa iko karibu na mpango wa mradi huu.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Ulinganisho wote](@/linganisha/)

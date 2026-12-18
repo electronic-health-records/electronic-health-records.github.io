@@ -24,4 +24,4 @@ Cuidado agudo e hospitais pequenos ou rurais são sua principal presença. O for
 
 Locais menores podem precisar de uma opção hospedada, então a implantação mínima deveria ser documentada. Qualquer resumo gerado precisaria de links para as fontes e da aprovação de um clínico.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Todas as comparações](@/comparar/)

@@ -24,4 +24,4 @@ TrakCare는 보스턴에 본사를 둔 비상장 기업 InterSystems가 만들�
 
 보고된 가동 초기의 어려움은 데이터 품질과 대기 시간 보고에 집중되었으므로, 이전 데이터는 일찍 테스트해야 합니다. 스코틀랜드의 위원회별 단계적 전개는 환경별로 단계를 나누어 도입하는 한 가지 모델입니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [모든 비교](@/비교/)

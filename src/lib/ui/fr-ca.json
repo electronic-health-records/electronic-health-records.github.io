@@ -1,5 +1,5 @@
 {
-	"brand": "Dossier patient électronique",
+	"brand": "Dossier de santé électronique",
 	"notice": "Logiciel en préversion. Ne pas utiliser en clinique. Ne saisissez aucune donnée réelle de patient.",
 	"machineNotice": "Cette traduction a été rédigée par une machine et n’a pas été relue par une personne qui parle français. La version anglaise fait foi.",
 	"skip": "Aller au contenu",
@@ -41,7 +41,7 @@
 		"source": "Code source sur GitHub",
 		"licence": "Licence",
 		"privacy": "Confidentialité",
-		"independent": "Projet indépendant. Il n’est ni affilié au NHS, à un gouvernement ou à un éditeur de dossiers patient électroniques, ni approuvé par eux. Ne pas utiliser en clinique."
+		"independent": "Projet indépendant. Il n’est ni affilié au NHS, à un gouvernement ou à un éditeur de dossiers de santé électroniques, ni approuvé par eux. Ne pas utiliser en clinique."
 	},
 	"search": {
 		"empty": "Utilisez le bouton de recherche de l’en-tête.",

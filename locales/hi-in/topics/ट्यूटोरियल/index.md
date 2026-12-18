@@ -7,8 +7,8 @@
 ## चरण 1: कोड प्राप्त करें
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## चरण 2: दो रिकॉर्ड बनाएँ
@@ -58,7 +58,7 @@ cargo test
 
 ## चरण 6: अगले कदम
 
-- **चिकित्सक इंटरफ़ेस:** `electronic-patient-record-ui-with-svelte` में `pnpm install` और फिर `pnpm dev` चलाएँ। इसके लिए Node 26 और pnpm चाहिए, और लाइव डेटा के लिए API।
-- **API:** यह लॉगिन अनिवार्य करता है, इसलिए इसे पहचान प्रदाता चाहिए। कमांड [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) में हैं, और बाकी [विकास के लिए Keycloak](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) में।
-- **विनिर्देश:** [अनुक्रमणिका](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md) से शुरू करें।
+- **चिकित्सक इंटरफ़ेस:** `electronic-health-record-ui-with-svelte` में `pnpm install` और फिर `pnpm dev` चलाएँ। इसके लिए Node 26 और pnpm चाहिए, और लाइव डेटा के लिए API।
+- **API:** यह लॉगिन अनिवार्य करता है, इसलिए इसे पहचान प्रदाता चाहिए। कमांड [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) में हैं, और बाकी [विकास के लिए Keycloak](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) में।
+- **विनिर्देश:** [अनुक्रमणिका](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md) से शुरू करें।
 - **योगदान:** [परिचय](@/परिचय/) देखें।

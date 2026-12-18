@@ -24,4 +24,4 @@ Sức khỏe tâm thần là thị trường cốt lõi, với Mental Health Act
 
 Tình trạng pháp lý nên là một bản ghi có ngày, kèm thẩm quyền của nó. Việc xuất viện khỏi một nhóm không nên đóng lộ trình. Một hồ sơ duy nhất với nhiều hồ sơ cá nhân hóa gần với kế hoạch của dự án này.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Tất cả các so sánh](@/so-sánh/)

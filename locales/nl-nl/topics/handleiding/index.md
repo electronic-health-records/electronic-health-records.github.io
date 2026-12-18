@@ -7,8 +7,8 @@ De stappen gebruiken voorbeeldgegevens. Gebruik geen echte patiëntgegevens. U h
 ## Stap 1: de code ophalen
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Stap 2: twee dossiers maken
@@ -58,7 +58,7 @@ cargo test
 
 ## Stap 6: volgende stappen
 
-- **Interface voor clinici:** voer in `electronic-patient-record-ui-with-svelte` `pnpm install` uit en daarna `pnpm dev`. Daarvoor zijn Node 26 en pnpm nodig, en de API voor live gegevens.
-- **De API:** ze dwingt inloggen af, dus er is een identiteitsprovider nodig. De [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) bevat de commando’s, en [Keycloak voor ontwikkeling](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) de rest.
-- **De specificatie:** begin bij de [index](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Interface voor clinici:** voer in `electronic-health-record-ui-with-svelte` `pnpm install` uit en daarna `pnpm dev`. Daarvoor zijn Node 26 en pnpm nodig, en de API voor live gegevens.
+- **De API:** ze dwingt inloggen af, dus er is een identiteitsprovider nodig. De [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) bevat de commando’s, en [Keycloak voor ontwikkeling](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) de rest.
+- **De specificatie:** begin bij de [index](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Bijdragen:** zie [over](@/over/).

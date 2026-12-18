@@ -55,7 +55,7 @@
 - 由臨床醫生設計和重新設計的照護路徑
 - 急症、社區和精神衛生的場景設定，以及專科視圖
 - 記錄的行動版布局
-- 培訓環境和[培訓疊加層](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- 培訓環境和[培訓疊加層](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - 批量導入和 FHIR 批量導出
 - 備份和恢復
 

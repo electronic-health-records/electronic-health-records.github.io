@@ -24,4 +24,4 @@ Alcidion Group はオーストラリアで上場しています。主力製品�
 
 別々に購入できるモジュールは、導入への 1 つの道筋になりえます。閉ループの紹介の設計は結果にも適用でき、評価は早期に計画すべきです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [すべての比較](@/比較/)

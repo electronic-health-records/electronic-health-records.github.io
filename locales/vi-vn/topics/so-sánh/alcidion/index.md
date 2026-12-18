@@ -24,4 +24,4 @@ Chăm sóc nội trú cấp tính và luồng cấp cứu là những thế mạ
 
 Các mô-đun mua riêng là một con đường áp dụng có thể có. Thiết kế chuyển tuyến vòng khép kín cũng có thể áp dụng cho kết quả, và nên lên kế hoạch đánh giá từ sớm.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Tất cả các so sánh](@/so-sánh/)

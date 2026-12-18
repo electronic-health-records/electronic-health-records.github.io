@@ -24,4 +24,4 @@ Primärvård är kärnmarknaden. Närvård är en namngiven produkt. Användning
 
 Avbrott rapporterades 2024 och 2026, så ett nedgraderat läge bör specificeras, med skrivskyddad åtkomst och en pappersreserv. Obesvarade brev bör flaggas, och överenskommelsen bakom varje delning bör registreras.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Alla jämförelser](@/jämför/)

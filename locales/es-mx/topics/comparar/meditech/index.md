@@ -24,4 +24,4 @@ Los hospitales de atención aguda y los pequeños o rurales son su principal pre
 
 Los centros más pequeños pueden necesitar una opción alojada, por lo que debería documentarse el despliegue mínimo. Cualquier resumen generado necesitaría enlaces a las fuentes y la aprobación de un clínico.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Todas las comparaciones](@/comparar/)

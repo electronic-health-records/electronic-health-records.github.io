@@ -24,4 +24,4 @@ L’assistenza acuta è il cuore di Sunrise nei trust del NHS. TouchWorks è un 
 
 Un’ampiezza comparabile ha richiesto decenni ai fornitori, quindi l’ambito dovrebbe restare ristretto. Le note redatte dall’IA dovrebbero essere trattate come una funzione a rischio clinico, con voci nel registro dei rischi e uno stato di provenienza distinto.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Tutti i confronti](@/confronto/)

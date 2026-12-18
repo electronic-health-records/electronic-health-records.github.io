@@ -7,8 +7,8 @@
 ## ステップ 1: コードを取得する
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## ステップ 2: 2 つの記録を作る
@@ -58,7 +58,7 @@ cargo test
 
 ## ステップ 6: 次のステップ
 
-- **臨床医向けインターフェース:** `electronic-patient-record-ui-with-svelte` で `pnpm install` を実行してから `pnpm dev` を実行します。Node 26 と pnpm、そしてライブデータ用の API が必要です。
-- **API:** ログインを強制するため、ID プロバイダーが必要です。コマンドは [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) に、残りは[開発用 Keycloak](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) にあります。
-- **仕様:** [索引](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md)から始めてください。
+- **臨床医向けインターフェース:** `electronic-health-record-ui-with-svelte` で `pnpm install` を実行してから `pnpm dev` を実行します。Node 26 と pnpm、そしてライブデータ用の API が必要です。
+- **API:** ログインを強制するため、ID プロバイダーが必要です。コマンドは [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) に、残りは[開発用 Keycloak](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) にあります。
+- **仕様:** [索引](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md)から始めてください。
 - **貢献:** [概要](@/概要/)をご覧ください。

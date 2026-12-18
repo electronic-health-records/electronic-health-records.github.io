@@ -24,4 +24,4 @@ L’assistenza acuta e ambulatoriale è il suo nucleo. Un uso in salute mentale 
 
 Le difficoltà segnalate all’avvio si sono concentrate sulla qualità dei dati e sui report dei tempi di attesa, quindi i dati di migrazione dovrebbero essere testati presto. L’introduzione board per board in Scozia è un modello per un’adozione graduale per contesto.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Tutti i confronti](@/confronto/)

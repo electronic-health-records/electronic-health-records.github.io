@@ -1,8 +1,8 @@
-# Open-source electronic patient record
+# Open-source electronic health record
 
 Software for longitudinal patient records, developed in public under open licenses.
 
-The project is developing an electronic patient record (EPR) with a published specification, source code and clinical hazard log. Design requirements include an append-only clinical record, audit of all access, and patient matching that records the reasons for each decision. Most of the planned functionality is not yet built, and the software is not suitable for clinical use.
+The project is developing an electronic health record (EHR) with a published specification, source code and clinical hazard log. Design requirements include an append-only clinical record, audit of all access, and patient matching that records the reasons for each decision. Most of the planned functionality is not yet built, and the software is not suitable for clinical use.
 
 ## Design principles
 

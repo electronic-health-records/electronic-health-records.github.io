@@ -1,12 +1,12 @@
 # Linganisha
 
-Jinsi mradi huu unavyotofautiana na rekodi nyingine za kielektroniki za wagonjwa, ikiwemo mahali ambapo nyingine ziko mbele zaidi.
+Jinsi mradi huu unavyotofautiana na rekodi nyingine za kielektroniki za afya, ikiwemo mahali ambapo nyingine ziko mbele zaidi.
 
 Mifumo iliyoimarika inatumika kikliniki, na mradi huu ni mfumo wa msingi. Ukurasa huu unalinganisha mbinu, si ubora, na hauipangi mifumo kwa nafasi. Mashirika yanayohitaji rekodi kwa huduma ya wagonjwa leo yanapaswa kutumia mfumo ulioimarika.
 
 ## Muhtasari
 
-| | Mradi huu | EPR za kibiashara (kwa kawaida) | EPR za chanzo huria (hutofautiana) |
+| | Mradi huu | EHR za kibiashara (kwa kawaida) | EHR za chanzo huria (hutofautiana) |
 |---|---|---|---|
 | Inatumika kikliniki | **Hapana** | Ndiyo, kwa kiwango kikubwa | Nyingi ndiyo |
 | Imeidhinishwa au kuhakikishiwa | **Hapana** | Kwa kawaida, inapohitajika | Baadhi |
@@ -21,7 +21,7 @@ Safu ya kibiashara ni ujumlishaji kutoka vyanzo vya umma. Isome kama ya kawaida,
 
 ## Mahali ambapo mifumo iliyoimarika iko mbele
 
-Kulingana na [kipimo cha ulinganisho](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) cha mradi wenyewe cha mifumo kumi na miwili ya chanzo huria (30 Oktoba 2026), mifumo mingine iko mbele sana kwa utendaji. OpenEMR imeidhinishwa Marekani, OpenMRS ni jukwaa lililoimarika kwa muda mrefu, na Medplum ina vyeti vyake. Mifumo hiyo pia ilikuwa na nguvu za uendeshaji ambazo mradi huu ulikosa, kama takwimu za utendaji zilizochapishwa. Kipimo kinataja kila pengo.
+Kulingana na [kipimo cha ulinganisho](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) cha mradi wenyewe cha mifumo kumi na miwili ya chanzo huria (30 Oktoba 2026), mifumo mingine iko mbele sana kwa utendaji. OpenEMR imeidhinishwa Marekani, OpenMRS ni jukwaa lililoimarika kwa muda mrefu, na Medplum ina vyeti vyake. Mifumo hiyo pia ilikuwa na nguvu za uendeshaji ambazo mradi huu ulikosa, kama takwimu za utendaji zilizochapishwa. Kipimo kinataja kila pengo.
 
 ## Mazoea ya uhandisi
 

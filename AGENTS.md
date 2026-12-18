@@ -1,7 +1,7 @@
 # AGENTS.md
 
-The source for <https://electronic-patient-record.github.io>, a small static SvelteKit 3 site about the
-[electronic-patient-record](https://github.com/electronic-patient-record/electronic-patient-record) project.
+The source for <https://electronic-health-records.github.io>, a small static SvelteKit 3 site about the
+[electronic-health-records](https://github.com/electronic-health-records/electronic-health-records) project.
 `CLAUDE.md` imports this file. The stack and layout are in [`spec/index.md`](spec/index.md).
 
 ```sh
@@ -22,7 +22,7 @@ Rules:
 - **Full PickerBar.** The header uses `@lilydesignsystem/svelte-picker-bar` with every picker. Each needs something real behind it: search lands on `/search/`.
 - **Tone: a neutral business analyst.** Plain, descriptive headings and sentences in every language. No slogans, no wordplay, no contrast formulas such as "X, not Y" in headings, no addressing the reader as a friend, no imperative advice on vendor pages.
 - **Promote honestly.** Benefits are goals, written as "designed to". Nothing says the software is safe, proven or better. Features separate built from designed.
-- **Other EPRs:** notes, never rankings. No page says a product is better or worse. Facts come from `spec/<vendor>/index.md` in the source repository, attributed. "Not found in public sources" is never evidence that a product lacks something, so never call it a strength of this project. Leave out ownership and staffing news.
+- **Other EHRs:** notes, never rankings. No page says a product is better or worse. Facts come from `spec/<vendor>/index.md` in the source repository, attributed. "Not found in public sources" is never evidence that a product lacks something, so never call it a strength of this project. Leave out ownership and staffing news.
 - **Lily:** use `@lilydesignsystem/*` components; `src/lib/site.css` is for layout; colour comes from theme tokens, except the clinical-use notice, which is fixed so it stays legible.
 - **Locales:** follow [`spec/locale/index.md`](spec/locale/index.md). Content is Markdown in `locales/`. A text change goes in every language (21 languages, 52 locales), then each regional base is copied to its `-001` locale. Never claim a translation is reviewed. Work serially, not with subagents.
 - Use Svelte's `style:` directive rather than inline `style=""`. Use pnpm.

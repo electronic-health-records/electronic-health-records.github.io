@@ -24,4 +24,4 @@ Oracle ने 1979 में स्थापित Cerner को जून 2022 
 
 एक अमेरिकी महानिरीक्षक ने 2022 में बताया कि रूटिंग की एक खामी ने ऑर्डरों को ऐसी कतार में छोड़ दिया जिसकी निगरानी नहीं होती थी। इसलिए इस परियोजना को बिना स्वामी वाले गंतव्यों पर भेजे गए ऑर्डरों का परीक्षण करना चाहिए, और डाउनटाइम व्यवहार को जल्दी परिभाषित करना चाहिए।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [सभी तुलनाएँ](@/तुलना/)

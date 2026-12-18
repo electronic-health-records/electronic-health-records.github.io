@@ -15,16 +15,16 @@ Jangan gunakan perangkat lunak ini untuk merawat siapa pun, dan jangan masukkan 
 - **Risiko klinis masuk ke log bahaya.** Hanya Petugas Keselamatan Klinis yang boleh menerima atau menutup suatu bahaya.
 - **Desain internasional.** Aturan nasional disimpan dalam paket, bukan di inti.
 
-Sebagian besar pekerjaan dilakukan dengan agen pemrograman AI. [Pernyataan AI](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) dan [instruksi agen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) bersifat publik.
+Sebagian besar pekerjaan dilakukan dengan agen pemrograman AI. [Pernyataan AI](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) dan [instruksi agen](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) bersifat publik.
 
 ## Cara berkontribusi
 
 Proyek ini membutuhkan klinisi, Petugas Keselamatan Klinis, dan peninjau untuk pekerjaan privasi dan aksesnya.
 
-- Mulailah dengan [pertanyaan terbuka](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Baca [cara berkontribusi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Buka sebuah [isu](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Mulailah dengan [pertanyaan terbuka](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Baca [cara berkontribusi](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Buka sebuah [isu](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Lisensi
 
-Tersedia di bawah salah satu dari MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, atau GPL-3.0-only, sesuai pilihan Anda. Lihat [lisensi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Tersedia di bawah salah satu dari MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, atau GPL-3.0-only, sesuai pilihan Anda. Lihat [lisensi](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

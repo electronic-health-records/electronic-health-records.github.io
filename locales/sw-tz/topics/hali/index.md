@@ -2,7 +2,7 @@
 
 Hali ya ujenzi, hali ya mapitio na takwimu za mradi.
 
-Picha ya hali ya tarehe 5 Novemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
+Picha ya hali ya tarehe 5 Novemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
 
 ## Muhtasari
 
@@ -14,7 +14,7 @@ Mradi ni mfumo wa msingi. Msimbo upo kwa vipengee vilivyo chini ya "Kimejengwa" 
 - Majedwali ya majukumu na ruhusa ni rasimu ya kwanza na hayajakaguliwa kikliniki.
 - Hakuna mtaalamu wa kliniki, wakili wala afisa wa ulinzi wa data aliyekagua vipimo.
 - Tafsiri zimeandikwa na mashine hadi mzungumzaji azikague.
-- [Kumbukumbu ya hatari](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) ni ya umma.
+- [Kumbukumbu ya hatari](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) ni ya umma.
 
 ## Takwimu
 

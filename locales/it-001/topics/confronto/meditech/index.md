@@ -24,4 +24,4 @@ L’assistenza acuta e gli ospedali piccoli o rurali sono la sua presenza princi
 
 Le strutture più piccole possono aver bisogno di un’opzione ospitata, quindi la distribuzione minima dovrebbe essere documentata. Qualsiasi riepilogo generato richiederebbe link alle fonti e l’approvazione di un clinico.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Tutti i confronti](@/confronto/)

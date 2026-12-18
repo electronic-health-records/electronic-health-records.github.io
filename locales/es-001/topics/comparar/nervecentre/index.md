@@ -24,4 +24,4 @@ Las salas de atención aguda tienen las pruebas más sólidas. Se usa en algunos
 
 Deberían priorizarse las reglas de escalado y la generación de tareas por encima del registro de datos. Los informes de Nottingham indican que el wifi, la compatibilidad con dispositivos y el soporte fuera de horario deben tratarse como requisitos para el uso móvil.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/nervecentre/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/nervecentre/index.md) · [Todas las comparaciones](@/comparar/)

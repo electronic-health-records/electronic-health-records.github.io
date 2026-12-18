@@ -24,4 +24,4 @@ Layanan primer adalah pasar inti. Layanan komunitas adalah produk bernama. Pengg
 
 Gangguan dilaporkan pada 2024 dan 2026, sehingga mode terdegradasi perlu ditentukan, dengan akses baca saja dan cadangan kertas. Surat yang tidak terkirim perlu ditandai, dan perjanjian di balik setiap berbagi dicatat.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Semua perbandingan](@/bandingkan/)

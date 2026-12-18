@@ -24,4 +24,4 @@ Primary care is its core market. Community is a named product. Acute use was not
 
 Outages were reported in 2024 and 2026, so a degraded mode should be specified, with read-only access and a paper fallback. Undelivered letters should be flagged, and the agreement behind each share recorded.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [All comparisons](@/compare/)

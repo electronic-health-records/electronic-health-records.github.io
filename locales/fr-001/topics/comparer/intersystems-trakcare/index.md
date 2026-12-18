@@ -24,4 +24,4 @@ Les soins aigus et ambulatoires sont son cœur de métier. Un usage en santé me
 
 Les difficultés signalées lors de la mise en service portaient sur la qualité des données et les rapports sur les délais d’attente ; les données de migration devraient donc être testées tôt. Le déploiement conseil par conseil en Écosse est un modèle de déploiement par étapes selon le cadre de soins.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Toutes les comparaisons](@/comparer/)

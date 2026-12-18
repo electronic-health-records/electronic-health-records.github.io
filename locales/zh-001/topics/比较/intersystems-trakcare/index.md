@@ -24,4 +24,4 @@ TrakCare 由总部位于波士顿的私营公司 InterSystems 开发，基于其
 
 据报道，上线困难集中在数据质量和等待时间报告上，因此应尽早测试迁移数据。苏格兰逐个卫生局推行的方式是按场景分阶段的一种模式。
 
-[阅读完整笔记及来源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [全部比较](@/比较/)
+[阅读完整笔记及来源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [全部比较](@/比较/)

@@ -1,8 +1,8 @@
-# Elektronisch patiëntendossier met open source
+# Elektronisch gezondheidsdossier met open source
 
 Software voor longitudinale patiëntendossiers, in het openbaar ontwikkeld onder open licenties.
 
-Het project ontwikkelt een elektronisch patiëntendossier (EPD) met een gepubliceerde specificatie, broncode en een klinisch gevarenlogboek. Tot de ontwerpeisen horen een klinisch dossier waaraan alleen kan worden toegevoegd, audit van alle toegang en patiëntmatching die de redenen van elke beslissing vastlegt. Het meeste van de geplande functionaliteit is nog niet gebouwd, en de software is niet geschikt voor klinisch gebruik.
+Het project ontwikkelt een elektronisch gezondheidsdossier (EGD) met een gepubliceerde specificatie, broncode en een klinisch gevarenlogboek. Tot de ontwerpeisen horen een klinisch dossier waaraan alleen kan worden toegevoegd, audit van alle toegang en patiëntmatching die de redenen van elke beslissing vastlegt. Het meeste van de geplande functionaliteit is nog niet gebouwd, en de software is niet geschikt voor klinisch gebruik.
 
 ## Ontwerpprincipes
 

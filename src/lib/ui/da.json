@@ -1,5 +1,5 @@
 {
-	"brand": "Elektronisk patientjournal",
+	"brand": "Elektronisk sundhedsjournal",
 	"notice": "Software før udgivelse. Ikke til klinisk brug. Indtast ikke rigtige patientdata.",
 	"machineNotice": "Denne oversættelse er skrevet af en maskine og er endnu ikke gennemgået af en dansktalende. Den engelske version er gældende.",
 	"skip": "Gå til indholdet",
@@ -41,7 +41,7 @@
 		"source": "Kildekode på GitHub",
 		"licence": "Licens",
 		"privacy": "Privatliv",
-		"independent": "Uafhængigt projekt. Det er ikke tilknyttet eller godkendt af NHS, nogen regering eller nogen leverandør af elektroniske patientjournaler. Ikke til klinisk brug."
+		"independent": "Uafhængigt projekt. Det er ikke tilknyttet eller godkendt af NHS, nogen regering eller nogen leverandør af elektroniske sundhedsjournaler. Ikke til klinisk brug."
 	},
 	"search": {
 		"empty": "Brug søgeknappen i sidehovedet.",

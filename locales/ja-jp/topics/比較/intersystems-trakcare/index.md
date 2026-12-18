@@ -24,4 +24,4 @@ TrakCare は、ボストンに本社を置く非公開企業 InterSystems が作
 
 報告された稼働開始時の問題は、データ品質と待ち時間の報告に集中していたため、移行データは早期にテストすべきです。スコットランドでの委員会ごとの展開は、場ごとに段階的に導入するモデルの一例です。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [すべての比較](@/比較/)

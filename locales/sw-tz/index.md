@@ -1,8 +1,8 @@
-# Rekodi ya kielektroniki ya mgonjwa yenye chanzo huria
+# Rekodi ya kielektroniki ya afya yenye chanzo huria
 
 Programu ya rekodi za wagonjwa za muda mrefu, inayotengenezwa hadharani chini ya leseni huria.
 
-Mradi huu unatengeneza rekodi ya kielektroniki ya mgonjwa (EPR) yenye vipimo vilivyochapishwa, msimbo chanzo na kumbukumbu ya hatari za kliniki. Mahitaji ya usanifu yanajumuisha rekodi ya kliniki inayoongezewa tu, ukaguzi wa ufikiaji wote, na ulinganishaji wa wagonjwa unaorekodi sababu za kila uamuzi. Sehemu kubwa ya utendaji uliopangwa bado haujajengwa, na programu hii haifai kwa matumizi ya kliniki.
+Mradi huu unatengeneza rekodi ya kielektroniki ya afya (EHR) yenye vipimo vilivyochapishwa, msimbo chanzo na kumbukumbu ya hatari za kliniki. Mahitaji ya usanifu yanajumuisha rekodi ya kliniki inayoongezewa tu, ukaguzi wa ufikiaji wote, na ulinganishaji wa wagonjwa unaorekodi sababu za kila uamuzi. Sehemu kubwa ya utendaji uliopangwa bado haujajengwa, na programu hii haifai kwa matumizi ya kliniki.
 
 ## Kanuni za usanifu
 

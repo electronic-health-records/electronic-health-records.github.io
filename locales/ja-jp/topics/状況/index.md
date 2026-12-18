@@ -2,7 +2,7 @@
 
 ビルドの状況、レビューの状況、プロジェクトの数値。
 
-2026年11月5日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
+2026年11月5日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
 
 ## 概要
 
@@ -14,7 +14,7 @@
 - 役割と権限の表は最初のたたき台であり、臨床的なレビューを受けていません。
 - 臨床医、弁護士、データ保護責任者のいずれも、仕様をレビューしていません。
 - 翻訳は、話者が確認するまでは機械で書かれています。
-- [ハザードログ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv)は公開されています。
+- [ハザードログ](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv)は公開されています。
 
 ## 数値
 

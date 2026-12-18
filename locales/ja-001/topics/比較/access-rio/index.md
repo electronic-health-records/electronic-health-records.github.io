@@ -24,4 +24,4 @@ Access Rio は、以前は Servelec Rio と呼ばれ、The Access Group が販�
 
 法的地位は、その根拠となる権限を伴う日付付きの記録にすべきです。あるチームからの退院でケア経路を閉じるべきではありません。複数のプロファイルを持つ単一の記録は、このプロジェクトの計画に近いものです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [すべての比較](@/比較/)

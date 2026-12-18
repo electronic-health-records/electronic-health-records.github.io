@@ -24,4 +24,4 @@
 
 قد تحتاج المواقع الأصغر إلى خيار مستضاف، لذا ينبغي توثيق الحد الأدنى من النشر. وسيحتاج أي ملخص مولَّد إلى روابط للمصادر وإلى توقيع الطبيب.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [كل المقارنات](@/المقارنة/)

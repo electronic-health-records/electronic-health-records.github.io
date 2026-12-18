@@ -8,8 +8,8 @@ This site keeps two settings in your browser's local storage, and only after you
 
 | Key | What it holds | Example |
 |---|---|---|
-| `epr-theme` | The color theme you chose, or `system` to follow your device's light or dark setting | `dark` |
-| `epr-text-size` | The text size you chose | `large` |
+| `ehr-theme` | The color theme you chose, or `system` to follow your device's light or dark setting | `dark` |
+| `ehr-text-size` | The text size you chose | `large` |
 
 Each value is one word from a short list. It names a setting, not a person: it holds no name, account, address, identifier or record of the pages you read. A first visit stores nothing until you change a setting.
 

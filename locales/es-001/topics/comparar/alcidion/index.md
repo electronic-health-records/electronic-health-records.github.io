@@ -24,4 +24,4 @@ La atención hospitalaria aguda y el flujo de urgencias son sus puntos fuertes d
 
 Los módulos que se compran por separado son una posible vía de adopción. El diseño de derivaciones de circuito cerrado también podría aplicarse a los resultados, y conviene planificar pronto una evaluación.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Todas las comparaciones](@/comparar/)

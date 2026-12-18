@@ -24,4 +24,4 @@ Chăm sóc cấp tính là cốt lõi. Một mô-đun Care Manager bao phủ ch�
 
 Việc không giao được mà không bị phát hiện là một rủi ro then chốt, nên theo dõi vòng khép kín cần mở rộng sang thư. Các sản phẩm bị ngừng theo thời gian, nên định dạng hồ sơ và đường di chuyển cần được lên kế hoạch từ đầu.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Tất cả các so sánh](@/so-sánh/)

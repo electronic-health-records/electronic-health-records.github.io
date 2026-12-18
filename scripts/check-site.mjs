@@ -33,7 +33,7 @@ for (const page of pages) {
 		if (titles.has(title) && !/en-001/.test(titles.get(title))) problems.push(`${page}: same title as ${titles.get(title)}`);
 		titles.set(title, page);
 	}
-	if (html.includes('%epr.lang%') || html.includes('%epr.dir%')) problems.push(`${page}: language placeholder left in`);
+	if (html.includes('%ehr.lang%') || html.includes('%ehr.dir%')) problems.push(`${page}: language placeholder left in`);
 	if (!html.includes(`dir="${/\/(ar|ur)-/.test(page) ? 'rtl' : 'ltr'}"`)) problems.push(`${page}: wrong text direction`);
 	if (locale && !html.match(new RegExp(`<html lang="${locale}"`, 'i'))) problems.push(`${page}: wrong html lang`);
 	for (const [, href] of html.matchAll(/href="(\/[^"#?]*)/g)) {

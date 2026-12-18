@@ -7,8 +7,8 @@ Langkah-langkahnya memakai data contoh. Jangan gunakan data pasien yang sebenarn
 ## Langkah 1: ambil kode
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Langkah 2: buat dua rekam
@@ -58,7 +58,7 @@ cargo test
 
 ## Langkah 6: langkah berikutnya
 
-- **Antarmuka klinisi:** di `electronic-patient-record-ui-with-svelte`, jalankan `pnpm install` lalu `pnpm dev`. Memerlukan Node 26 dan pnpm, serta API untuk data langsung.
-- **API:** mewajibkan login, jadi memerlukan penyedia identitas. [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) berisi perintahnya, dan [Keycloak untuk pengembangan](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) berisi sisanya.
-- **Spesifikasi:** mulai dari [indeks](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Antarmuka klinisi:** di `electronic-health-record-ui-with-svelte`, jalankan `pnpm install` lalu `pnpm dev`. Memerlukan Node 26 dan pnpm, serta API untuk data langsung.
+- **API:** mewajibkan login, jadi memerlukan penyedia identitas. [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) berisi perintahnya, dan [Keycloak untuk pengembangan](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) berisi sisanya.
+- **Spesifikasi:** mulai dari [indeks](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Berkontribusi:** lihat [tentang](@/tentang/).

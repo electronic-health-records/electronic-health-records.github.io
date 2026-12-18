@@ -24,4 +24,4 @@ Dedalus は 1982 年にフィレンツェで設立され、40 か国に 7,700 �
 
 気付かれない未配達は重大なリスクであるため、閉ループの追跡は書簡にも広げるべきです。製品は時とともに廃止されるので、記録の形式と移行の道筋を最初から計画すべきです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [すべての比較](@/比較/)

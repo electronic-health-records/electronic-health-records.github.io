@@ -55,7 +55,7 @@ Each of these has a specification or research page, and no code yet.
 - Care pathways designed and redesigned by clinicians
 - Setting profiles for acute, community and mental health, and specialty views
 - Mobile layouts for the record
-- A training environment and a [training overlay](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- A training environment and a [training overlay](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Bulk import and FHIR bulk export
 - Backup and restore
 

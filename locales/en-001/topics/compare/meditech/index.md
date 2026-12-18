@@ -24,4 +24,4 @@ Acute and small or rural hospitals are its main footprint. The vendor also lists
 
 Smaller sites may need a hosted option, so the minimum deployment should be documented. Any generated summary would need source links and clinician sign-off.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [All comparisons](@/compare/)

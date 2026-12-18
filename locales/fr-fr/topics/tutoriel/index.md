@@ -7,8 +7,8 @@ Les étapes utilisent des données d’exemple. N’utilisez pas de données ré
 ## Étape 1 : obtenir le code
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Étape 2 : créer deux dossiers
@@ -58,7 +58,7 @@ cargo test
 
 ## Étape 6 : et ensuite
 
-- **Interface pour cliniciens :** dans `electronic-patient-record-ui-with-svelte`, exécutez `pnpm install` puis `pnpm dev`. Elle nécessite Node 26 et pnpm, ainsi que l’API pour les données en direct.
-- **L’API :** elle impose une connexion, donc il faut un fournisseur d’identité. Le [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) donne les commandes, et [Keycloak pour le développement](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) donne le reste.
-- **La spécification :** commencez par l’[index](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Interface pour cliniciens :** dans `electronic-health-record-ui-with-svelte`, exécutez `pnpm install` puis `pnpm dev`. Elle nécessite Node 26 et pnpm, ainsi que l’API pour les données en direct.
+- **L’API :** elle impose une connexion, donc il faut un fournisseur d’identité. Le [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) donne les commandes, et [Keycloak pour le développement](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) donne le reste.
+- **La spécification :** commencez par l’[index](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Contribuer :** voir [à propos](@/à-propos/).

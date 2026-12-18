@@ -24,4 +24,4 @@ L’assistenza acuta è il suo nucleo. Un modulo Care Manager copre un’assiste
 
 La mancata consegna non rilevata è un rischio chiave, quindi il tracciamento a ciclo chiuso dovrebbe estendersi alle lettere. I prodotti vengono ritirati col tempo, quindi il formato della cartella e un percorso di migrazione dovrebbero essere pianificati fin dall’inizio.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Tutti i confronti](@/confronto/)

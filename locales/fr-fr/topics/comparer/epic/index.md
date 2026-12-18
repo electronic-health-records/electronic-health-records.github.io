@@ -24,4 +24,4 @@ Les soins aigus et ambulatoires sont son marché principal. Un usage communautai
 
 Atteindre une ampleur comparable prendrait des années ; l’ordre de travail de la spécification est donc maintenu. Tout modèle d’aide à la décision nécessiterait une validation locale, et les messages automatiques doivent être limités.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Toutes les comparaisons](@/comparer/)

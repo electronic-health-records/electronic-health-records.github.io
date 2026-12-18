@@ -2,7 +2,7 @@
 
 Stato della compilazione, stato delle revisioni e cifre del progetto.
 
-Un’istantanea del 5 novembre 2026. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
+Un’istantanea del 5 novembre 2026. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
 
 ## Riepilogo
 
@@ -14,7 +14,7 @@ Il progetto è una struttura di base. Esiste codice per le voci sotto «Realizza
 - Le tabelle di ruoli e permessi sono una prima bozza e non hanno avuto revisione clinica.
 - Nessun clinico, giurista o responsabile della protezione dei dati ha rivisto le specifiche.
 - Le traduzioni sono scritte a macchina finché un madrelingua non le rivede.
-- Il [registro dei rischi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) è pubblico.
+- Il [registro dei rischi](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) è pubblico.
 
 ## Cifre
 

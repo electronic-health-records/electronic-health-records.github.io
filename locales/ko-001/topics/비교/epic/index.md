@@ -24,4 +24,4 @@ Epic Systems는 1979년에 설립된 미국 비상장 기업입니다. 제품에
 
 비슷한 폭을 갖추려면 수년이 걸리므로 명세에 있는 작업 순서는 그대로 유지합니다. 의사 결정 지원 모델에는 현지 검증이 필요하며, 자동 메시지는 제한해야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [모든 비교](@/비교/)

@@ -24,4 +24,4 @@ Les soins hospitaliers aigus sont son marché principal. L’adéquation aux urg
 
 Un inspecteur général américain a rapporté en 2022 qu’un défaut d’acheminement laissait des prescriptions dans une file non surveillée. Ce projet devrait donc tester les prescriptions envoyées vers des destinations sans responsable, et définir tôt le comportement en cas d’indisponibilité.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Toutes les comparaisons](@/comparer/)

@@ -24,4 +24,4 @@ Dedalus की स्थापना 1982 में फ़्लोरेंस 
 
 बिना पता चले डिलीवरी न होना एक प्रमुख जोखिम है, इसलिए बंद-लूप ट्रैकिंग का विस्तार पत्रों तक होना चाहिए। उत्पाद समय के साथ बंद होते हैं, इसलिए रिकॉर्ड प्रारूप और माइग्रेशन मार्ग की योजना शुरू से बनानी चाहिए।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [सभी तुलनाएँ](@/तुलना/)

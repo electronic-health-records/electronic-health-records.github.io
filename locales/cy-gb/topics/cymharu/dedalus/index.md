@@ -24,4 +24,4 @@ Gofal acíwt yw ei graidd. Mae modiwl Care Manager yn cwmpasu gofal tebyg i ofal
 
 Mae methiant i gyflwyno heb ei ganfod yn risg allweddol, felly dylai olrhain dolen gaeedig ymestyn i lythyrau. Mae cynhyrchion yn dod i ben dros amser, felly dylid cynllunio fformat y cofnod a llwybr mudo o’r dechrau.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Pob cymhariaeth](@/cymharu/)

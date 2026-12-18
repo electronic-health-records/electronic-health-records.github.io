@@ -1,5 +1,5 @@
 {
-	"brand": "Rekodi ya Kielektroniki ya Mgonjwa",
+	"brand": "Rekodi ya Kielektroniki ya Afya",
 	"notice": "Programu kabla ya kutolewa. Si kwa matumizi ya kliniki. Usiweke data halisi za wagonjwa.",
 	"machineNotice": "Tafsiri hii imeandikwa na mashine na bado haijakaguliwa na mzungumzaji wa Kiswahili. Toleo la Kiingereza ndilo linalozingatiwa.",
 	"skip": "Ruka hadi maudhui",
@@ -41,7 +41,7 @@
 		"source": "Msimbo chanzo kwenye GitHub",
 		"licence": "Leseni",
 		"privacy": "Faragha",
-		"independent": "Mradi huru. Hauhusiani na NHS, serikali yoyote au msambazaji yeyote wa rekodi za kielektroniki za wagonjwa, wala haujaidhinishwa nao. Si kwa matumizi ya kliniki."
+		"independent": "Mradi huru. Hauhusiani na NHS, serikali yoyote au msambazaji yeyote wa rekodi za kielektroniki za afya, wala haujaidhinishwa nao. Si kwa matumizi ya kliniki."
 	},
 	"search": {
 		"empty": "Tumia kitufe cha kutafuta kwenye kichwa.",

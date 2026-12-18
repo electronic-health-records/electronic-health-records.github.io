@@ -8,8 +8,8 @@ Dette websted gemmer to indstillinger i browserens lokale lager, og først efter
 
 | Nøgle | Hvad den indeholder | Eksempel |
 |---|---|---|
-| `epr-theme` | Det farvetema, du valgte, eller `system` for at følge enhedens lyse eller mørke indstilling | `dark` |
-| `epr-text-size` | Den tekststørrelse, du valgte | `large` |
+| `ehr-theme` | Det farvetema, du valgte, eller `system` for at følge enhedens lyse eller mørke indstilling | `dark` |
+| `ehr-text-size` | Den tekststørrelse, du valgte | `large` |
 
 Hver værdi er ét ord fra en kort liste. Den navngiver en indstilling, ikke en person: den indeholder intet navn, ingen konto, adresse eller identifikator og ingen oversigt over de sider, du læser. Et første besøg gemmer intet, før du ændrer en indstilling.
 

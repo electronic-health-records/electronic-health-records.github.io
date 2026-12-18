@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="%epr.lang%" dir="%epr.dir%" data-theme="light">
+<html lang="%ehr.lang%" dir="%ehr.dir%" data-theme="light">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,7 +14,7 @@
 			// choice, follows the device's light or dark setting, as the theme picker does once it runs.
 			(function () {
 				try {
-					var theme = localStorage.getItem('epr-theme');
+					var theme = localStorage.getItem('ehr-theme');
 					if (!theme || theme === 'system') {
 						theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 					}
@@ -22,7 +22,7 @@
 						document.documentElement.dataset.theme = theme;
 						document.getElementById('lily-theme').href = '/themes/' + theme + '.css';
 					}
-					var size = localStorage.getItem('epr-text-size');
+					var size = localStorage.getItem('ehr-text-size');
 					if (size && /^[a-z-]+$/.test(size)) document.documentElement.dataset.textSize = size;
 				} catch (e) {
 					// Storage unavailable: keep the defaults.

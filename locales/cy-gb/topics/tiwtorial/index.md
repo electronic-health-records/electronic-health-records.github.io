@@ -7,8 +7,8 @@ Mae’r camau’n defnyddio data sampl. Peidiwch â defnyddio data cleifion go i
 ## Cam 1: cael y cod
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Cam 2: creu dau gofnod
@@ -58,7 +58,7 @@ cargo test
 
 ## Cam 6: camau nesaf
 
-- **Rhyngwyneb clinigwyr:** yn `electronic-patient-record-ui-with-svelte`, rhedwch `pnpm install` yna `pnpm dev`. Mae angen Node 26 a pnpm arno, a’r API ar gyfer data byw.
-- **Yr API:** mae’n gorfodi mewngofnodi, felly mae angen darparwr hunaniaeth arno. Mae’r gorchmynion yn y [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md), a’r gweddill yn [Keycloak ar gyfer datblygu](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md).
-- **Y fanyleb:** dechreuwch yn y [mynegai](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Rhyngwyneb clinigwyr:** yn `electronic-health-record-ui-with-svelte`, rhedwch `pnpm install` yna `pnpm dev`. Mae angen Node 26 a pnpm arno, a’r API ar gyfer data byw.
+- **Yr API:** mae’n gorfodi mewngofnodi, felly mae angen darparwr hunaniaeth arno. Mae’r gorchmynion yn y [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md), a’r gweddill yn [Keycloak ar gyfer datblygu](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md).
+- **Y fanyleb:** dechreuwch yn y [mynegai](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Cyfrannu:** gweler [ynghylch](@/ynghylch/).

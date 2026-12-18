@@ -24,4 +24,4 @@ EMIS 開發 EMIS Web、EMIS-X 和 Patient Access 應用。其所有權在 2023 �
 
 2024 年和 2026 年都有中斷的報道，因此應規定降級模式，包括只讀存取和紙質備用。未送達的信件應被標記，每次共用所依據的協議也應記錄。
 
-[閱讀完整筆記及來源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [全部比較](@/比較/)
+[閱讀完整筆記及來源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [全部比較](@/比較/)

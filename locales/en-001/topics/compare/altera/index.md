@@ -24,4 +24,4 @@ Acute care is the core of Sunrise in NHS trusts. TouchWorks is an ambulatory pro
 
 Comparable breadth has taken suppliers decades, so scope should stay narrow. AI-drafted notes should be treated as a clinical-risk feature, with hazard-log entries and a distinct provenance state.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [All comparisons](@/compare/)

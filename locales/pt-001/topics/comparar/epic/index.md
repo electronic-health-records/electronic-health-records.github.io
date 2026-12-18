@@ -24,4 +24,4 @@ O cuidado agudo e o ambulatorial são seu mercado principal. Uso comunitário é
 
 Uma amplitude comparável levaria anos, então a ordem de trabalho da especificação permanece. Qualquer modelo de apoio à decisão precisaria de validação local, e as mensagens automáticas precisam ser limitadas.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Todas as comparações](@/comparar/)

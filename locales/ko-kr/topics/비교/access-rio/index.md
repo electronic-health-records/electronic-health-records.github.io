@@ -24,4 +24,4 @@ Access Rio는 이전 이름이 Servelec Rio이며 The Access Group이 판매합�
 
 법적 지위는 근거가 되는 권한과 함께 날짜가 기록된 항목이어야 합니다. 한 팀에서 퇴원해도 진료 경로가 종료되어서는 안 됩니다. 여러 프로필을 가진 단일 기록은 이 프로젝트의 계획에 가깝습니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [모든 비교](@/비교/)

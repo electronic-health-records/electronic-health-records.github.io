@@ -24,4 +24,4 @@ Akut behandling er kernen. Et Care Manager-modul dækker behandling af nærsundh
 
 Uopdaget manglende levering er en central risiko, så sporing med lukket kredsløb bør udvides til breve. Produkter udfases med tiden, så journalformatet og en migreringsvej bør planlægges fra starten.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Alle sammenligninger](@/sammenlign/)

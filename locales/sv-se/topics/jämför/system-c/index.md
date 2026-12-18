@@ -6,7 +6,7 @@ En anteckning byggd på offentliga källor, läst den 4 november 2026. Inget av 
 
 ## Vad det är
 
-System Cs produkter omfattar EPJ:n CareFlow, tidigare Medway, BadgerNet Maternity and Neonatal, ChemoCare och socialvårdssystemen Liquidlogic. Graphnet, som levererar delade vårdjournaler, är ett separat företag inom samma allians.
+System Cs produkter omfattar EHR:n CareFlow, tidigare Medway, BadgerNet Maternity and Neonatal, ChemoCare och socialvårdssystemen Liquidlogic. Graphnet, som levererar delade vårdjournaler, är ett separat företag inom samma allians.
 
 ## Vårdmiljöer
 
@@ -16,7 +16,7 @@ Leverantören anger akutvård, akutmottagning, operationssalar, öppenvård och 
 
 | Område | System C | Det här projektet i dag |
 |---|---|---|
-| Omfattning | Akut EPJ, apotek, mödravård och socialvård | Stomme: identitet, samtycke, allergier, observationer, remisser, granskning |
+| Omfattning | Akut EHR, apotek, mödravård och socialvård | Stomme: identitet, samtycke, allergier, observationer, remisser, granskning |
 | Interoperabilitet | FHIR påstås; NHS-datastandarder | FHIR R4- och R5-läsning för tre resurser; inkommande HL7 v2 ADT |
 | Mobil och patientåtkomst | Appen Connect (leverantör) | Mobil layout och patientportal är inte byggda |
 
@@ -24,4 +24,4 @@ Leverantören anger akutvård, akutmottagning, operationssalar, öppenvård och 
 
 Omfattningen bör hållas smal, eftersom jämförbar bredd skulle ta år. Läkemedelssäkerhet kräver en egen riskanalys. Separata produkter för mödravård och onkologi tyder på att specialitetsvyer kan behöva egna datastrukturer.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Alla jämförelser](@/jämför/)

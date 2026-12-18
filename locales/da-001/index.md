@@ -1,8 +1,8 @@
-# Elektronisk patientjournal med åben kildekode
+# Elektronisk sundhedsjournal med åben kildekode
 
 Software til longitudinelle patientjournaler, udviklet offentligt under åbne licenser.
 
-Projektet udvikler en elektronisk patientjournal (EPJ) med en offentliggjort specifikation, kildekode og en klinisk risikolog. Designkravene omfatter en klinisk journal, hvor der kun kan tilføjes, audit af al adgang og patientmatchning, der registrerer begrundelsen for hver afgørelse. Det meste af den planlagte funktionalitet er endnu ikke bygget, og softwaren er ikke egnet til klinisk brug.
+Projektet udvikler en elektronisk sundhedsjournal (EHR) med en offentliggjort specifikation, kildekode og en klinisk risikolog. Designkravene omfatter en klinisk journal, hvor der kun kan tilføjes, audit af al adgang og patientmatchning, der registrerer begrundelsen for hver afgørelse. Det meste af den planlagte funktionalitet er endnu ikke bygget, og softwaren er ikke egnet til klinisk brug.
 
 ## Designprincipper
 

@@ -24,4 +24,4 @@ Chăm sóc cấp tính và các bệnh viện nhỏ hoặc nông thôn là nền
 
 Các cơ sở nhỏ hơn có thể cần một lựa chọn được lưu trữ, nên cần ghi tài liệu về cách triển khai tối thiểu. Bất kỳ bản tóm tắt nào được sinh ra đều cần liên kết nguồn và sự duyệt của bác sĩ lâm sàng.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Tất cả các so sánh](@/so-sánh/)

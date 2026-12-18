@@ -24,4 +24,4 @@ Akut indlæggelse og flowet på skadestuen er de dokumenterede styrker. Journale
 
 Moduler, der købes hver for sig, er en mulig vej til indførelse. Designet af henvisninger med lukket kredsløb kunne også gælde svar, og en evaluering bør planlægges tidligt.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Alle sammenligninger](@/sammenlign/)

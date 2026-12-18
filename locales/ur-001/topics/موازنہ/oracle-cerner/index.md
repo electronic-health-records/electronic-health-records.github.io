@@ -24,4 +24,4 @@ Oracle نے 1979 میں قائم ہونے والی Cerner کو ایک ایسے �
 
 ایک امریکی انسپکٹر جنرل نے 2022 میں رپورٹ کیا کہ روٹنگ کی خرابی نے احکامات کو غیر نگرانی شدہ قطار میں چھوڑ دیا۔ اس لیے اس منصوبے کو بغیر مالک کی منزلوں پر بھیجے گئے احکامات کی جانچ کرنی چاہیے، اور بندش کے دوران رویہ جلد طے کرنا چاہیے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [تمام موازنے](@/موازنہ/)

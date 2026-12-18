@@ -24,4 +24,4 @@ A atenção primária é seu mercado principal. Os módulos comunitário e de sa
 
 Erros documentados em 2018 indicam que uma preferência registrada deveria ser testada de ponta a ponta. O partilha poderia ser modelado como duas direções explícitas, cada uma com uma base registrada, e o status legal em saúde mental como um registo, e não como uma marcação.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Todas as comparações](@/comparar/)

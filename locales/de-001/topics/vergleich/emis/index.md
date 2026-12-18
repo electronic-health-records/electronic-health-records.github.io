@@ -24,4 +24,4 @@ Die Primärversorgung ist der Kernmarkt. Die Gemeindeversorgung ist ein eigenes 
 
 Ausfälle wurden 2024 und 2026 gemeldet, daher sollte ein Notbetrieb spezifiziert werden, mit Nur-Lese-Zugriff und Papier als Rückfall. Nicht zugestellte Briefe sollten markiert und die Vereinbarung hinter jeder Weitergabe festgehalten werden.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Alle Vergleiche](@/vergleich/)

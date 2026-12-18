@@ -24,4 +24,4 @@ EMIS، EMIS Web، EMIS-X اور Patient Access ایپ بناتا ہے۔ اس ک�
 
 2024 اور 2026 میں رکاوٹیں رپورٹ ہوئیں، اس لیے صرف پڑھنے کی رسائی اور کاغذی متبادل کے ساتھ ایک محدود موڈ طے ہونا چاہیے۔ نہ پہنچنے والے خطوط کو نشان زد کرنا چاہیے، اور ہر اشتراک کے پیچھے معاہدے کو درج کرنا چاہیے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [تمام موازنے](@/موازنہ/)

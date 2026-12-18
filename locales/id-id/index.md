@@ -1,8 +1,8 @@
-# Rekam medis elektronik sumber terbuka
+# Rekam kesehatan elektronik sumber terbuka
 
 Perangkat lunak untuk rekam medis pasien longitudinal, dikembangkan secara terbuka di bawah lisensi terbuka.
 
-Proyek ini mengembangkan rekam medis elektronik (RME) dengan spesifikasi yang dipublikasikan, kode sumber, dan log bahaya klinis. Persyaratan desainnya mencakup rekam klinis yang hanya bisa ditambah, audit atas semua akses, dan pencocokan pasien yang mencatat alasan setiap keputusan. Sebagian besar fungsi yang direncanakan belum dibuat, dan perangkat lunak ini tidak cocok untuk penggunaan klinis.
+Proyek ini mengembangkan rekam kesehatan elektronik (RKE) dengan spesifikasi yang dipublikasikan, kode sumber, dan log bahaya klinis. Persyaratan desainnya mencakup rekam klinis yang hanya bisa ditambah, audit atas semua akses, dan pencocokan pasien yang mencatat alasan setiap keputusan. Sebagian besar fungsi yang direncanakan belum dibuat, dan perangkat lunak ini tidak cocok untuk penggunaan klinis.
 
 ## Prinsip desain
 

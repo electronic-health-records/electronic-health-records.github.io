@@ -24,4 +24,4 @@
 
 تركزت الصعوبات المُبلغ عنها عند بدء التشغيل على جودة البيانات والإبلاغ عن أوقات الانتظار، لذا ينبغي اختبار بيانات الترحيل مبكرًا. ويمثل التطبيق مجلسًا تلو مجلس في اسكتلندا نموذجًا للتدرج بحسب البيئة.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [كل المقارنات](@/المقارنة/)

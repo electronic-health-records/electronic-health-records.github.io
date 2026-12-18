@@ -2,7 +2,7 @@
 
 বিল্ডের অবস্থা, পর্যালোচনার অবস্থা ও প্রকল্পের সংখ্যা।
 
-২০২৬ সালের ৫ নভেম্বরের একটি আলোকচিত্র। হালনাগাদ সংস্করণ হলো তৈরি করা [বাস্তবায়নের অবস্থা](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), এবং [পরিবর্তন-লগ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) জানায় প্রতিটি পরিবর্তন কী করেনি বা যাচাই করেনি।
+২০২৬ সালের ৫ নভেম্বরের একটি আলোকচিত্র। হালনাগাদ সংস্করণ হলো তৈরি করা [বাস্তবায়নের অবস্থা](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), এবং [পরিবর্তন-লগ](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) জানায় প্রতিটি পরিবর্তন কী করেনি বা যাচাই করেনি।
 
 ## সারসংক্ষেপ
 
@@ -14,7 +14,7 @@
 - ভূমিকা ও অনুমতির সারণি প্রথম খসড়া এবং ক্লিনিক্যাল পর্যালোচনা হয়নি।
 - কোনো ক্লিনিশিয়ান, আইনজীবী বা তথ্য সুরক্ষা কর্মকর্তা স্পেসিফিকেশন পর্যালোচনা করেননি।
 - বক্তারা পর্যালোচনা করার আগে পর্যন্ত অনুবাদ যন্ত্রের লেখা।
-- [ঝুঁকির লগ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) প্রকাশ্য।
+- [ঝুঁকির লগ](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) প্রকাশ্য।
 
 ## সংখ্যা
 

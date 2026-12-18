@@ -24,4 +24,4 @@ A saúde mental é seu mercado principal, com a Mental Health Act como motor do 
 
 A situação legal deveria ser um registo datado, com sua autoridade. A alta de uma equipa não deveria encerrar a linha de cuidado. Um único registo com vários perfis se aproxima do plano deste projeto.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Todas as comparações](@/comparar/)

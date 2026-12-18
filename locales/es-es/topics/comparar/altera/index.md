@@ -24,4 +24,4 @@ La atención aguda es el núcleo de Sunrise en los trusts del NHS. TouchWorks es
 
 Una amplitud comparable ha costado décadas a los proveedores, por lo que el alcance debe seguir siendo reducido. Las notas redactadas por IA deben tratarse como una función de riesgo clínico, con entradas en el registro de peligros y un estado de procedencia propio.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Todas las comparaciones](@/comparar/)

@@ -24,4 +24,4 @@ Il fornitore indica assistenza acuta, emergenza, sale operatorie, ambulatori e f
 
 L’ambito dovrebbe restare ristretto, perché un’ampiezza comparabile richiederebbe anni. La sicurezza dei farmaci richiede una propria analisi dei rischi. Prodotti separati per maternità e oncologia suggeriscono che le viste per specialità possano richiedere proprie strutture di dati.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Tutti i confronti](@/confronto/)

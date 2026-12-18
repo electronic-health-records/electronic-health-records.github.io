@@ -2,7 +2,7 @@
 
 构建状态、审查状态和项目数据。
 
-2026 年 11 月 5 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
+2026 年 11 月 5 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
 
 ## 概要
 
@@ -14,7 +14,7 @@
 - 角色和权限表只是初稿，未经过临床审查。
 - 没有临床医生、律师或数据保护官审查过这些规范。
 - 译文由机器撰写，直到有使用该语言的人审校。
-- [危害日志](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv)是公开的。
+- [危害日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv)是公开的。
 
 ## 数据
 

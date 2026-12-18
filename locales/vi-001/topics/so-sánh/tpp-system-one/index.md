@@ -24,4 +24,4 @@ Chăm sóc ban đầu là thị trường cốt lõi. Các mô-đun cộng đồ
 
 Các lỗi được ghi nhận năm 2018 cho thấy một ưu tiên đã ghi cần được kiểm thử từ đầu đến cuối. Việc chia sẻ có thể được mô hình hóa thành hai chiều tường minh, mỗi chiều có căn cứ được ghi lại, và tình trạng pháp lý trong sức khỏe tâm thần là một bản ghi chứ không phải một cờ.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Tất cả các so sánh](@/so-sánh/)

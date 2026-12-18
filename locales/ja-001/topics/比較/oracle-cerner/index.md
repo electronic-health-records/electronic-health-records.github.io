@@ -24,4 +24,4 @@ Oracle は 1979 年設立の Cerner を買収し、2022 年 6 月に完了して
 
 米国の監察官は 2022 年に、ルーティングの欠陥によってオーダーが監視されていないキューに残ったと報告しました。このプロジェクトでは、担当者のいない宛先に送られたオーダーをテストし、ダウンタイム時の動作を早期に定義すべきです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [すべての比較](@/比較/)

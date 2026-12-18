@@ -24,4 +24,4 @@ SystmOne은 리즈의 The Phoenix Partnership(TPP)가 만듭니다. 모듈식이
 
 2018년에 문서화된 오류는 기록된 선호를 종단 간으로 테스트해야 함을 보여 줍니다. 공유는 각각 기록된 근거를 가진 두 개의 명시적 방향으로 모델링할 수 있으며, 정신건강의 법적 지위는 플래그가 아니라 기록으로 다룰 수 있습니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [모든 비교](@/비교/)

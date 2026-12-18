@@ -24,4 +24,4 @@ Die akute stationäre Versorgung ist der Kernmarkt. Die Eignung für Notfall, Ge
 
 Ein Generalinspekteur der USA berichtete 2022, dass ein Fehler bei der Weiterleitung Anordnungen in einer nicht überwachten Warteschlange liegen ließ. Dieses Projekt sollte daher Anordnungen an Ziele ohne Verantwortliche testen und das Verhalten bei Ausfällen früh festlegen.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Alle Vergleiche](@/vergleich/)

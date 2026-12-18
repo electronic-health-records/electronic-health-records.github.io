@@ -24,4 +24,4 @@ Akutvård samt små eller lantliga sjukhus är huvudfästet. Leverantören anger
 
 Mindre enheter kan behöva ett hostat alternativ, så minimidriftsättningen bör dokumenteras. Varje genererad sammanfattning skulle behöva källänkar och godkännande av en kliniker.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Alla jämförelser](@/jämför/)

@@ -2,7 +2,7 @@
 
 Build-Stand, Prüfstand und Projektzahlen.
 
-Eine Momentaufnahme vom 5. November 2026. Die aktuelle Fassung ist der erzeugte [Umsetzungsstand](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), und das [Änderungsprotokoll](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nennt, was jede Änderung nicht getan oder überprüft hat.
+Eine Momentaufnahme vom 5. November 2026. Die aktuelle Fassung ist der erzeugte [Umsetzungsstand](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), und das [Änderungsprotokoll](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) nennt, was jede Änderung nicht getan oder überprüft hat.
 
 ## Zusammenfassung
 
@@ -14,7 +14,7 @@ Das Projekt ist ein Gerüst. Für die Punkte unter „Gebaut“ auf der [Funktio
 - Die Tabellen für Rollen und Berechtigungen sind ein erster Entwurf und wurden klinisch nicht geprüft.
 - Weder Klinikpersonal noch Juristen noch Datenschutzbeauftragte haben die Spezifikationen geprüft.
 - Übersetzungen sind maschinell erstellt, bis Sprechende sie prüfen.
-- Das [Gefährdungsprotokoll](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) ist öffentlich.
+- Das [Gefährdungsprotokoll](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) ist öffentlich.
 
 ## Zahlen
 

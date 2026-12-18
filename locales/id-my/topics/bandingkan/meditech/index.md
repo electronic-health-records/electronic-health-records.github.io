@@ -24,4 +24,4 @@ Perawatan akut dan rumah sakit kecil atau pedesaan adalah jejak utamanya. Vendor
 
 Lokasi yang lebih kecil mungkin memerlukan opsi yang dihosting, sehingga penerapan minimum perlu didokumentasikan. Setiap ringkasan yang dihasilkan memerlukan tautan sumber dan persetujuan klinisi.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Semua perbandingan](@/bandingkan/)

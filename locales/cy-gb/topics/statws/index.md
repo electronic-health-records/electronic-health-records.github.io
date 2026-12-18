@@ -2,7 +2,7 @@
 
 Statws adeiladu, statws adolygu a ffigurau’r prosiect.
 
-Ciplun o 5 Tachwedd 2026. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
+Ciplun o 5 Tachwedd 2026. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
 
 ## Crynodeb
 
@@ -14,7 +14,7 @@ Sgaffald yw’r prosiect. Mae cod yn bodoli ar gyfer yr eitemau o dan "Wedi’i 
 - Drafft cyntaf yw’r tablau rolau a chaniatâd, ac nid ydynt wedi cael adolygiad clinigol.
 - Nid oes unrhyw glinigwr, cyfreithiwr na swyddog diogelu data wedi adolygu’r manylebau.
 - Peiriant sy’n ysgrifennu cyfieithiadau nes bydd siaradwr yn eu hadolygu.
-- Mae’r [log peryglon](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) yn gyhoeddus.
+- Mae’r [log peryglon](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) yn gyhoeddus.
 
 ## Ffigurau
 

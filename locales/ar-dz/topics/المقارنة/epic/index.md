@@ -24,4 +24,4 @@
 
 سيستغرق بلوغ اتساع مماثل سنوات، لذا يبقى ترتيب العمل في المواصفات قائمًا. وسيحتاج أي نموذج لدعم القرار إلى تحقق محلي، ويجب الحد من الرسائل الآلية.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [كل المقارنات](@/المقارنة/)

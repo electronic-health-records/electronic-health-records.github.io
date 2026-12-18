@@ -24,4 +24,4 @@ Les soins primaires sont son marché principal. Les modules communautaire et de 
 
 Des erreurs documentées en 2018 indiquent qu’une préférence enregistrée devrait être testée de bout en bout. Le partage pourrait être modélisé en deux sens explicites, chacun avec un fondement consigné, et le statut légal en santé mentale comme un enregistrement et non comme un indicateur.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Toutes les comparaisons](@/comparer/)

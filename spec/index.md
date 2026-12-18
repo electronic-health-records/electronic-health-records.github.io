@@ -14,7 +14,7 @@ A static site, deployed to GitHub Pages by GitHub Actions on each push to `main`
   them into `static/themes` at build time (the copies are not committed). The theme picker is `svelte-theme-picker` 0.4
   (forced under the bar by a pnpm override, as the bar asks for 0.3): *Follow this device* (`system`) is the first choice
   and the default, and `src/app.html` applies a stored choice, or the device's light or dark, before first paint.
-- **What the site stores** (the privacy page, linked from every footer, lists it): `epr-theme` and `epr-text-size` in
+- **What the site stores** (the privacy page, linked from every footer, lists it): `ehr-theme` and `ehr-text-size` in
   localStorage, written only when the visitor changes the setting. The theme picker can use localStorage or a cookie
   (`storageKey`, `cookieName`); the cookie is off, as a static site has no server to read it. The text-size picker writes
   its default on first load when given a key, so the layout keeps the size itself and skips the first `onChange`.

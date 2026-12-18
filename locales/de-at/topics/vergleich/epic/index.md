@@ -24,4 +24,4 @@ Akut- und ambulante Versorgung sind der Kernmarkt. Ein Einsatz in der Gemeindeve
 
 Vergleichbare Breite würde Jahre dauern, daher bleibt die Reihenfolge der Arbeiten in der Spezifikation bestehen. Jedes Entscheidungsunterstützungsmodell bräuchte eine lokale Validierung, und automatische Nachrichten müssen begrenzt werden.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Alle Vergleiche](@/vergleich/)

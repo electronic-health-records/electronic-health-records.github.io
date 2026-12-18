@@ -7,8 +7,8 @@
 ## Шаг 1: получите код
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Шаг 2: создайте две записи
@@ -58,7 +58,7 @@ cargo test
 
 ## Шаг 6: что дальше
 
-- **Интерфейс для клиницистов:** в `electronic-patient-record-ui-with-svelte` выполните `pnpm install`, затем `pnpm dev`. Нужны Node 26 и pnpm, а для живых данных — API.
-- **API:** он требует входа, поэтому нужен поставщик удостоверений. Команды есть в [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md), а остальное — в [Keycloak для разработки](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md).
-- **Спецификация:** начните с [оглавления](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Интерфейс для клиницистов:** в `electronic-health-record-ui-with-svelte` выполните `pnpm install`, затем `pnpm dev`. Нужны Node 26 и pnpm, а для живых данных — API.
+- **API:** он требует входа, поэтому нужен поставщик удостоверений. Команды есть в [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md), а остальное — в [Keycloak для разработки](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md).
+- **Спецификация:** начните с [оглавления](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Участие:** см. [о проекте](@/о-проекте/).

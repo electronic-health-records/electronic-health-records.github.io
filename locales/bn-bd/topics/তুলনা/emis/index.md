@@ -24,4 +24,4 @@ EMIS তৈরি করে EMIS Web, EMIS-X ও Patient Access অ্যাপ�
 
 ২০২৪ ও ২০২৬ সালে বিভ্রাট জানানো হয়েছে, তাই শুধু-পড়ার প্রবেশ ও কাগজের বিকল্পসহ একটি সীমিত অবস্থা নির্দিষ্ট করা উচিত। পৌঁছাননি এমন চিঠি চিহ্নিত করা এবং প্রতিটি ভাগাভাগির পেছনের চুক্তি লিখে রাখা উচিত।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [সব তুলনা](@/তুলনা/)

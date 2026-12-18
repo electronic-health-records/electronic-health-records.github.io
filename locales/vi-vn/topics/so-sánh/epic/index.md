@@ -24,4 +24,4 @@ Chăm sóc cấp tính và ngoại trú là thị trường cốt lõi. Việc d
 
 Độ rộng tương đương sẽ mất nhiều năm, nên thứ tự công việc trong đặc tả được giữ nguyên. Bất kỳ mô hình hỗ trợ quyết định nào cũng cần kiểm định tại chỗ, và các thông điệp tự động cần được giới hạn.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Tất cả các so sánh](@/so-sánh/)

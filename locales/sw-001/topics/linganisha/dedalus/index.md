@@ -24,4 +24,4 @@ Huduma ya papo hapo ndiyo kiini. Moduli ya Care Manager inashughulikia huduma ya
 
 Kutofikishwa bila kugunduliwa ni hatari kuu, kwa hiyo ufuatiliaji wa mzunguko uliofungwa unapaswa kufikia barua pia. Bidhaa huondolewa kadiri muda unavyopita, kwa hiyo muundo wa rekodi na njia ya uhamishaji vinapaswa kupangwa tangu mwanzo.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Ulinganisho wote](@/linganisha/)

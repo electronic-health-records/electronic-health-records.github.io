@@ -55,7 +55,7 @@ Patient, AllergyIntolerance और Observation के लिए FHIR R4 और R
 - चिकित्सकों द्वारा डिज़ाइन और पुनः डिज़ाइन किए गए देखभाल मार्ग
 - तीव्र देखभाल, सामुदायिक देखभाल और मानसिक स्वास्थ्य के लिए सेटिंग प्रोफ़ाइल, और विशेषज्ञता के अनुसार दृश्य
 - रिकॉर्ड के लिए मोबाइल लेआउट
-- एक प्रशिक्षण वातावरण और एक [प्रशिक्षण ओवरले](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- एक प्रशिक्षण वातावरण और एक [प्रशिक्षण ओवरले](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - थोक आयात और FHIR थोक निर्यात
 - बैकअप और पुनर्स्थापना
 

@@ -24,4 +24,4 @@ SystmOne выпускает The Phoenix Partnership (TPP) в Лидсе. Она 
 
 Задокументированные ошибки 2018 года показывают, что записанное предпочтение нужно проверять сквозным образом. Обмен можно моделировать как два явных направления, каждое с записанным основанием, а правовой статус в психиатрии — как запись, а не как признак.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Все сравнения](@/сравнение/)

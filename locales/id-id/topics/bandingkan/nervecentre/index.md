@@ -1,12 +1,12 @@
 # Nervecentre
 
-RME akut untuk trust NHS, awalnya platform alur kerja seluler.
+RKE akut untuk trust NHS, awalnya platform alur kerja seluler.
 
 Catatan berdasarkan sumber publik, dibaca pada 4 November 2026. Tidak ada yang tertulis di sini yang diverifikasi dengan memakai produknya. Klaim vendor hanyalah klaim. Ini bukan ulasan produk, dan "tidak ditemukan" hanya berarti sumber yang dibaca tidak menyebutkannya.
 
 ## Apa itu
 
-Nervecentre bermula sebagai platform seluler untuk alur kerja klinis, tugas, dan observasi elektronik. Sebuah artikel konsultasi menyebut produk ini telah berkembang menjadi RME akut lengkap. Pers industri melaporkan kontrak panjang dengan beberapa trust NHS England.
+Nervecentre bermula sebagai platform seluler untuk alur kerja klinis, tugas, dan observasi elektronik. Sebuah artikel konsultasi menyebut produk ini telah berkembang menjadi RKE akut lengkap. Pers industri melaporkan kontrak panjang dengan beberapa trust NHS England.
 
 ## Lingkungan layanan
 
@@ -16,7 +16,7 @@ Bangsal akut memiliki bukti terkuat. Produk ini digunakan di beberapa trust terp
 
 | Bidang | Nervecentre | Proyek ini saat ini |
 |---|---|---|
-| Cakupan | RME akut, dilaporkan mencakup peresepan, pencatatan, tempat tidur, dan pemulangan | Kerangka: identitas, persetujuan, alergi, observasi, rujukan, audit |
+| Cakupan | RKE akut, dilaporkan mencakup peresepan, pencatatan, tempat tidur, dan pemulangan | Kerangka: identitas, persetujuan, alergi, observasi, rujukan, audit |
 | Interoperabilitas | API FHIR dan keselarasan dengan BaRS diklaim | Pembacaan FHIR R4 dan R5 untuk tiga sumber daya; HL7 v2 ADT masuk |
 | Seluler dan akses pasien | Perangkat genggam lebih dulu | Tata letak seluler dan portal pasien belum dibuat |
 
@@ -24,4 +24,4 @@ Bangsal akut memiliki bukti terkuat. Produk ini digunakan di beberapa trust terp
 
 Aturan eskalasi dan pembuatan tugas perlu diprioritaskan di atas pencatatan bagan. Laporan dari Nottingham menunjukkan bahwa Wi-Fi, dukungan perangkat, dan dukungan di luar jam kerja perlu diperlakukan sebagai persyaratan untuk penggunaan seluler.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/nervecentre/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/nervecentre/index.md) · [Semua perbandingan](@/bandingkan/)

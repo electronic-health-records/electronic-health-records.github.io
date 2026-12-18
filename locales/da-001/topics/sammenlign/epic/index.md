@@ -24,4 +24,4 @@ Akut og ambulant behandling er kernemarkedet. Brug i nærsundhed rapporteres ved
 
 Tilsvarende bredde ville tage år, så specifikationens arbejdsrækkefølge står fast. Enhver beslutningsstøttemodel ville kræve lokal validering, og automatiske meddelelser skal begrænses.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Alle sammenligninger](@/sammenlign/)

@@ -24,4 +24,4 @@ Le cure primarie sono il suo mercato principale. I moduli territoriale e di salu
 
 Errori documentati nel 2018 indicano che una preferenza registrata dovrebbe essere testata da un capo all’altro. La condivisione potrebbe essere modellata come due direzioni esplicite, ciascuna con una base registrata, e lo stato legale in salute mentale come una registrazione e non come un indicatore.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Tutti i confronti](@/confronto/)

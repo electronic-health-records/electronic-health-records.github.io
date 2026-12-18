@@ -16,7 +16,7 @@ System C の製品には、旧 Medway の CareFlow EPR、BadgerNet Maternity and
 
 | 項目 | System C | このプロジェクトの現状 |
 |---|---|---|
-| 範囲 | 急性期 EPR、薬局、母子保健、社会ケア | 骨組み: 本人確認、同意、アレルギー、観察、紹介、監査 |
+| 範囲 | 急性期 EHR、薬局、母子保健、社会ケア | 骨組み: 本人確認、同意、アレルギー、観察、紹介、監査 |
 | 相互運用性 | FHIR を主張、NHS のデータ標準 | 3 つのリソースの FHIR R4 と R5 の読み取り、受信 HL7 v2 ADT |
 | モバイルと患者アクセス | Connect アプリ(ベンダー) | モバイルレイアウトと患者ポータルは未構築 |
 
@@ -24,4 +24,4 @@ System C の製品には、旧 Medway の CareFlow EPR、BadgerNet Maternity and
 
 同等の幅を持つには何年もかかるため、範囲は狭く保つべきです。医薬品の安全性には、独自のハザード分析が必要です。母子保健と腫瘍学で製品が分かれていることは、専門分野別ビューには独自のデータ構造が必要になりうることを示唆しています。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [すべての比較](@/比較/)

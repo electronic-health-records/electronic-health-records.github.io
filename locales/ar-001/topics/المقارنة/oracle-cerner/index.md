@@ -24,4 +24,4 @@
 
 أفاد مفتش عام أمريكي في عام 2022 بأن خللًا في التوجيه ترك طلبات في قائمة انتظار غير مراقبة. لذا ينبغي لهذا المشروع أن يختبر الطلبات المرسلة إلى وجهات بلا مالك، وأن يحدد مبكرًا السلوك عند التوقف.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [كل المقارنات](@/المقارنة/)

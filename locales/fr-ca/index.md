@@ -1,8 +1,8 @@
-# Dossier patient électronique open source
+# Dossier de santé électronique open source
 
 Un logiciel de dossiers patient longitudinaux, développé publiquement sous licences ouvertes.
 
-Le projet développe un dossier patient électronique (DPE) avec une spécification publiée, un code source et un registre des dangers cliniques. Les exigences de conception comprennent un dossier clinique en ajout seul, l’audit de tous les accès et un rapprochement des patients qui consigne les raisons de chaque décision. La plupart des fonctionnalités prévues ne sont pas encore réalisées, et le logiciel ne convient pas à un usage clinique.
+Le projet développe un dossier de santé électronique (DSE) avec une spécification publiée, un code source et un registre des dangers cliniques. Les exigences de conception comprennent un dossier clinique en ajout seul, l’audit de tous les accès et un rapprochement des patients qui consigne les raisons de chaque décision. La plupart des fonctionnalités prévues ne sont pas encore réalisées, et le logiciel ne convient pas à un usage clinique.
 
 ## Principes de conception
 

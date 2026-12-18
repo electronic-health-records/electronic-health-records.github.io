@@ -24,4 +24,4 @@ Die Akutversorgung ist der Kern von Sunrise in NHS-Trusts. TouchWorks ist ein am
 
 Vergleichbare Breite hat die Anbieter Jahrzehnte gekostet, daher sollte der Umfang schmal bleiben. Von KI entworfene Notizen sollten als klinische Risikofunktion behandelt werden, mit Einträgen im Gefährdungsprotokoll und einem eigenen Herkunftsstatus.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Alle Vergleiche](@/vergleich/)

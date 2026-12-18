@@ -2,7 +2,7 @@
 
 Состояние сборки, состояние проверки и показатели проекта.
 
-Снимок на 5 ноября 2026 года. Актуальная версия — это сформированное [состояние реализации](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), а [журнал изменений](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) указывает, что не сделало и не проверило каждое изменение.
+Снимок на 5 ноября 2026 года. Актуальная версия — это сформированное [состояние реализации](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), а [журнал изменений](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) указывает, что не сделало и не проверило каждое изменение.
 
 ## Сводка
 
@@ -14,7 +14,7 @@
 - Таблицы ролей и разрешений — это первый черновик, клинической проверки они не проходили.
 - Ни клиницист, ни юрист, ни сотрудник по защите данных спецификации не проверяли.
 - Переводы пишутся машиной, пока их не проверит носитель языка.
-- [Журнал опасностей](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) открыт.
+- [Журнал опасностей](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) открыт.
 
 ## Показатели
 

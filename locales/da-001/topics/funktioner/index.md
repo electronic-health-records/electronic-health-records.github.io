@@ -55,7 +55,7 @@ Hvert af disse punkter har en specifikation eller en forskningsside og endnu ing
 - Behandlingsforløb designet og redesignet af klinikere
 - Miljøprofiler for akut behandling, nærsundhed og psykiatri samt specialevisninger
 - Mobile layouts til journalen
-- Et træningsmiljø og et [træningslag](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Et træningsmiljø og et [træningslag](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Massimport og FHIR-masseksport
 - Sikkerhedskopiering og gendannelse
 

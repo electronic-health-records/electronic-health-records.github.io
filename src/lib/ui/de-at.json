@@ -1,5 +1,5 @@
 {
-	"brand": "Elektronische Patientenakte",
+	"brand": "Elektronische Gesundheitsakte",
 	"notice": "Software vor der Veröffentlichung. Nicht für den klinischen Einsatz. Geben Sie keine echten Patientendaten ein.",
 	"machineNotice": "Diese Übersetzung wurde maschinell erstellt und noch nicht von einer deutschsprachigen Person geprüft. Maßgeblich ist die englische Fassung.",
 	"skip": "Zum Inhalt springen",
@@ -41,7 +41,7 @@
 		"source": "Quellcode auf GitHub",
 		"licence": "Lizenz",
 		"privacy": "Datenschutz",
-		"independent": "Unabhängiges Projekt. Es steht in keiner Verbindung zum NHS, zu einer Regierung oder zu einem Anbieter elektronischer Patientenakten und wird von keinem von ihnen unterstützt. Nicht für den klinischen Einsatz."
+		"independent": "Unabhängiges Projekt. Es steht in keiner Verbindung zum NHS, zu einer Regierung oder zu einem Anbieter elektronischer Gesundheitsakten und wird von keinem von ihnen unterstützt. Nicht für den klinischen Einsatz."
 	},
 	"search": {
 		"empty": "Verwenden Sie die Suchschaltfläche im Kopfbereich.",

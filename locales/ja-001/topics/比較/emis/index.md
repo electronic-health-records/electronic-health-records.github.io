@@ -24,4 +24,4 @@ EMIS は EMIS Web、EMIS-X、Patient Access アプリを提供しています。
 
 2024 年と 2026 年に障害が報告されているため、読み取り専用アクセスと紙での代替手段を備えた縮退モードを仕様化すべきです。未配達の書簡にはフラグを立て、各共有の背後にある合意を記録すべきです。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [すべての比較](@/比較/)

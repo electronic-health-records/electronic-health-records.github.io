@@ -2,7 +2,7 @@
 
 निर्माण की स्थिति, समीक्षा की स्थिति और परियोजना के आँकड़े।
 
-5 नवंबर 2026 का स्नैपशॉट। लाइव संस्करण जनरेट की गई [कार्यान्वयन स्थिति](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) है, और [चेंजलॉग](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) बताता है कि हर बदलाव ने क्या नहीं किया या सत्यापित नहीं किया।
+5 नवंबर 2026 का स्नैपशॉट। लाइव संस्करण जनरेट की गई [कार्यान्वयन स्थिति](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) है, और [चेंजलॉग](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) बताता है कि हर बदलाव ने क्या नहीं किया या सत्यापित नहीं किया।
 
 ## सारांश
 
@@ -14,7 +14,7 @@
 - भूमिका और अनुमति तालिकाएँ पहला मसौदा हैं और उनकी कोई नैदानिक समीक्षा नहीं हुई है।
 - किसी चिकित्सक, वकील या डेटा सुरक्षा अधिकारी ने विनिर्देशों की समीक्षा नहीं की है।
 - अनुवाद तब तक मशीन द्वारा लिखे हुए हैं जब तक कोई वक्ता उनकी समीक्षा न करे।
-- [जोखिम लॉग](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) सार्वजनिक है।
+- [जोखिम लॉग](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) सार्वजनिक है।
 
 ## आँकड़े
 

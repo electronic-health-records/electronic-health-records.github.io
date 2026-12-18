@@ -6,7 +6,7 @@ En note baseret på offentlige kilder, læst den 4. november 2026. Intet af dett
 
 ## Hvad det er
 
-System C’s produkter omfatter EPJ’en CareFlow, tidligere Medway, BadgerNet Maternity and Neonatal, ChemoCare og socialsystemerne Liquidlogic. Graphnet, som leverer delte behandlingsjournaler, er en særskilt virksomhed i samme alliance.
+System C’s produkter omfatter EHR’en CareFlow, tidligere Medway, BadgerNet Maternity and Neonatal, ChemoCare og socialsystemerne Liquidlogic. Graphnet, som leverer delte behandlingsjournaler, er en særskilt virksomhed i samme alliance.
 
 ## Behandlingsmiljøer
 
@@ -16,7 +16,7 @@ Leverandøren nævner akut behandling, skadestue, operationsstuer, ambulatorier 
 
 | Område | System C | Dette projekt i dag |
 |---|---|---|
-| Omfang | Akut EPJ, apotek, fødsel og socialområdet | Skelet: identitet, samtykke, allergier, observationer, henvisninger, audit |
+| Omfang | Akut EHR, apotek, fødsel og socialområdet | Skelet: identitet, samtykke, allergier, observationer, henvisninger, audit |
 | Interoperabilitet | FHIR påstået; NHS-datastandarder | FHIR R4- og R5-læsning for tre ressourcer; indgående HL7 v2 ADT |
 | Mobil og patientadgang | Appen Connect (leverandør) | Mobilt layout og patientportal er ikke bygget |
 
@@ -24,4 +24,4 @@ Leverandøren nævner akut behandling, skadestue, operationsstuer, ambulatorier 
 
 Omfanget bør holdes snævert, da tilsvarende bredde ville tage år. Lægemiddelsikkerhed kræver sin egen risikoanalyse. Separate produkter til fødsel og onkologi tyder på, at specialevisninger kan have brug for deres egne datastrukturer.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Alle sammenligninger](@/sammenlign/)

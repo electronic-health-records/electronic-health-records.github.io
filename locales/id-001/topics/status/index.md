@@ -2,7 +2,7 @@
 
 Status build, status tinjauan, dan angka proyek.
 
-Cuplikan pada 5 November 2026. Versi terbarunya adalah [status implementasi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
+Cuplikan pada 5 November 2026. Versi terbarunya adalah [status implementasi](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
 
 ## Ringkasan
 
@@ -14,7 +14,7 @@ Proyek ini adalah kerangka. Kode ada untuk butir-butir di bawah "Sudah dibuat" p
 - Tabel peran dan izin adalah draf pertama dan belum ditinjau secara klinis.
 - Tidak ada klinisi, pengacara, maupun petugas pelindungan data yang telah meninjau spesifikasinya.
 - Terjemahan ditulis oleh mesin sampai ditinjau oleh penutur.
-- [Log bahaya](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) bersifat publik.
+- [Log bahaya](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) bersifat publik.
 
 ## Angka
 

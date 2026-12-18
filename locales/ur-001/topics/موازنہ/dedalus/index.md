@@ -24,4 +24,4 @@ Dedalus 1982 میں فلورنس میں قائم ہوا اور کہتا ہے ک�
 
 نامعلوم ترسیل نہ ہونا ایک بنیادی خطرہ ہے، اس لیے بند دائرے کا سراغ خطوط تک بڑھانا چاہیے۔ مصنوعات وقت کے ساتھ ریٹائر ہو جاتی ہیں، اس لیے ریکارڈ کی شکل اور منتقلی کا راستہ شروع ہی سے منصوبہ بند ہونا چاہیے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [تمام موازنے](@/موازنہ/)

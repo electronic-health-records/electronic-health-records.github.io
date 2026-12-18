@@ -24,4 +24,4 @@ Akutvård är kärnan i Sunrise i NHS-trusts. TouchWorks är en öppenvårdsprod
 
 Jämförbar bredd har tagit leverantörer årtionden, så omfattningen bör hållas smal. AI-skrivna anteckningar bör behandlas som en funktion med klinisk risk, med poster i riskloggen och ett eget ursprungstillstånd.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Alla jämförelser](@/jämför/)

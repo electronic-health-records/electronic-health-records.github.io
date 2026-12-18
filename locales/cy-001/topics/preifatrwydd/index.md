@@ -8,8 +8,8 @@ Mae’r wefan hon yn cadw dau osodiad yn storfa leol eich porwr, a dim ond ar ô
 
 | Allwedd | Beth mae’n ei ddal | Enghraifft |
 |---|---|---|
-| `epr-theme` | Y thema lliw a ddewisoch, neu `system` i ddilyn gosodiad golau neu dywyll eich dyfais | `dark` |
-| `epr-text-size` | Maint y testun a ddewisoch | `large` |
+| `ehr-theme` | Y thema lliw a ddewisoch, neu `system` i ddilyn gosodiad golau neu dywyll eich dyfais | `dark` |
+| `ehr-text-size` | Maint y testun a ddewisoch | `large` |
 
 Mae pob gwerth yn un gair o restr fer. Mae’n enwi gosodiad, nid person: nid yw’n dal enw, cyfrif, cyfeiriad, dynodydd na chofnod o’r tudalennau a ddarllenwch. Nid yw ymweliad cyntaf yn storio dim nes i chi newid gosodiad.
 

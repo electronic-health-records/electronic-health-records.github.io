@@ -24,4 +24,4 @@ Alcidion Group অস্ট্রেলিয়ায় তালিকাভ�
 
 আলাদাভাবে কেনা মডিউল গ্রহণের একটি সম্ভাব্য পথ। বন্ধ-চক্র রেফারালের নকশা ফলাফলের ক্ষেত্রেও প্রযোজ্য হতে পারে, এবং মূল্যায়ন আগে থেকেই পরিকল্পনা করা উচিত।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [সব তুলনা](@/তুলনা/)

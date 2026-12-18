@@ -6,7 +6,7 @@ Note fondée sur des sources publiques, consultées le 4 novembre 2026. Rien de 
 
 ## De quoi s’agit-il
 
-Les produits de System C comprennent le DPE CareFlow, auparavant Medway, BadgerNet Maternity and Neonatal, ChemoCare et les systèmes d’action sociale Liquidlogic. Graphnet, qui fournit des dossiers de soins partagés, est une société distincte de la même alliance.
+Les produits de System C comprennent le DSE CareFlow, auparavant Medway, BadgerNet Maternity and Neonatal, ChemoCare et les systèmes d’action sociale Liquidlogic. Graphnet, qui fournit des dossiers de soins partagés, est une société distincte de la même alliance.
 
 ## Cadres de soins
 
@@ -16,7 +16,7 @@ Le fournisseur cite les soins aigus, les urgences, les blocs opératoires, les c
 
 | Domaine | System C | Ce projet aujourd’hui |
 |---|---|---|
-| Périmètre | DPE de soins aigus, pharmacie, maternité et action sociale | Squelette : identité, consentement, allergies, observations, adressages, audit |
+| Périmètre | DSE de soins aigus, pharmacie, maternité et action sociale | Squelette : identité, consentement, allergies, observations, adressages, audit |
 | Interopérabilité | FHIR revendiqué ; normes de données du NHS | Lectures FHIR R4 et R5 pour trois ressources ; ADT HL7 v2 entrant |
 | Mobile et accès du patient | Application Connect (fournisseur) | Mise en page mobile et portail patient non réalisés |
 
@@ -24,4 +24,4 @@ Le fournisseur cite les soins aigus, les urgences, les blocs opératoires, les c
 
 Le périmètre doit rester étroit, car une ampleur comparable prendrait des années. La sécurité des médicaments exige sa propre analyse des dangers. Les produits distincts de maternité et d’oncologie suggèrent que les vues par spécialité pourraient nécessiter leurs propres structures de données.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Toutes les comparaisons](@/comparer/)

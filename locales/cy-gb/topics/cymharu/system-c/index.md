@@ -16,7 +16,7 @@ Mae’r gwerthwr yn nodi acíwt, brys, theatrau, cleifion allanol a fferyllfa. C
 
 | Maes | System C | Y prosiect hwn heddiw |
 |---|---|---|
-| Cwmpas | EPR acíwt, fferyllfa, mamolaeth a gofal cymdeithasol | Sgaffald: hunaniaeth, cydsyniad, alergeddau, arsylwadau, atgyfeiriadau, archwilio |
+| Cwmpas | EHR acíwt, fferyllfa, mamolaeth a gofal cymdeithasol | Sgaffald: hunaniaeth, cydsyniad, alergeddau, arsylwadau, atgyfeiriadau, archwilio |
 | Rhyngweithredu | Honnir FHIR; safonau data’r GIG | Darlleniadau FHIR R4 ac R5 ar gyfer tri adnodd; HL7 v2 ADT i mewn |
 | Symudol a mynediad cleifion | Ap Connect (gwerthwr) | Cynllun symudol a phorth cleifion heb eu hadeiladu |
 
@@ -24,4 +24,4 @@ Mae’r gwerthwr yn nodi acíwt, brys, theatrau, cleifion allanol a fferyllfa. C
 
 Dylai’r cwmpas aros yn gul, gan y byddai ehangder tebyg yn cymryd blynyddoedd. Mae angen ei ddadansoddiad peryglon ei hun ar ddiogelwch meddyginiaethau. Mae cynhyrchion mamolaeth ac oncoleg ar wahân yn awgrymu y gallai fod angen eu strwythurau data eu hunain ar olygon arbenigedd.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Pob cymhariaeth](@/cymharu/)

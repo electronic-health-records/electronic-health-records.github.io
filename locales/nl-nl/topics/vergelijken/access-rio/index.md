@@ -24,4 +24,4 @@ Geestelijke gezondheidszorg is de kernmarkt, met de Mental Health Act als drijfv
 
 De juridische status zou een gedateerde registratie moeten zijn, met haar grondslag. Ontslag uit één team zou het zorgpad niet moeten sluiten. Eén dossier met meerdere profielen ligt dicht bij het plan van dit project.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Alle vergelijkingen](@/vergelijken/)

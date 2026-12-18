@@ -24,4 +24,4 @@ Almen praksis er kernemarkedet. Nærsundhed er et navngivet produkt. Brug i akut
 
 Der blev rapporteret nedbrud i 2024 og 2026, så en nedgraderet tilstand bør specificeres, med skrivebeskyttet adgang og en papirløsning. Ikke-leverede breve bør markeres, og aftalen bag hver deling registreres.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Alle sammenligninger](@/sammenlign/)

@@ -7,8 +7,8 @@ Trinnene bruger eksempeldata. Brug ikke rigtige patientdata. Du skal bruge [Git]
 ## Trin 1: hent koden
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Trin 2: opret to journaler
@@ -58,7 +58,7 @@ cargo test
 
 ## Trin 6: næste skridt
 
-- **Klinikergrænseflade:** kør `pnpm install` og derefter `pnpm dev` i `electronic-patient-record-ui-with-svelte`. Den kræver Node 26 og pnpm samt API’et til levende data.
-- **API’et:** det kræver login og skal derfor bruge en identitetsudbyder. [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) har kommandoerne, og [Keycloak til udvikling](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) har resten.
-- **Specifikationen:** start ved [indekset](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Klinikergrænseflade:** kør `pnpm install` og derefter `pnpm dev` i `electronic-health-record-ui-with-svelte`. Den kræver Node 26 og pnpm samt API’et til levende data.
+- **API’et:** det kræver login og skal derfor bruge en identitetsudbyder. [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) har kommandoerne, og [Keycloak til udvikling](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) har resten.
+- **Specifikationen:** start ved [indekset](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Bidrag:** se [om](@/om/).

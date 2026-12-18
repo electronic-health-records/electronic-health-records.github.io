@@ -24,4 +24,4 @@ O cuidado agudo é seu núcleo. Um módulo Care Manager cobre cuidado de tipo co
 
 A não entrega não detectada é um risco central, então o rastreamento de ciclo fechado deveria se estender às cartas. Produtos são aposentados com o tempo, então o formato do registro e um caminho de migração deveriam ser planejados desde o início.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Todas as comparações](@/comparar/)

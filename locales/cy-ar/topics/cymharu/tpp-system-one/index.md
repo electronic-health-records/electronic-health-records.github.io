@@ -24,4 +24,4 @@ Gofal sylfaenol yw ei brif farchnad. Defnyddir modiwlau cymunedol ac iechyd medd
 
 Mae gwallau a gofnodwyd yn 2018 yn dangos y dylid profi dewis a gofnodwyd o’r dechrau i’r diwedd. Gellid modelu rhannu fel dau gyfeiriad penodol, pob un â sail wedi’i chofnodi, a statws cyfreithiol iechyd meddwl fel cofnod ac nid baner.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Pob cymhariaeth](@/cymharu/)

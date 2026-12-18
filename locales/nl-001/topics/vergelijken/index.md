@@ -1,12 +1,12 @@
 # Vergelijken
 
-Hoe dit project verschilt van andere elektronische patiëntendossiers, ook waar die verder zijn.
+Hoe dit project verschilt van andere elektronische gezondheidsdossiers, ook waar die verder zijn.
 
 Gevestigde systemen zijn in klinisch gebruik, en dit project is een geraamte. Deze pagina vergelijkt benaderingen, geen kwaliteit, en rangschikt geen enkel systeem. Organisaties die vandaag een dossier voor patiëntenzorg nodig hebben, moeten een gevestigd systeem gebruiken.
 
 ## Samenvatting
 
-| | Dit project | Commerciële EPD’s (typisch) | Open-source-EPD’s (verschilt) |
+| | Dit project | Commerciële EGD’s (typisch) | Open-source-EGD’s (verschilt) |
 |---|---|---|---|
 | In klinisch gebruik | **Nee** | Ja, op grote schaal | Veel wel |
 | Gecertificeerd of geborgd | **Nee** | Meestal, waar vereist | Sommige |
@@ -21,7 +21,7 @@ De commerciële kolom is een generalisatie op basis van openbare bronnen. Lees h
 
 ## Waar gevestigde systemen voorlopen
 
-Volgens de eigen [benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) van het project van twaalf open-sourcesystemen (30 oktober 2026) lopen andere systemen aanzienlijk voor op functionaliteit. OpenEMR is in de VS gecertificeerd, OpenMRS is een al lang gevestigd platform en Medplum heeft eigen certificeringen. Die systemen hadden ook operationele sterke punten die dit project miste, zoals gepubliceerde prestatiecijfers. De benchmark noemt elke leemte.
+Volgens de eigen [benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) van het project van twaalf open-sourcesystemen (30 oktober 2026) lopen andere systemen aanzienlijk voor op functionaliteit. OpenEMR is in de VS gecertificeerd, OpenMRS is een al lang gevestigd platform en Medplum heeft eigen certificeringen. Die systemen hadden ook operationele sterke punten die dit project miste, zoals gepubliceerde prestatiecijfers. De benchmark noemt elke leemte.
 
 ## Engineeringpraktijken
 

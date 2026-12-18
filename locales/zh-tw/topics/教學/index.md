@@ -7,8 +7,8 @@
 ## 第 1 步：取得程式碼
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## 第 2 步：創建兩份記錄
@@ -58,7 +58,7 @@ cargo test
 
 ## 第 6 步：後續步驟
 
-- **臨床介面：** 在 `electronic-patient-record-ui-with-svelte` 中執行 `pnpm install`，然後執行 `pnpm dev`。它需要 Node 26 和 pnpm，實時資料還需要 API。
-- **API：** 它強制登入，因此需要身份提供方。[README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) 中有命令，其餘内容見[用於開發的 Keycloak](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md)。
-- **規範：** 從[索引](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md)開始。
+- **臨床介面：** 在 `electronic-health-record-ui-with-svelte` 中執行 `pnpm install`，然後執行 `pnpm dev`。它需要 Node 26 和 pnpm，實時資料還需要 API。
+- **API：** 它強制登入，因此需要身份提供方。[README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) 中有命令，其餘内容見[用於開發的 Keycloak](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md)。
+- **規範：** 從[索引](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md)開始。
 - **貢獻：** 請參閱[關於](@/關於/)。

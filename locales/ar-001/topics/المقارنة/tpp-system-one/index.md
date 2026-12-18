@@ -24,4 +24,4 @@
 
 تشير أخطاء موثقة في عام 2018 إلى ضرورة اختبار التفضيل المسجل من طرف إلى طرف. ويمكن نمذجة المشاركة في اتجاهين صريحين، لكل منهما أساس مسجل، ونمذجة الوضع القانوني في الصحة النفسية سجلًا لا علامة.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [كل المقارنات](@/المقارنة/)

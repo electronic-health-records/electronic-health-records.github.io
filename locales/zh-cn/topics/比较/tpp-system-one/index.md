@@ -24,4 +24,4 @@ SystmOne 由利兹的 The Phoenix Partnership（TPP）开发。它采用模块�
 
 2018 年有记录的错误表明，应端到端测试已记录的偏好。共享可建模为两个明确的方向，各自记录依据；精神卫生法律状态应作为记录，而不是标志。
 
-[阅读完整笔记及来源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [全部比较](@/比较/)
+[阅读完整笔记及来源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [全部比较](@/比较/)

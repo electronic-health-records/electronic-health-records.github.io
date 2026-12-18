@@ -15,16 +15,16 @@ N’utilisez pas ce logiciel pour soigner qui que ce soit, et ne saisissez aucun
 - **Le risque clinique va dans le registre des dangers.** Seul un responsable de la sécurité clinique peut accepter ou clore un danger.
 - **Conception internationale.** Les règles nationales sont conservées dans des paquets, et non dans le noyau.
 
-Une grande part du travail est réalisée avec des agents de programmation IA. La [déclaration sur l’IA](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) et les [instructions aux agents](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) sont publiques.
+Une grande part du travail est réalisée avec des agents de programmation IA. La [déclaration sur l’IA](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) et les [instructions aux agents](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) sont publiques.
 
 ## Comment contribuer
 
 Le projet a besoin de cliniciens, d’un responsable de la sécurité clinique et de relecteurs pour son travail sur la confidentialité et les accès.
 
-- Commencez par les [questions ouvertes](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Lisez [comment contribuer](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Ouvrez un [ticket](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Commencez par les [questions ouvertes](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Lisez [comment contribuer](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Ouvrez un [ticket](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Licence
 
-Disponible sous l’une quelconque des licences suivantes, au choix : MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only ou GPL-3.0-only. Voir la [licence](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Disponible sous l’une quelconque des licences suivantes, au choix : MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only ou GPL-3.0-only. Voir la [licence](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

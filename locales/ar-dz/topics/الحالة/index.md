@@ -2,7 +2,7 @@
 
 حالة البناء، وحالة المراجعة، وأرقام المشروع.
 
-لقطة بتاريخ 5 نوفمبر 2026. النسخة الحية هي [حالة التنفيذ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) المولَّدة آليًا، ويذكر [سجل التغييرات](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) ما لم يُنجزه كل تغيير أو لم يتحقق منه.
+لقطة بتاريخ 5 نوفمبر 2026. النسخة الحية هي [حالة التنفيذ](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) المولَّدة آليًا، ويذكر [سجل التغييرات](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) ما لم يُنجزه كل تغيير أو لم يتحقق منه.
 
 ## الملخص
 
@@ -14,7 +14,7 @@
 - جداول الأدوار والصلاحيات مسودة أولى ولم تخضع لمراجعة سريرية.
 - لم يراجع المواصفات أي طبيب أو محامٍ أو مسؤول حماية بيانات.
 - الترجمات مكتوبة آليًا إلى أن يراجعها متحدث باللغة.
-- [سجل المخاطر](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) عام.
+- [سجل المخاطر](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) عام.
 
 ## الأرقام
 

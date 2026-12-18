@@ -15,16 +15,16 @@ Do not use this software to care for anyone, and do not enter real patient data.
 - **Clinical risk goes in the hazard log.** Only a Clinical Safety Officer may accept or close a hazard.
 - **International design.** National rules are held in packs, not in the core.
 
-Much of the work is done with AI coding agents. The [AI statement](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) and the [agent instructions](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) are public.
+Much of the work is done with AI coding agents. The [AI statement](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) and the [agent instructions](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) are public.
 
 ## How to contribute
 
 The project has open needs for clinicians, a Clinical Safety Officer, and reviewers for its privacy and access work.
 
-- Start with the [open questions](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Read [how to contribute](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Open an [issue](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Start with the [open questions](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Read [how to contribute](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Open an [issue](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Licence
 
-Available under any one of MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only or GPL-3.0-only, at your choice. See the [licence](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Available under any one of MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only or GPL-3.0-only, at your choice. See the [licence](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

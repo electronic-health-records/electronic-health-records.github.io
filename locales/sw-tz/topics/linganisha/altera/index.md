@@ -24,4 +24,4 @@ Huduma ya papo hapo ndiyo kiini cha Sunrise kwenye trust za NHS. TouchWorks ni b
 
 Upana unaolingana umewachukua wasambazaji miongo, kwa hiyo wigo unapaswa kubaki finyu. Maelezo yaliyoandikwa na AI yanapaswa kuchukuliwa kama kipengele chenye hatari ya kliniki, pamoja na maingizo ya kumbukumbu ya hatari na hali ya asili tofauti.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Ulinganisho wote](@/linganisha/)

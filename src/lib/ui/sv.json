@@ -1,5 +1,5 @@
 {
-	"brand": "Elektronisk patientjournal",
+	"brand": "Elektronisk hälsojournal",
 	"notice": "Programvara före lansering. Inte för klinisk användning. Ange inga verkliga patientuppgifter.",
 	"machineNotice": "Den här översättningen är skriven av en maskin och har ännu inte granskats av någon som talar svenska. Den engelska versionen gäller.",
 	"skip": "Hoppa till innehållet",
@@ -41,7 +41,7 @@
 		"source": "Källkod på GitHub",
 		"licence": "Licens",
 		"privacy": "Integritet",
-		"independent": "Oberoende projekt. Det är inte anslutet till eller godkänt av NHS, någon regering eller någon leverantör av elektroniska patientjournaler. Inte för klinisk användning."
+		"independent": "Oberoende projekt. Det är inte anslutet till eller godkänt av NHS, någon regering eller någon leverantör av elektroniska hälsojournaler. Inte för klinisk användning."
 	},
 	"search": {
 		"empty": "Använd sökknappen i sidhuvudet.",

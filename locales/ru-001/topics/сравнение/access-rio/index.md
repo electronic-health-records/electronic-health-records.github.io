@@ -24,4 +24,4 @@ Access Rio, ранее Servelec Rio, продаёт The Access Group. Поста
 
 Правовой статус должен быть датированной записью с указанием полномочий. Выписка из одной команды не должна закрывать маршрут помощи. Единая карта с несколькими профилями близка к плану этого проекта.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Все сравнения](@/сравнение/)

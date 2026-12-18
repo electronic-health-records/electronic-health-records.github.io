@@ -24,4 +24,4 @@ Primary care is its core market. Community and mental-health modules are in use.
 
 Documented errors in 2018 indicate that a recorded preference should be tested end to end. Sharing could be modelled as two explicit directions, each with a recorded basis, and mental-health legal status as a record and not a flag.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [All comparisons](@/compare/)

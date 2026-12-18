@@ -24,4 +24,4 @@ Akut behandling samt små eller landlige hospitaler er hovedfodfæstet. Leverand
 
 Mindre steder kan have brug for en hostet mulighed, så den mindste udrulning bør dokumenteres. Ethvert genereret resumé ville kræve kildelinks og en klinikers godkendelse.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Alle sammenligninger](@/sammenlign/)

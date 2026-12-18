@@ -24,4 +24,4 @@
 
 عدم التسليم دون اكتشافه خطر رئيسي، لذا ينبغي أن تمتد المتابعة بحلقة مغلقة إلى الرسائل. وتُسحب المنتجات مع الوقت، لذا ينبغي التخطيط منذ البداية لتنسيق السجل ولمسار للترحيل.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [كل المقارنات](@/المقارنة/)

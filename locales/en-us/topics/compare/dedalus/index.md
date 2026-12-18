@@ -24,4 +24,4 @@ Acute care is its core. A Care Manager module covers community-style care. Emerg
 
 Undetected non-delivery is a key risk, so closed-loop tracking should extend to letters. Products are retired over time, so the record format and a migration path should be planned from the start.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [All comparisons](@/compare/)

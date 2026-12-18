@@ -24,4 +24,4 @@ MEDITECH основана в 1969 году и находится в частно
 
 Небольшим учреждениям может понадобиться размещаемый вариант, поэтому минимальное развёртывание нужно описать. Любое сформированное резюме потребует ссылок на источники и подтверждения клиницистом.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Все сравнения](@/сравнение/)

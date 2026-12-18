@@ -24,4 +24,4 @@ NHS 트러스트에서 Sunrise의 핵심은 급성기 진료입니다. TouchWork
 
 비슷한 폭을 갖추는 데 공급업체들도 수십 년이 걸렸으므로, 범위는 좁게 유지해야 합니다. AI가 초안을 쓴 노트는 임상 위험이 있는 기능으로 취급하고, 위험 기록부 항목과 별도의 출처 상태를 두어야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [모든 비교](@/비교/)

@@ -24,4 +24,4 @@ Epic Systems ایک نجی ملکیت کی امریکی کمپنی ہے، جو 1
 
 اسی طرح کی وسعت میں برسوں لگیں گے، اس لیے تفصیلات میں کام کی ترتیب برقرار رہتی ہے۔ فیصلہ سازی میں معاونت کے کسی بھی ماڈل کو مقامی توثیق درکار ہوگی، اور خودکار پیغامات کو محدود کرنا ہوگا۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [تمام موازنے](@/موازنہ/)

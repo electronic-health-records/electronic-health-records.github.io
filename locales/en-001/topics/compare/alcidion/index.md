@@ -24,4 +24,4 @@ Acute inpatient care and emergency flow are its evidenced strengths. Community n
 
 Separately purchased modules are one possible route to adoption. The closed-loop referral design could also apply to results, and an evaluation should be planned early.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [All comparisons](@/compare/)

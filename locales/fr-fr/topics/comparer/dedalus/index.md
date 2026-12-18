@@ -24,4 +24,4 @@ Les soins aigus sont son cœur de métier. Un module Care Manager couvre des soi
 
 La non-remise non détectée est un risque majeur ; le suivi en boucle fermée devrait donc s’étendre aux courriers. Les produits sont retirés avec le temps, donc le format du dossier et une voie de migration devraient être prévus dès le départ.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Toutes les comparaisons](@/comparer/)

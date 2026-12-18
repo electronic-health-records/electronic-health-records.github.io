@@ -24,4 +24,4 @@ NHS ٹرسٹس میں Sunrise کا مرکز شدید نگہداشت ہے۔ Touch
 
 اسی طرح کی وسعت پیدا کرنے میں فراہم کنندگان کو دہائیاں لگی ہیں، اس لیے دائرہ محدود رہنا چاہیے۔ AI کے تیار کردہ نوٹس کو طبی خطرے والی خصوصیت سمجھنا چاہیے، خطرات کے لاگ کے اندراجات اور الگ ماخذ کی حالت کے ساتھ۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [تمام موازنے](@/موازنہ/)

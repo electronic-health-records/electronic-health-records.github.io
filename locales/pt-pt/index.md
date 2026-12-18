@@ -1,8 +1,8 @@
-# Registo eletrónico do paciente de código aberto
+# Registo eletrónico de saúde de código aberto
 
 Software para registos longitudinais de pacientes, desenvolvido em público sob licenças abertas.
 
-O projeto desenvolve um registo eletrónico do paciente (REP) com uma especificação publicada, código-fonte e um registo de perigos clínicos. Os requisitos de projeto incluem um registo clínico somente de acréscimo, auditoria de todos os acessos e uma correspondência de pacientes que registra os motivos de cada decisão. A maior parte da funcionalidade planejada ainda não foi construída, e o software não é adequado para uso clínico.
+O projeto desenvolve um registo eletrónico de saúde (RES) com uma especificação publicada, código-fonte e um registo de perigos clínicos. Os requisitos de projeto incluem um registo clínico somente de acréscimo, auditoria de todos os acessos e uma correspondência de pacientes que registra os motivos de cada decisão. A maior parte da funcionalidade planejada ainda não foi construída, e o software não é adequado para uso clínico.
 
 ## Princípios de projeto
 

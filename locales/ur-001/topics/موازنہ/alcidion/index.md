@@ -24,4 +24,4 @@ Alcidion Group آسٹریلیا میں درج ہے۔ اس کا بنیادی مص
 
 الگ سے خریدے گئے ماڈیول اپنانے کا ایک ممکنہ راستہ ہیں۔ بند دائرے کے حوالہ جات کا ڈیزائن نتائج پر بھی لاگو ہو سکتا ہے، اور جانچ کی منصوبہ بندی جلد کرنی چاہیے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [تمام موازنے](@/موازنہ/)

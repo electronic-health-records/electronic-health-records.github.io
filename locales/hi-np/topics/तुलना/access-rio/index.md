@@ -24,4 +24,4 @@ Access Rio, जो पहले Servelec Rio था, The Access Group द्व�
 
 कानूनी स्थिति उसके प्राधिकार सहित एक दिनांकित रिकॉर्ड होनी चाहिए। एक टीम से छुट्टी मिलने पर देखभाल मार्ग बंद नहीं होना चाहिए। कई प्रोफ़ाइल वाला एकल रिकॉर्ड इस परियोजना की योजना के क़रीब है।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [सभी तुलनाएँ](@/तुलना/)

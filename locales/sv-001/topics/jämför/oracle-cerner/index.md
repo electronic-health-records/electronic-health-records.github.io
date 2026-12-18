@@ -24,4 +24,4 @@ Akut slutenvård är kärnmarknaden. Lämplighet för akutmottagning, närvård,
 
 En amerikansk generalinspektör rapporterade 2022 att ett routingfel lämnade ordinationer i en obevakad kö. Det här projektet bör därför testa ordinationer som skickas till mottagare utan ägare, och tidigt definiera beteendet vid driftavbrott.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Alla jämförelser](@/jämför/)

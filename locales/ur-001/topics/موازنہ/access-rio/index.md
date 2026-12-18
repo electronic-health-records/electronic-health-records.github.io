@@ -24,4 +24,4 @@ Access Rio، جو پہلے Servelec Rio تھا، The Access Group فروخت ک�
 
 قانونی حیثیت اپنے اختیار کے ساتھ تاریخ والا ریکارڈ ہونی چاہیے۔ ایک ٹیم سے رخصتی کو راستہ بند نہیں کرنا چاہیے۔ متعدد پروفائلوں والا ایک ہی ریکارڈ اس منصوبے کے منصوبے کے قریب ہے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [تمام موازنے](@/موازنہ/)

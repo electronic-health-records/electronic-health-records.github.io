@@ -1,12 +1,12 @@
 # Sammenlign
 
-Hvordan dette projekt adskiller sig fra andre elektroniske patientjournaler, også hvor de er længere fremme.
+Hvordan dette projekt adskiller sig fra andre elektroniske sundhedsjournaler, også hvor de er længere fremme.
 
 Etablerede systemer er i klinisk brug, og dette projekt er et skelet. Denne side sammenligner tilgange, ikke kvalitet, og rangordner ikke noget system. Organisationer, der har brug for en journal til patientbehandling i dag, bør bruge et etableret system.
 
 ## Oversigt
 
-| | Dette projekt | Kommercielle EPJ (typisk) | EPJ med åben kildekode (varierer) |
+| | Dette projekt | Kommercielle EHR (typisk) | EHR med åben kildekode (varierer) |
 |---|---|---|---|
 | I klinisk brug | **Nej** | Ja, i stor skala | Mange er |
 | Certificeret eller kvalitetssikret | **Nej** | Normalt, hvor det kræves | Nogle |
@@ -21,7 +21,7 @@ Den kommercielle kolonne er en generalisering ud fra offentlige kilder. Læs den
 
 ## Hvor etablerede systemer er foran
 
-Ifølge projektets egen [benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) af tolv systemer med åben kildekode (30. oktober 2026) er andre systemer betydeligt foran på funktionalitet. OpenEMR er certificeret i USA, OpenMRS er en længe etableret platform, og Medplum har sine egne certificeringer. Disse systemer havde også driftsmæssige styrker, som dette projekt manglede, f.eks. offentliggjorte ydelsestal. Benchmarken nævner hvert hul.
+Ifølge projektets egen [benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) af tolv systemer med åben kildekode (30. oktober 2026) er andre systemer betydeligt foran på funktionalitet. OpenEMR er certificeret i USA, OpenMRS er en længe etableret platform, og Medplum har sine egne certificeringer. Disse systemer havde også driftsmæssige styrker, som dette projekt manglede, f.eks. offentliggjorte ydelsestal. Benchmarken nævner hvert hul.
 
 ## Ingeniørpraksis
 

@@ -7,8 +7,8 @@
 ## 1단계: 코드 가져오기
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## 2단계: 기록 두 개 만들기
@@ -58,7 +58,7 @@ cargo test
 
 ## 6단계: 다음 단계
 
-- **임상의용 인터페이스:** `electronic-patient-record-ui-with-svelte`에서 `pnpm install`을 실행한 다음 `pnpm dev`를 실행하세요. Node 26과 pnpm, 그리고 실시간 데이터를 위한 API가 필요합니다.
-- **API:** 로그인을 강제하므로 ID 공급자가 필요합니다. 명령어는 [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md)에 있고, 나머지는 [개발용 Keycloak](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md)에 있습니다.
-- **명세:** [색인](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md)에서 시작하세요.
+- **임상의용 인터페이스:** `electronic-health-record-ui-with-svelte`에서 `pnpm install`을 실행한 다음 `pnpm dev`를 실행하세요. Node 26과 pnpm, 그리고 실시간 데이터를 위한 API가 필요합니다.
+- **API:** 로그인을 강제하므로 ID 공급자가 필요합니다. 명령어는 [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md)에 있고, 나머지는 [개발용 Keycloak](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md)에 있습니다.
+- **명세:** [색인](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md)에서 시작하세요.
 - **기여:** [소개](@/소개/)를 보세요.

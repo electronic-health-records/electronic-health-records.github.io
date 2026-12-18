@@ -24,4 +24,4 @@ MEDITECH ১৯৬৯ সালে প্রতিষ্ঠিত এবং ব�
 
 ছোট স্থানগুলোর হোস্ট করা বিকল্প লাগতে পারে, তাই ন্যূনতম স্থাপন নথিভুক্ত করা উচিত। যেকোনো তৈরি সারসংক্ষেপে সূত্রের লিংক ও ক্লিনিশিয়ানের অনুমোদন লাগবে।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [সব তুলনা](@/তুলনা/)

@@ -24,4 +24,4 @@ Acute and outpatient care are its core. Mental-health use is reported in Scotlan
 
 Reported go-live difficulties centered on data quality and waiting-time reporting, so migration data should be tested early. Board-by-board roll-out in Scotland is one model for phasing by setting.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [All comparisons](@/compare/)

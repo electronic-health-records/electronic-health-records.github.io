@@ -24,4 +24,4 @@ L’assistenza acuta e ambulatoriale è il suo mercato principale. Un uso territ
 
 Un’ampiezza comparabile richiederebbe anni, quindi l’ordine di lavoro della specifica resta valido. Qualsiasi modello di supporto alle decisioni richiederebbe una convalida locale, e i messaggi automatici vanno limitati.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Tutti i confronti](@/confronto/)

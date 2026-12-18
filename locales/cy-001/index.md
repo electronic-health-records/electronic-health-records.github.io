@@ -1,8 +1,8 @@
-# Cofnod cleifion electronig cod agored
+# Cofnod iechyd electronig cod agored
 
 Meddalwedd ar gyfer cofnodion cleifion hydredol, wedi’i datblygu’n gyhoeddus o dan drwyddedau agored.
 
-Mae’r prosiect yn datblygu cofnod cleifion electronig (EPR) gyda manyleb, cod ffynhonnell a log peryglon clinigol cyhoeddedig. Mae’r gofynion dylunio yn cynnwys cofnod clinigol y gellir ychwanegu ato yn unig, archwilio pob mynediad, a pharu cleifion sy’n cofnodi’r rhesymau dros bob penderfyniad. Nid yw’r rhan fwyaf o’r swyddogaethau a gynlluniwyd wedi’u hadeiladu eto, ac nid yw’r feddalwedd yn addas at ddefnydd clinigol.
+Mae’r prosiect yn datblygu cofnod iechyd electronig (EHR) gyda manyleb, cod ffynhonnell a log peryglon clinigol cyhoeddedig. Mae’r gofynion dylunio yn cynnwys cofnod clinigol y gellir ychwanegu ato yn unig, archwilio pob mynediad, a pharu cleifion sy’n cofnodi’r rhesymau dros bob penderfyniad. Nid yw’r rhan fwyaf o’r swyddogaethau a gynlluniwyd wedi’u hadeiladu eto, ac nid yw’r feddalwedd yn addas at ddefnydd clinigol.
 
 ## Egwyddorion dylunio
 

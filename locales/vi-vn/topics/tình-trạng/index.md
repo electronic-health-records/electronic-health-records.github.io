@@ -2,7 +2,7 @@
 
 Tình trạng bản dựng, tình trạng xem xét và các số liệu của dự án.
 
-Ảnh chụp ngày 5 tháng 11 năm 2026. Phiên bản cập nhật là [tình trạng triển khai](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) được sinh ra, và [nhật ký thay đổi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nêu điều gì mỗi thay đổi chưa làm hoặc chưa kiểm chứng.
+Ảnh chụp ngày 5 tháng 11 năm 2026. Phiên bản cập nhật là [tình trạng triển khai](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) được sinh ra, và [nhật ký thay đổi](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) nêu điều gì mỗi thay đổi chưa làm hoặc chưa kiểm chứng.
 
 ## Tóm tắt
 
@@ -14,7 +14,7 @@ Dự án là một bộ khung. Đã có mã cho các mục trong "Đã xây dự
 - Các bảng vai trò và quyền là bản nháp đầu tiên và chưa được xem xét lâm sàng.
 - Chưa có bác sĩ lâm sàng, luật sư hay cán bộ bảo vệ dữ liệu nào xem xét các đặc tả.
 - Các bản dịch do máy viết cho đến khi có người nói xem lại.
-- [Nhật ký nguy cơ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) là công khai.
+- [Nhật ký nguy cơ](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) là công khai.
 
 ## Số liệu
 

@@ -24,4 +24,4 @@ Acíwt a chleifion allanol yw ei brif farchnad. Adroddir defnydd cymunedol yn Ro
 
 Byddai ehangder tebyg yn cymryd blynyddoedd, felly mae trefn y gwaith yn y fanyleb yn sefyll. Byddai angen dilysu unrhyw fodel cefnogi penderfyniadau’n lleol, ac mae angen cyfyngu ar negeseuon awtomatig.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [Pob cymhariaeth](@/cymharu/)

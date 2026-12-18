@@ -55,7 +55,7 @@ SvelteKit مع خادم خلفي للواجهة: لا يحتفظ المتصفح 
 - مسارات رعاية يصممها الأطباء ويعيدون تصميمها
 - ملفات إعداد للرعاية الحادة والمجتمعية والصحة النفسية، وطرق عرض للتخصصات
 - تخطيطات السجل للهاتف المحمول
-- بيئة تدريب و[طبقة تدريب](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- بيئة تدريب و[طبقة تدريب](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - الاستيراد بالجملة والتصدير بالجملة عبر FHIR
 - النسخ الاحتياطي والاستعادة
 

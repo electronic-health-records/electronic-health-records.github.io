@@ -24,4 +24,4 @@ Perawatan rawat inap akut adalah pasar inti. Kecocokan untuk gawat darurat, komu
 
 Seorang inspektur jenderal AS melaporkan pada 2022 bahwa cacat perutean membuat order tertinggal di antrean yang tidak dipantau. Karena itu proyek ini perlu menguji order yang dikirim ke tujuan tanpa pemilik, dan menentukan perilaku saat waktu henti sejak awal.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Semua perbandingan](@/bandingkan/)

@@ -55,7 +55,7 @@ backend-for-frontend کے ساتھ SvelteKit: براؤزر کوئی ٹوکن ن�
 - معالجین کے ڈیزائن اور دوبارہ ڈیزائن کردہ نگہداشت کے راستے
 - شدید، کمیونٹی اور ذہنی صحت کی نگہداشت کے لیے ماحول کے پروفائل، اور تخصص کے لحاظ سے مناظر
 - ریکارڈ کے لیے موبائل ترتیبات
-- ایک تربیتی ماحول اور ایک [تربیتی تہہ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- ایک تربیتی ماحول اور ایک [تربیتی تہہ](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - بڑی مقدار میں درآمد اور FHIR بڑی مقدار میں برآمد
 - بیک اپ اور بحالی
 

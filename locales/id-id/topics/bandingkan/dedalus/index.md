@@ -24,4 +24,4 @@ Perawatan akut adalah inti. Modul Care Manager mencakup perawatan bergaya komuni
 
 Kegagalan pengiriman yang tidak terdeteksi adalah risiko utama, sehingga pelacakan lingkaran tertutup perlu diperluas ke surat. Produk dipensiunkan seiring waktu, jadi format rekam dan jalur migrasi perlu direncanakan sejak awal.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Semua perbandingan](@/bandingkan/)

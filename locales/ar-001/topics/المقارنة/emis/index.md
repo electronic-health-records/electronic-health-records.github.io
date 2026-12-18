@@ -24,4 +24,4 @@
 
 أُبلغ عن انقطاعات في عامي 2024 و2026، لذا ينبغي تحديد وضع تشغيل منقوص، مع وصول للقراءة فقط وبديل ورقي. وينبغي تعليم الرسائل غير المسلَّمة وتسجيل الاتفاق الذي تقوم عليه كل مشاركة.
 
-[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [كل المقارنات](@/المقارنة/)
+[اقرأ الملاحظة كاملة مع مصادرها](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [كل المقارنات](@/المقارنة/)

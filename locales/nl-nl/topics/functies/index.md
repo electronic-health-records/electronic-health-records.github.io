@@ -55,7 +55,7 @@ Voor elk van deze onderdelen is er een specificatie of onderzoekspagina, en nog 
 - Zorgpaden die door clinici worden ontworpen en herontworpen
 - Settingprofielen voor acute, wijk- en geestelijke gezondheidszorg, en specialismeweergaven
 - Mobiele indelingen voor het dossier
-- Een trainingsomgeving en een [trainingslaag](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Een trainingsomgeving en een [trainingslaag](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Bulkimport en FHIR-bulkexport
 - Back-up en herstel
 

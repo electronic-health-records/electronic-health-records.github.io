@@ -24,4 +24,4 @@ Alcidion Group котируется на бирже в Австралии. Ег�
 
 Отдельно приобретаемые модули — один из возможных путей внедрения. Схема направлений с замкнутым циклом могла бы применяться и к результатам, а оценку следует запланировать заранее.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Все сравнения](@/сравнение/)

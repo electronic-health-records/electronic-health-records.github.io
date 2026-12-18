@@ -24,4 +24,4 @@ SystmOne は、リーズの The Phoenix Partnership (TPP) が作っています�
 
 2018 年に文書化された誤りは、記録された希望をエンドツーエンドでテストすべきことを示しています。共有は、それぞれ記録された根拠を持つ 2 つの明示的な方向としてモデル化でき、精神保健の法的地位はフラグではなく記録として扱えます。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [すべての比較](@/比較/)

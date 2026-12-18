@@ -15,16 +15,16 @@
 - **नैदानिक जोखिम जोखिम लॉग में जाता है।** केवल नैदानिक सुरक्षा अधिकारी ही किसी जोखिम को स्वीकार या बंद कर सकता है।
 - **अंतरराष्ट्रीय डिज़ाइन।** राष्ट्रीय नियम मूल प्रणाली में नहीं, बल्कि पैक में रखे जाते हैं।
 
-काम का बड़ा हिस्सा AI कोडिंग एजेंटों के साथ किया जाता है। [AI वक्तव्य](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) और [एजेंट निर्देश](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) सार्वजनिक हैं।
+काम का बड़ा हिस्सा AI कोडिंग एजेंटों के साथ किया जाता है। [AI वक्तव्य](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) और [एजेंट निर्देश](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) सार्वजनिक हैं।
 
 ## योगदान कैसे करें
 
 परियोजना को चिकित्सकों, एक नैदानिक सुरक्षा अधिकारी, और अपने निजता तथा पहुँच कार्य के समीक्षकों की आवश्यकता है।
 
-- [खुले प्रश्नों](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md) से शुरू करें।
-- [योगदान कैसे करें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md) पढ़ें।
-- एक [इश्यू](https://github.com/electronic-patient-record/electronic-patient-record/issues) खोलें।
+- [खुले प्रश्नों](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md) से शुरू करें।
+- [योगदान कैसे करें](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md) पढ़ें।
+- एक [इश्यू](https://github.com/electronic-health-records/electronic-health-records/issues) खोलें।
 
 ## लाइसेंस
 
-आपकी पसंद के अनुसार MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only या GPL-3.0-only में से किसी एक के तहत उपलब्ध। [लाइसेंस](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md) देखें।
+आपकी पसंद के अनुसार MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only या GPL-3.0-only में से किसी एक के तहत उपलब्ध। [लाइसेंस](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md) देखें।

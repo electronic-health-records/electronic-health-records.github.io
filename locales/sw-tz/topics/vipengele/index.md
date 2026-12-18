@@ -55,7 +55,7 @@ Kila kimoja kati ya hivi kina vipimo au ukurasa wa utafiti, na bado hakina msimb
 - Njia za huduma zinazosanifiwa na kusanifiwa upya na wataalamu wa kliniki
 - Wasifu wa mazingira kwa huduma ya papo hapo, ya jamii na ya afya ya akili, na mionekano ya utaalamu
 - Mipangilio ya simu kwa rekodi
-- Mazingira ya mafunzo na [tabaka la mafunzo](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Mazingira ya mafunzo na [tabaka la mafunzo](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Uingizaji wa wingi na usafirishaji wa wingi wa FHIR
 - Hifadhi nakala na urejeshaji
 

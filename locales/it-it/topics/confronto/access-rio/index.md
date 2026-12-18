@@ -24,4 +24,4 @@ La salute mentale è il suo mercato principale, con il Mental Health Act come mo
 
 Lo stato legale dovrebbe essere una registrazione datata, con la sua autorità. La dimissione da un’équipe non dovrebbe chiudere il percorso. Una cartella unica con più profili è vicina al piano di questo progetto.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Tutti i confronti](@/confronto/)

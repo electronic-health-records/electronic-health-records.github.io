@@ -16,7 +16,7 @@ Dedalus 於 1982 年在佛羅倫薩成立，自稱在 40 個國家有 7,700 多�
 
 | 方面 | Dedalus | 本專案現狀 |
 |---|---|---|
-| 範圍 | 醫院電子病歷，以及檢驗、影像和整合照護 | 框架：身份、同意、過敏、觀察、轉診、稽核 |
+| 範圍 | 醫院電子健康記錄，以及檢驗、影像和整合照護 | 框架：身份、同意、過敏、觀察、轉診、稽核 |
 | 互通性 | 聲稱支援 HL7、FHIR 和 IHE（供應商） | 針對三種資源的 FHIR R4 和 R5 讀取；入站 HL7 v2 ADT |
 | 行動版和病人存取 | 在所讀來源中未找到 | 行動版布局和病人門戶尚未構建 |
 
@@ -24,4 +24,4 @@ Dedalus 於 1982 年在佛羅倫薩成立，自稱在 40 個國家有 7,700 多�
 
 未被發現的未送達是主要風險，因此閉環跟蹤應擴展到信件。產品終將退役，因此應從一開始就規劃記錄格式和遷移路徑。
 
-[閱讀完整筆記及來源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [全部比較](@/比較/)
+[閱讀完整筆記及來源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [全部比較](@/比較/)

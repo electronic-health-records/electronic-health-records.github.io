@@ -8,8 +8,8 @@ Tovuti hii inahifadhi mipangilio miwili kwenye hifadhi ya ndani ya kivinjari cha
 
 | Ufunguo | Unachoshikilia | Mfano |
 |---|---|---|
-| `epr-theme` | Mandhari ya rangi uliyochagua, au `system` kufuata mpangilio wa mwanga au giza wa kifaa chako | `dark` |
-| `epr-text-size` | Ukubwa wa maandishi uliouchagua | `large` |
+| `ehr-theme` | Mandhari ya rangi uliyochagua, au `system` kufuata mpangilio wa mwanga au giza wa kifaa chako | `dark` |
+| `ehr-text-size` | Ukubwa wa maandishi uliouchagua | `large` |
 
 Kila thamani ni neno moja kutoka orodha fupi. Inataja mpangilio, si mtu: haina jina, akaunti, anwani, kitambulisho wala rekodi ya kurasa unazosoma. Ziara ya kwanza haihifadhi chochote hadi ubadilishe mpangilio.
 

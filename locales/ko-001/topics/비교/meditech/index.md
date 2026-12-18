@@ -24,4 +24,4 @@ MEDITECH는 1969년에 설립되었으며 비상장입니다. 웹 기반 EHR인 
 
 규모가 작은 기관은 호스팅 옵션이 필요할 수 있으므로, 최소 배포 방식을 문서화해야 합니다. 생성된 요약에는 출처 링크와 임상의의 승인이 필요합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [모든 비교](@/비교/)

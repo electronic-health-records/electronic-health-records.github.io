@@ -1,16 +1,16 @@
-# Electronic Patient Record
+# Electronic Health Record
 
-> Open-source electronic patient record software. A pre-release scaffold: not for clinical use. Do not enter real patient data.
+> Open-source electronic health record software. A pre-release scaffold: not for clinical use. Do not enter real patient data.
 
-- [Home](https://electronic-patient-record.github.io/): what the project is
-- [Benefits](https://electronic-patient-record.github.io/locales/en-001/benefits/): what it is designed to give
-- [Features](https://electronic-patient-record.github.io/locales/en-001/features/): built, and designed but not built
-- [Compare](https://electronic-patient-record.github.io/compare/): how it differs, and where others are ahead
-- [Tutorial](https://electronic-patient-record.github.io/locales/en-001/tutorial/): a first explained match
-- [Status](https://electronic-patient-record.github.io/locales/en-001/status/): what is and is not built
-- [Research](https://electronic-patient-record.github.io/locales/en-001/research/): the desk research behind the specification
-- [About](https://electronic-patient-record.github.io/locales/en-001/about/): how the project works
-- [Sitemap](https://electronic-patient-record.github.io/sitemap.xml)
-- [Source](https://github.com/electronic-patient-record/electronic-patient-record): the code and specification
+- [Home](https://electronic-health-records.github.io/): what the project is
+- [Benefits](https://electronic-health-records.github.io/locales/en-001/benefits/): what it is designed to give
+- [Features](https://electronic-health-records.github.io/locales/en-001/features/): built, and designed but not built
+- [Compare](https://electronic-health-records.github.io/compare/): how it differs, and where others are ahead
+- [Tutorial](https://electronic-health-records.github.io/locales/en-001/tutorial/): a first explained match
+- [Status](https://electronic-health-records.github.io/locales/en-001/status/): what is and is not built
+- [Research](https://electronic-health-records.github.io/locales/en-001/research/): the desk research behind the specification
+- [About](https://electronic-health-records.github.io/locales/en-001/about/): how the project works
+- [Sitemap](https://electronic-health-records.github.io/sitemap.xml)
+- [Source](https://github.com/electronic-health-records/electronic-health-records): the code and specification
 
 Also in 52 locales, in 21 languages (/locales/<code>/, for example /locales/es-001/, /locales/ja-001/, /locales/ur-001/), machine-written and not reviewed by a speaker.

@@ -24,4 +24,4 @@ Les soins aigus sont le cœur de Sunrise dans les trusts du NHS. TouchWorks est 
 
 Une ampleur comparable a pris des décennies aux fournisseurs ; le périmètre doit donc rester étroit. Les notes rédigées par l’IA devraient être traitées comme une fonction à risque clinique, avec des entrées au registre des dangers et un état de provenance distinct.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Toutes les comparaisons](@/comparer/)

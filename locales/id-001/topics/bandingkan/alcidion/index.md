@@ -24,4 +24,4 @@ Perawatan rawat inap akut dan alur gawat darurat adalah kekuatan yang terbukti. 
 
 Modul yang dibeli terpisah adalah salah satu jalur adopsi. Desain rujukan lingkaran tertutup dapat juga berlaku untuk hasil, dan evaluasi perlu direncanakan sejak awal.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Semua perbandingan](@/bandingkan/)

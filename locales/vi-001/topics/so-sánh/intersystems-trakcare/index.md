@@ -24,4 +24,4 @@ Chăm sóc cấp tính và ngoại trú là cốt lõi. Việc dùng trong sức
 
 Các khó khăn được báo cáo khi đưa vào chạy tập trung vào chất lượng dữ liệu và báo cáo thời gian chờ, nên dữ liệu di chuyển cần được kiểm thử sớm. Việc triển khai theo từng hội đồng ở Scotland là một mô hình để áp dụng từng giai đoạn theo bối cảnh.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Tất cả các so sánh](@/so-sánh/)

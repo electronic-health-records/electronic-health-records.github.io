@@ -24,4 +24,4 @@ L’assistenza ospedaliera acuta e il flusso dell’emergenza sono i punti di fo
 
 Moduli acquistati separatamente sono una possibile via di adozione. Il progetto degli invii a ciclo chiuso potrebbe valere anche per i risultati, e una valutazione dovrebbe essere pianificata presto.
 
-[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Tutti i confronti](@/confronto/)
+[Leggi la nota completa, con le fonti (in inglese)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Tutti i confronti](@/confronto/)

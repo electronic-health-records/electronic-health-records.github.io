@@ -1,12 +1,12 @@
 # Comparar
 
-Como este projeto difere de outros registros eletrônicos de pacientes, inclusive onde eles estão mais avançados.
+Como este projeto difere de outros registros eletrônicos de saúde, inclusive onde eles estão mais avançados.
 
 Os sistemas consolidados estão em uso clínico, e este projeto é um esqueleto. Esta página compara abordagens, não qualidade, e não classifica nenhum sistema. Organizações que precisam hoje de um registro para o cuidado de pacientes devem usar um sistema consolidado.
 
 ## Resumo
 
-| | Este projeto | REP comerciais (típicos) | REP de código aberto (variam) |
+| | Este projeto | RES comerciais (típicos) | RES de código aberto (variam) |
 |---|---|---|---|
 | Em uso clínico | **Não** | Sim, em larga escala | Muitos estão |
 | Certificado ou garantido | **Não** | Geralmente, onde exigido | Alguns |
@@ -21,7 +21,7 @@ A coluna comercial é uma generalização a partir de fontes públicas. Leia-a c
 
 ## Onde os sistemas consolidados estão à frente
 
-Segundo o [benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) do próprio projeto sobre doze sistemas de código aberto (30 de outubro de 2026), outros sistemas estão substancialmente à frente em funcionalidade. O OpenEMR é certificado nos Estados Unidos, o OpenMRS é uma plataforma estabelecida há muito tempo e o Medplum tem suas próprias certificações. Esses sistemas também tinham pontos fortes operacionais que faltavam a este projeto, como números de desempenho publicados. O benchmark nomeia cada lacuna.
+Segundo o [benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) do próprio projeto sobre doze sistemas de código aberto (30 de outubro de 2026), outros sistemas estão substancialmente à frente em funcionalidade. O OpenEMR é certificado nos Estados Unidos, o OpenMRS é uma plataforma estabelecida há muito tempo e o Medplum tem suas próprias certificações. Esses sistemas também tinham pontos fortes operacionais que faltavam a este projeto, como números de desempenho publicados. O benchmark nomeia cada lacuna.
 
 ## Práticas de engenharia
 

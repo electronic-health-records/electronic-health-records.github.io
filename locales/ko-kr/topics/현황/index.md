@@ -2,7 +2,7 @@
 
 빌드 현황, 검토 현황, 프로젝트 수치.
 
-2026년 11월 5일 시점의 스냅샷입니다. 최신 버전은 생성되는 [구현 현황](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)이며, [변경 이력](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)에는 각 변경이 하지 않았거나 검증하지 않은 내용이 적혀 있습니다.
+2026년 11월 5일 시점의 스냅샷입니다. 최신 버전은 생성되는 [구현 현황](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)이며, [변경 이력](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)에는 각 변경이 하지 않았거나 검증하지 않은 내용이 적혀 있습니다.
 
 ## 요약
 
@@ -14,7 +14,7 @@
 - 역할 및 권한 표는 초안이며 임상 검토를 받지 않았습니다.
 - 임상의, 변호사, 개인정보 보호 책임자 누구도 명세를 검토하지 않았습니다.
 - 번역은 사용자가 검토하기 전까지 기계가 작성한 것입니다.
-- [위험 기록부](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv)는 공개되어 있습니다.
+- [위험 기록부](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv)는 공개되어 있습니다.
 
 ## 수치
 

@@ -24,4 +24,4 @@ Chăm sóc cấp tính là cốt lõi của Sunrise tại các trust NHS. TouchW
 
 Độ rộng tương đương đã tốn của các nhà cung cấp hàng thập kỷ, nên phạm vi cần giữ hẹp. Ghi chú do AI soạn thảo nên được coi là một tính năng có rủi ro lâm sàng, với các mục trong nhật ký nguy cơ và một trạng thái xuất xứ riêng.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Tất cả các so sánh](@/so-sánh/)

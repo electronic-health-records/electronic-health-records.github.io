@@ -24,4 +24,4 @@ MEDITECH は 1969 年に設立された非公開企業です。ウェブベー�
 
 小規模な施設にはホスト型の選択肢が必要かもしれないため、最小構成での展開を文書化すべきです。生成された要約には、情報源へのリンクと臨床医の承認が必要になります。
 
-[出典付きの全文メモを読む(英語)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [すべての比較](@/比較/)
+[出典付きの全文メモを読む(英語)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [すべての比較](@/比較/)

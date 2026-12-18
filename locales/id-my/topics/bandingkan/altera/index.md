@@ -24,4 +24,4 @@ Perawatan akut adalah inti Sunrise di trust NHS. TouchWorks adalah produk rawat 
 
 Keluasan yang sebanding memerlukan puluhan tahun bagi para pemasok, sehingga cakupan sebaiknya tetap sempit. Catatan yang disusun AI perlu diperlakukan sebagai fitur berisiko klinis, dengan entri log bahaya dan status asal-usul tersendiri.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Semua perbandingan](@/bandingkan/)

@@ -24,4 +24,4 @@ El proveedor menciona atención aguda, urgencias, quirófanos, consultas externa
 
 El alcance debe seguir siendo reducido, ya que una amplitud comparable llevaría años. La seguridad de los medicamentos requiere su propio análisis de peligros. Los productos separados de maternidad y oncología sugieren que las vistas por especialidad pueden necesitar sus propias estructuras de datos.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Todas las comparaciones](@/comparar/)

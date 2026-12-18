@@ -24,4 +24,4 @@ Alcidion Group 在澳大利亞上市。其主要產品是 Miya Precision，公�
 
 單獨購買的模組是一種可行的採用途徑。閉環轉診設計也可用於結果，評估應盡早規劃。
 
-[閱讀完整筆記及來源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [全部比較](@/比較/)
+[閱讀完整筆記及來源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [全部比較](@/比較/)

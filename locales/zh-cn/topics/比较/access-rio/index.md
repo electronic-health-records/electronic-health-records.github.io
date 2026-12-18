@@ -24,4 +24,4 @@ Access Rio（原 Servelec Rio）由 The Access Group 销售。供应商称英格
 
 法律状态应作为带日期和授权依据的记录。一个团队的出院不应关闭路径。一份记录、多种配置与本项目的计划相近。
 
-[阅读完整笔记及来源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [全部比较](@/比较/)
+[阅读完整笔记及来源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [全部比较](@/比较/)

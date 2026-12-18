@@ -15,16 +15,16 @@ Brug ikke denne software til at behandle nogen, og indtast ikke rigtige patientd
 - **Klinisk risiko hører hjemme i risikologgen.** Kun en klinisk sikkerhedsansvarlig må acceptere eller lukke en risiko.
 - **International udformning.** Nationale regler ligger i pakker, ikke i kernen.
 
-En stor del af arbejdet udføres med AI-kodningsagenter. [AI-erklæringen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) og [agentinstruktionerne](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) er offentlige.
+En stor del af arbejdet udføres med AI-kodningsagenter. [AI-erklæringen](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) og [agentinstruktionerne](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) er offentlige.
 
 ## Sådan bidrager du
 
 Projektet har brug for klinikere, en klinisk sikkerhedsansvarlig og gennemlæsere til arbejdet med privatliv og adgang.
 
-- Start med de [åbne spørgsmål](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md).
-- Læs [hvordan man bidrager](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md).
-- Opret en [sag](https://github.com/electronic-patient-record/electronic-patient-record/issues).
+- Start med de [åbne spørgsmål](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md).
+- Læs [hvordan man bidrager](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md).
+- Opret en [sag](https://github.com/electronic-health-records/electronic-health-records/issues).
 
 ## Licens
 
-Tilgængelig under en af følgende licenser, efter eget valg: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only eller GPL-3.0-only. Se [licensen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md).
+Tilgængelig under en af følgende licenser, efter eget valg: MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only eller GPL-3.0-only. Se [licensen](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md).

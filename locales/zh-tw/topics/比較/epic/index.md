@@ -24,4 +24,4 @@ Epic Systems 是一家美國私營公司，成立於 1979 年。其產品包括 
 
 達到類似廣度需要多年，因此仍按規範中的工作順序進行。任何決策支援模型都需要本地驗證，自動消息也需要加以限制。
 
-[閱讀完整筆記及來源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [全部比較](@/比較/)
+[閱讀完整筆記及來源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [全部比較](@/比較/)

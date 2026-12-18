@@ -24,4 +24,4 @@ O cuidado agudo é o núcleo do Sunrise nos trusts do NHS. O TouchWorks é um pr
 
 Uma amplitude comparável levou décadas para os fornecedores, então o escopo deve continuar estreito. Notas redigidas por IA devem ser tratadas como um recurso de risco clínico, com entradas no registo de perigos e um estado de proveniência próprio.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Todas as comparações](@/comparar/)

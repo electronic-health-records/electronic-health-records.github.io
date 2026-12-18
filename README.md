@@ -1,7 +1,7 @@
-# electronic-patient-record.github.io
+# electronic-health-records.github.io
 
-The source for <https://electronic-patient-record.github.io>, the public site of the
-[Electronic Patient Record](https://github.com/electronic-patient-record/electronic-patient-record) project.
+The source for <https://electronic-health-records.github.io>, the public site of the
+[Electronic Health Record](https://github.com/electronic-health-records/electronic-health-records) project.
 
 **Pre-release software. Not for clinical use. Do not enter real patient data.**
 

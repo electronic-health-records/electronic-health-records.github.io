@@ -6,7 +6,7 @@
 
 ## 它是什么
 
-MEDITECH 成立于 1969 年，是一家私营公司。其网页版电子病历 Expanse 于 2018 年推出，并提供托管订阅。主要市场是美国社区和中型医院。
+MEDITECH 成立于 1969 年，是一家私营公司。其网页版电子健康记录 Expanse 于 2018 年推出，并提供托管订阅。主要市场是美国社区和中型医院。
 
 ## 照护场景
 
@@ -16,7 +16,7 @@ MEDITECH 成立于 1969 年，是一家私营公司。其网页版电子病历 E
 
 | 方面 | MEDITECH | 本项目现状 |
 |---|---|---|
-| 范围 | 网页版医院电子病历，托管或本地部署 | 框架：身份、同意、过敏、观察、转诊、审计 |
+| 范围 | 网页版医院电子健康记录，托管或本地部署 | 框架：身份、同意、过敏、观察、转诊、审计 |
 | 互操作性 | US Core R4、SMART 和沙盒 | 针对三种资源的 FHIR R4 和 R5 读取；入站 HL7 v2 ADT |
 | 移动端和患者访问 | 面向护士智能手机的移动优先说法（供应商） | 移动端布局和患者门户尚未构建 |
 
@@ -24,4 +24,4 @@ MEDITECH 成立于 1969 年，是一家私营公司。其网页版电子病历 E
 
 小型站点可能需要托管选项，因此应记录最小部署要求。任何生成的摘要都需要来源链接和临床医生签核。
 
-[阅读完整笔记及来源（英文）](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [全部比较](@/比较/)
+[阅读完整笔记及来源（英文）](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [全部比较](@/比较/)

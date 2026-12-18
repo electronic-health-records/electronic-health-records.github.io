@@ -24,4 +24,4 @@ Gofal acíwt a chleifion allanol yw ei graidd. Adroddir defnydd iechyd meddwl yn
 
 Roedd anawsterau mynd yn fyw a adroddwyd yn canolbwyntio ar ansawdd data ac adrodd amseroedd aros, felly dylid profi data mudo yn gynnar. Mae cyflwyno bwrdd wrth fwrdd yn yr Alban yn un model ar gyfer cam wrth gam yn ôl lleoliad.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Pob cymhariaeth](@/cymharu/)

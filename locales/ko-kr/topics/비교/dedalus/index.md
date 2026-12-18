@@ -24,4 +24,4 @@ Dedalus는 1982년 피렌체에서 설립되었으며 40개국에 7,700명 넘�
 
 발견되지 않은 미전달은 핵심 위험이므로, 폐쇄 루프 추적은 서신까지 확대해야 합니다. 제품은 시간이 지나면 종료되므로, 기록 형식과 이전 경로를 처음부터 계획해야 합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [모든 비교](@/비교/)

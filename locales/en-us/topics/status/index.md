@@ -2,7 +2,7 @@
 
 Build status, review status and project figures.
 
-A snapshot from 5 November 2026. The live version is the generated [implementation status](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), and the [changelog](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) says what each change did not do or verify.
+A snapshot from 5 November 2026. The live version is the generated [implementation status](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), and the [changelog](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) says what each change did not do or verify.
 
 ## Summary
 
@@ -14,7 +14,7 @@ The project is a scaffold. Code exists for the items under "Built" on the [featu
 - The role and permission tables are a first draft and have had no clinical review.
 - No clinician, lawyer or data protection officer has reviewed the specifications.
 - Translations are machine-written until a speaker reviews them.
-- The [hazard log](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) is public.
+- The [hazard log](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) is public.
 
 ## Figures
 

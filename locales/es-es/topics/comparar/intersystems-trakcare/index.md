@@ -24,4 +24,4 @@ La atención aguda y ambulatoria es su núcleo. Se informa de uso en salud menta
 
 Las dificultades notificadas en la puesta en marcha se centraron en la calidad de los datos y en los informes de tiempos de espera, por lo que los datos de migración deberían probarse pronto. El despliegue por juntas en Escocia es un modelo de implantación por fases según el entorno.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Todas las comparaciones](@/comparar/)

@@ -24,4 +24,4 @@ Die Akutversorgung ist der Kern. Ein Modul Care Manager deckt gemeindeähnliche 
 
 Unbemerkte Nichtzustellung ist ein Schlüsselrisiko, daher sollte die Verfolgung im geschlossenen Kreislauf auch Briefe umfassen. Produkte werden mit der Zeit eingestellt, deshalb sollten das Aktenformat und ein Migrationsweg von Anfang an eingeplant werden.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Alle Vergleiche](@/vergleich/)

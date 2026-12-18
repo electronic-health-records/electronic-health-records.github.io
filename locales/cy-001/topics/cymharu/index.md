@@ -1,12 +1,12 @@
 # Cymharu
 
-Sut mae’r prosiect hwn yn wahanol i gofnodion cleifion electronig eraill, gan gynnwys lle maent yn fwy datblygedig.
+Sut mae’r prosiect hwn yn wahanol i gofnodion iechyd electronig eraill, gan gynnwys lle maent yn fwy datblygedig.
 
 Mae systemau sefydledig mewn defnydd clinigol, a sgaffald yw’r prosiect hwn. Mae’r dudalen hon yn cymharu dulliau, nid ansawdd, ac nid yw’n rhestru systemau yn ôl safle. Dylai sefydliadau sydd angen cofnod ar gyfer gofal cleifion heddiw ddefnyddio system sefydledig.
 
 ## Crynodeb
 
-| | Y prosiect hwn | EPRs masnachol (nodweddiadol) | EPRs cod agored (amrywio) |
+| | Y prosiect hwn | EHRs masnachol (nodweddiadol) | EHRs cod agored (amrywio) |
 |---|---|---|---|
 | Mewn defnydd clinigol | **Na** | Ydynt, ar raddfa | Mae llawer |
 | Wedi’i ardystio neu ei sicrhau | **Na** | Fel arfer, lle bo angen | Mae rhai |
@@ -21,7 +21,7 @@ Cyffredinoliad o ffynonellau cyhoeddus yw’r golofn fasnachol. Darllenwch hi fe
 
 ## Lle mae systemau sefydledig ar y blaen
 
-Yn ôl [meincnod](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) y prosiect ei hun o ddeuddeg system cod agored (30 Hydref 2026), mae systemau eraill gryn dipyn ar y blaen o ran swyddogaethau. Mae OpenEMR wedi’i ardystio yn yr Unol Daleithiau, mae OpenMRS yn blatfform hirsefydlog, ac mae gan Medplum ei ardystiadau ei hun. Roedd gan y systemau hynny hefyd gryfderau gweithredol a oedd ar goll o’r prosiect hwn, fel rhifau perfformiad wedi’u cyhoeddi. Mae’r meincnod yn enwi pob bwlch.
+Yn ôl [meincnod](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) y prosiect ei hun o ddeuddeg system cod agored (30 Hydref 2026), mae systemau eraill gryn dipyn ar y blaen o ran swyddogaethau. Mae OpenEMR wedi’i ardystio yn yr Unol Daleithiau, mae OpenMRS yn blatfform hirsefydlog, ac mae gan Medplum ei ardystiadau ei hun. Roedd gan y systemau hynny hefyd gryfderau gweithredol a oedd ar goll o’r prosiect hwn, fel rhifau perfformiad wedi’u cyhoeddi. Mae’r meincnod yn enwi pob bwlch.
 
 ## Arferion peirianneg
 

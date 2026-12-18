@@ -24,4 +24,4 @@ SystmOne को लीड्स की The Phoenix Partnership (TPP) बना�
 
 2018 की प्रलेखित त्रुटियाँ बताती हैं कि दर्ज की गई पसंद का शुरू से अंत तक परीक्षण होना चाहिए। साझाकरण को दो स्पष्ट दिशाओं के रूप में मॉडल किया जा सकता है, जिनमें से हर एक का दर्ज आधार हो, और मानसिक स्वास्थ्य की कानूनी स्थिति को ध्वज के बजाय रिकॉर्ड के रूप में।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [सभी तुलनाएँ](@/तुलना/)

@@ -16,7 +16,7 @@ Muuzaji anataja huduma ya papo hapo, dharura, vyumba vya upasuaji, wagonjwa wa n
 
 | Eneo | System C | Mradi huu leo |
 |---|---|---|
-| Wigo | EPR ya papo hapo, famasia, uzazi na huduma za kijamii | Mfumo wa msingi: utambulisho, idhini, mzio, uchunguzi, rufaa, ukaguzi |
+| Wigo | EHR ya papo hapo, famasia, uzazi na huduma za kijamii | Mfumo wa msingi: utambulisho, idhini, mzio, uchunguzi, rufaa, ukaguzi |
 | Uwezo wa kufanya kazi pamoja | FHIR imedaiwa; viwango vya data vya NHS | Usomaji wa FHIR R4 na R5 kwa rasilimali tatu; HL7 v2 ADT inayoingia |
 | Simu na ufikiaji wa mgonjwa | Programu ya Connect (muuzaji) | Mpangilio wa simu na lango la mgonjwa havijajengwa |
 
@@ -24,4 +24,4 @@ Muuzaji anataja huduma ya papo hapo, dharura, vyumba vya upasuaji, wagonjwa wa n
 
 Wigo unapaswa kubaki finyu, kwa kuwa upana unaolingana ungechukua miaka. Usalama wa dawa unahitaji uchambuzi wake wa hatari. Bidhaa tofauti za uzazi na saratani zinaashiria kwamba mionekano ya utaalamu inaweza kuhitaji miundo yake ya data.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [Ulinganisho wote](@/linganisha/)

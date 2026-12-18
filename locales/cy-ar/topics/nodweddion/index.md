@@ -55,7 +55,7 @@ Mae gan bob un o’r rhain fanyleb neu dudalen ymchwil, a dim cod eto.
 - Llwybrau gofal wedi’u dylunio a’u hailddylunio gan glinigwyr
 - Proffiliau lleoliad ar gyfer acíwt, cymuned ac iechyd meddwl, a golygon arbenigedd
 - Cynlluniau symudol ar gyfer y cofnod
-- Amgylchedd hyfforddi a [haen hyfforddi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Amgylchedd hyfforddi a [haen hyfforddi](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Mewnforio swmp ac allforio swmp FHIR
 - Gwneud copi wrth gefn ac adfer
 

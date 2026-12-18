@@ -24,4 +24,4 @@ Die psychische Gesundheit ist der Kernmarkt, mit dem Mental Health Act als Treib
 
 Der Rechtsstatus sollte ein datierter Eintrag mit seiner Rechtsgrundlage sein. Die Entlassung aus einem Team sollte den Pfad nicht schließen. Eine einzige Akte mit mehreren Profilen entspricht in etwa dem Plan dieses Projekts.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Alle Vergleiche](@/vergleich/)

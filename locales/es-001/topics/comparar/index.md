@@ -21,7 +21,7 @@ La columna comercial es una generalización a partir de fuentes públicas. Léal
 
 ## En qué son más avanzados los sistemas consolidados
 
-Según el [análisis comparativo](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) del propio proyecto sobre doce sistemas de código abierto (30 de octubre de 2026), otros sistemas van sustancialmente por delante en funcionalidad. OpenEMR está certificado en Estados Unidos, OpenMRS es una plataforma consolidada desde hace tiempo y Medplum cuenta con sus propias certificaciones. Esos sistemas también tenían fortalezas operativas de las que carecía este proyecto, como cifras de rendimiento publicadas. El análisis señala cada carencia.
+Según el [análisis comparativo](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) del propio proyecto sobre doce sistemas de código abierto (30 de octubre de 2026), otros sistemas van sustancialmente por delante en funcionalidad. OpenEMR está certificado en Estados Unidos, OpenMRS es una plataforma consolidada desde hace tiempo y Medplum cuenta con sus propias certificaciones. Esos sistemas también tenían fortalezas operativas de las que carecía este proyecto, como cifras de rendimiento publicadas. El análisis señala cada carencia.
 
 ## Prácticas de ingeniería
 

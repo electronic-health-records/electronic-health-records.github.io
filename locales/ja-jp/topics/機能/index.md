@@ -55,7 +55,7 @@ Patient、AllergyIntolerance、Observation の FHIR R4 と R5 の読み取り。
 - 臨床医が設計・再設計するケア経路
 - 急性期、地域、精神保健向けのセッティングプロファイルと、専門分野別ビュー
 - 記録のモバイルレイアウト
-- トレーニング環境と[トレーニングオーバーレイ](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- トレーニング環境と[トレーニングオーバーレイ](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - 一括インポートと FHIR 一括エクスポート
 - バックアップと復元
 

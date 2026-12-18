@@ -24,4 +24,4 @@ Oracle ১৯৭৯ সালে প্রতিষ্ঠিত Cerner কিন
 
 একজন মার্কিন মহা-পরিদর্শক ২০২২ সালে জানান যে একটি রুটিং ত্রুটি আদেশগুলোকে নজরহীন সারিতে ফেলে রেখেছিল। তাই এই প্রকল্পের উচিত মালিকহীন গন্তব্যে পাঠানো আদেশ পরীক্ষা করা এবং বন্ধ থাকার সময়ের আচরণ আগে থেকে নির্ধারণ করা।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [সব তুলনা](@/তুলনা/)

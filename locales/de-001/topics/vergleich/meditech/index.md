@@ -24,4 +24,4 @@ Akutversorgung sowie kleine oder ländliche Krankenhäuser sind der Hauptbereich
 
 Kleinere Standorte brauchen womöglich eine gehostete Option, daher sollte der minimale Betrieb dokumentiert werden. Jede erzeugte Zusammenfassung bräuchte Quellenlinks und die Freigabe durch Klinikpersonal.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Alle Vergleiche](@/vergleich/)

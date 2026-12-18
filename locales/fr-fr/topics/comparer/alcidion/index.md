@@ -24,4 +24,4 @@ Les soins hospitaliers aigus et le flux des urgences sont ses points forts attes
 
 Des modules achetés séparément sont une voie d’adoption possible. La conception des adressages en boucle fermée pourrait aussi s’appliquer aux résultats, et il faut prévoir une évaluation dès le début.
 
-[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Toutes les comparaisons](@/comparer/)
+[Lire la note complète, avec les sources (en anglais)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Toutes les comparaisons](@/comparer/)

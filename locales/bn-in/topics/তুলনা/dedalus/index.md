@@ -24,4 +24,4 @@ Dedalus ১৯৮২ সালে ফ্লোরেন্সে প্রতি
 
 ধরা না পড়া অ-সরবরাহ একটি মূল ঝুঁকি, তাই বন্ধ-চক্র অনুসরণ চিঠিতেও বাড়ানো উচিত। পণ্য সময়ের সঙ্গে অবসর নেয়, তাই রেকর্ডের বিন্যাস ও স্থানান্তরের পথ শুরু থেকেই পরিকল্পনা করা উচিত।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [সব তুলনা](@/তুলনা/)

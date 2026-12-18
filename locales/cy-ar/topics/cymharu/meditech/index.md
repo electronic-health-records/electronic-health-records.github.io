@@ -24,4 +24,4 @@ Ysbytai acíwt a bach neu wledig yw ei brif ôl troed. Mae’r gwerthwr hefyd yn
 
 Efallai y bydd angen opsiwn wedi’i letya ar safleoedd llai, felly dylid dogfennu’r defnydd lleiaf. Byddai angen dolenni at ffynonellau a chymeradwyaeth clinigydd ar unrhyw grynodeb a gynhyrchir.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/meditech/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/meditech/index.md) · [Pob cymhariaeth](@/cymharu/)

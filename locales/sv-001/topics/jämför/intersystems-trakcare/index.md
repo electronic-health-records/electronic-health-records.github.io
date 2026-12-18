@@ -24,4 +24,4 @@ Akut vård och öppenvård är kärnan. Användning inom psykiatri rapporteras i
 
 De rapporterade svårigheterna vid driftsättningen gällde datakvalitet och rapportering av väntetider, så migreringsdata bör testas tidigt. Utrullningen board för board i Skottland är en modell för etappvis införande per miljö.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Alla jämförelser](@/jämför/)

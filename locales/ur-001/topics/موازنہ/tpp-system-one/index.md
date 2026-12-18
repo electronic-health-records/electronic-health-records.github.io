@@ -24,4 +24,4 @@ SystmOne کو لیڈز میں The Phoenix Partnership (TPP) بناتی ہے۔ ی
 
 2018 کی دستاویزی غلطیاں اشارہ دیتی ہیں کہ درج شدہ ترجیح کو شروع سے آخر تک جانچنا چاہیے۔ اشتراک کو دو واضح سمتوں کے طور پر ماڈل کیا جا سکتا ہے، ہر ایک درج شدہ بنیاد کے ساتھ، اور ذہنی صحت کی قانونی حیثیت کو نشان کے بجائے ریکارڈ کے طور پر۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [تمام موازنے](@/موازنہ/)

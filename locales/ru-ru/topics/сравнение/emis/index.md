@@ -24,4 +24,4 @@ EMIS выпускает EMIS Web, EMIS-X и приложение Patient Access.
 
 Сбои сообщались в 2024 и 2026 годах, поэтому нужно описать деградированный режим с доступом только на чтение и бумажным запасным вариантом. Недоставленные письма следует помечать, а соглашение, на котором основан каждый обмен, — фиксировать.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Все сравнения](@/сравнение/)

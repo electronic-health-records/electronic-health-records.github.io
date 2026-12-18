@@ -16,7 +16,7 @@ System C의 제품에는 이전 이름이 Medway인 CareFlow EPR, BadgerNet Mate
 
 | 영역 | System C | 이 프로젝트의 현재 |
 |---|---|---|
-| 범위 | 급성기 EPR, 약국, 모성, 사회복지 | 뼈대: 신원, 동의, 알레르기, 관찰, 의뢰, 감사 |
+| 범위 | 급성기 EHR, 약국, 모성, 사회복지 | 뼈대: 신원, 동의, 알레르기, 관찰, 의뢰, 감사 |
 | 상호 운용성 | FHIR 주장, NHS 데이터 표준 | 세 가지 리소스에 대한 FHIR R4 및 R5 읽기, 수신 HL7 v2 ADT |
 | 모바일 및 환자 접근 | Connect 앱(공급업체) | 모바일 레이아웃과 환자 포털은 아직 구축되지 않음 |
 
@@ -24,4 +24,4 @@ System C의 제품에는 이전 이름이 Medway인 CareFlow EPR, BadgerNet Mate
 
 비슷한 폭을 갖추려면 수년이 걸리므로 범위는 좁게 유지해야 합니다. 의약품 안전은 별도의 위험 분석이 필요합니다. 모성과 종양학의 별도 제품은 전문 분야별 보기에 고유한 데이터 구조가 필요할 수 있음을 시사합니다.
 
-[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [모든 비교](@/비교/)
+[출처가 포함된 전체 메모 읽기(영어)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [모든 비교](@/비교/)

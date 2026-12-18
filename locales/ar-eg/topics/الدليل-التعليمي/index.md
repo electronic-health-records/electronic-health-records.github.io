@@ -7,8 +7,8 @@
 ## الخطوة 1: احصل على الشيفرة
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## الخطوة 2: أنشئ سجلين
@@ -58,7 +58,7 @@ cargo test
 
 ## الخطوة 6: الخطوات التالية
 
-- **واجهة الطبيب:** في `electronic-patient-record-ui-with-svelte`، شغّل `pnpm install` ثم `pnpm dev`. وهي تحتاج إلى Node 26 وpnpm، وإلى الواجهة البرمجية للبيانات الحية.
-- **الواجهة البرمجية:** تفرض تسجيل الدخول، لذا تحتاج إلى موفر هوية. يتضمن [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) الأوامر، وتتضمن صفحة [Keycloak للتطوير](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) الباقي.
-- **المواصفات:** ابدأ من [الفهرس](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **واجهة الطبيب:** في `electronic-health-record-ui-with-svelte`، شغّل `pnpm install` ثم `pnpm dev`. وهي تحتاج إلى Node 26 وpnpm، وإلى الواجهة البرمجية للبيانات الحية.
+- **الواجهة البرمجية:** تفرض تسجيل الدخول، لذا تحتاج إلى موفر هوية. يتضمن [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) الأوامر، وتتضمن صفحة [Keycloak للتطوير](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) الباقي.
+- **المواصفات:** ابدأ من [الفهرس](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **المساهمة:** راجع صفحة [حول المشروع](@/حول/).

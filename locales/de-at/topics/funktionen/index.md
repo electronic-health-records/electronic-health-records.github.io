@@ -55,7 +55,7 @@ Für jeden dieser Punkte gibt es eine Spezifikation oder eine Recherche-Seite, a
 - Behandlungspfade, die von Klinikpersonal entworfen und überarbeitet werden
 - Einrichtungsprofile für Akut-, Gemeinde- und psychiatrische Versorgung sowie Fachansichten
 - Mobile Layouts für die Akte
-- Eine Schulungsumgebung und eine [Schulungsebene](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Eine Schulungsumgebung und eine [Schulungsebene](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Massenimport und FHIR-Massenexport
 - Sicherung und Wiederherstellung
 

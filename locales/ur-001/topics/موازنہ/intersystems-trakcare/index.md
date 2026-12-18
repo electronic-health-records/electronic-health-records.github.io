@@ -24,4 +24,4 @@ TrakCare کو بوسٹن میں قائم نجی ملکیت کی کمپنی Inter
 
 رپورٹ شدہ شروعات کی مشکلات ڈیٹا کے معیار اور انتظار کے وقت کی رپورٹنگ پر مرکوز تھیں، اس لیے منتقلی کے ڈیٹا کو جلد جانچنا چاہیے۔ اسکاٹ لینڈ میں بورڈ بہ بورڈ نفاذ ماحول کے لحاظ سے مرحلہ وار نفاذ کا ایک نمونہ ہے۔
 
-[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [تمام موازنے](@/موازنہ/)
+[ماخذات کے ساتھ مکمل نوٹ پڑھیں (انگریزی میں)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [تمام موازنے](@/موازنہ/)

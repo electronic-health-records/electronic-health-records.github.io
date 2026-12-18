@@ -15,16 +15,16 @@
 - **طبی خطرہ خطرات کے لاگ میں جاتا ہے۔** صرف طبی حفاظتی افسر کسی خطرے کو قبول یا بند کر سکتا ہے۔
 - **بین الاقوامی ڈیزائن۔** قومی قواعد بنیادی حصے میں نہیں، پیکجوں میں رکھے جاتے ہیں۔
 
-کام کا بڑا حصہ AI کوڈنگ ایجنٹس کے ساتھ ہوتا ہے۔ [AI کا بیان](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AI_STATEMENT.md) اور [ایجنٹس کی ہدایات](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/AGENTS.md) عوامی ہیں۔
+کام کا بڑا حصہ AI کوڈنگ ایجنٹس کے ساتھ ہوتا ہے۔ [AI کا بیان](https://github.com/electronic-health-records/electronic-health-records/blob/main/AI_STATEMENT.md) اور [ایجنٹس کی ہدایات](https://github.com/electronic-health-records/electronic-health-records/blob/main/AGENTS.md) عوامی ہیں۔
 
 ## تعاون کیسے کریں
 
 منصوبے کو معالجین، ایک طبی حفاظتی افسر، اور رازداری اور رسائی کے کام کے لیے جائزہ کاروں کی ضرورت ہے۔
 
-- [کھلے سوالات](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/16-open-questions.md) سے شروع کریں۔
-- [تعاون کیسے کریں](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CONTRIBUTING.md) پڑھیں۔
-- ایک [مسئلہ](https://github.com/electronic-patient-record/electronic-patient-record/issues) کھولیں۔
+- [کھلے سوالات](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/16-open-questions.md) سے شروع کریں۔
+- [تعاون کیسے کریں](https://github.com/electronic-health-records/electronic-health-records/blob/main/CONTRIBUTING.md) پڑھیں۔
+- ایک [مسئلہ](https://github.com/electronic-health-records/electronic-health-records/issues) کھولیں۔
 
 ## لائسنس
 
-MIT، Apache-2.0، BSD-3-Clause، GPL-2.0-only یا GPL-3.0-only میں سے کسی ایک کے تحت، آپ کی پسند سے دستیاب ہے۔ [لائسنس](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/LICENSE.md) دیکھیں۔
+MIT، Apache-2.0، BSD-3-Clause، GPL-2.0-only یا GPL-3.0-only میں سے کسی ایک کے تحت، آپ کی پسند سے دستیاب ہے۔ [لائسنس](https://github.com/electronic-health-records/electronic-health-records/blob/main/LICENSE.md) دیکھیں۔

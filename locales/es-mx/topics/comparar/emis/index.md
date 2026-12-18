@@ -24,4 +24,4 @@ La atención primaria es su mercado principal. La atención comunitaria es un pr
 
 Se notificaron interrupciones en 2024 y 2026, por lo que debería especificarse un modo degradado, con acceso de solo lectura y un respaldo en papel. Las cartas no entregadas deberían señalarse y debería registrarse el acuerdo en que se basa cada intercambio.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Todas las comparaciones](@/comparar/)

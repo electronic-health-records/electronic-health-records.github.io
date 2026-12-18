@@ -1,12 +1,12 @@
 # So sánh
 
-Dự án này khác với các hồ sơ bệnh nhân điện tử khác như thế nào, kể cả những chỗ họ đi trước.
+Dự án này khác với các hồ sơ sức khỏe điện tử khác như thế nào, kể cả những chỗ họ đi trước.
 
 Các hệ thống đã được thiết lập đang được dùng trong lâm sàng, còn dự án này là một bộ khung. Trang này so sánh các cách tiếp cận, không so sánh chất lượng, và không xếp hạng hệ thống nào. Các tổ chức cần một hồ sơ để chăm sóc bệnh nhân ngay hôm nay nên dùng một hệ thống đã được thiết lập.
 
 ## Tóm tắt
 
-| | Dự án này | EPR thương mại (điển hình) | EPR mã nguồn mở (khác nhau) |
+| | Dự án này | EHR thương mại (điển hình) | EHR mã nguồn mở (khác nhau) |
 |---|---|---|---|
 | Đang dùng trong lâm sàng | **Không** | Có, ở quy mô lớn | Nhiều hệ thống có |
 | Được chứng nhận hoặc bảo đảm | **Không** | Thường có, nơi có yêu cầu | Một số có |
@@ -21,7 +21,7 @@ Cột thương mại là một khái quát hóa từ các nguồn công khai. H�
 
 ## Nơi các hệ thống đã được thiết lập đi trước
 
-Theo [đánh giá chuẩn](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) của chính dự án về mười hai hệ thống mã nguồn mở (30 tháng 10 năm 2026), các hệ thống khác đi trước đáng kể về chức năng. OpenEMR được chứng nhận ở Hoa Kỳ, OpenMRS là nền tảng đã có từ lâu, và Medplum có các chứng nhận riêng. Các hệ thống đó cũng có những thế mạnh vận hành mà dự án này còn thiếu, như các số liệu hiệu năng được công bố. Đánh giá chuẩn nêu rõ từng khoảng trống.
+Theo [đánh giá chuẩn](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) của chính dự án về mười hai hệ thống mã nguồn mở (30 tháng 10 năm 2026), các hệ thống khác đi trước đáng kể về chức năng. OpenEMR được chứng nhận ở Hoa Kỳ, OpenMRS là nền tảng đã có từ lâu, và Medplum có các chứng nhận riêng. Các hệ thống đó cũng có những thế mạnh vận hành mà dự án này còn thiếu, như các số liệu hiệu năng được công bố. Đánh giá chuẩn nêu rõ từng khoảng trống.
 
 ## Thực hành kỹ thuật
 

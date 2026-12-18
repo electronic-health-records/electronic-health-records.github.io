@@ -1,8 +1,8 @@
-# Hồ sơ bệnh nhân điện tử mã nguồn mở
+# Hồ sơ sức khỏe điện tử mã nguồn mở
 
 Phần mềm cho hồ sơ bệnh nhân theo chiều dọc, được phát triển công khai theo các giấy phép mở.
 
-Dự án đang phát triển một hồ sơ bệnh nhân điện tử (EPR) với đặc tả đã công bố, mã nguồn và nhật ký nguy cơ lâm sàng. Các yêu cầu thiết kế gồm hồ sơ lâm sàng chỉ được bổ sung, kiểm toán mọi lượt truy cập và việc đối chiếu bệnh nhân ghi lại lý do của từng quyết định. Phần lớn chức năng dự kiến chưa được xây dựng, và phần mềm không phù hợp để dùng cho lâm sàng.
+Dự án đang phát triển một hồ sơ sức khỏe điện tử (EHR) với đặc tả đã công bố, mã nguồn và nhật ký nguy cơ lâm sàng. Các yêu cầu thiết kế gồm hồ sơ lâm sàng chỉ được bổ sung, kiểm toán mọi lượt truy cập và việc đối chiếu bệnh nhân ghi lại lý do của từng quyết định. Phần lớn chức năng dự kiến chưa được xây dựng, và phần mềm không phù hợp để dùng cho lâm sàng.
 
 ## Nguyên tắc thiết kế
 

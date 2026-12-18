@@ -8,8 +8,8 @@ Questo sito conserva due impostazioni nella memoria locale del tuo browser, e so
 
 | Chiave | Che cosa contiene | Esempio |
 |---|---|---|
-| `epr-theme` | Il tema colore che hai scelto, oppure `system` per seguire l’impostazione chiara o scura del dispositivo | `dark` |
-| `epr-text-size` | La dimensione del testo che hai scelto | `large` |
+| `ehr-theme` | Il tema colore che hai scelto, oppure `system` per seguire l’impostazione chiara o scura del dispositivo | `dark` |
+| `ehr-text-size` | La dimensione del testo che hai scelto | `large` |
 
 Ogni valore è una parola di un breve elenco. Indica un’impostazione, non una persona: non contiene nome, account, indirizzo, identificativo né traccia delle pagine che leggi. Una prima visita non memorizza nulla finché non cambi un’impostazione.
 

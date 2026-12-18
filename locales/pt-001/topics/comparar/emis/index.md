@@ -24,4 +24,4 @@ A atenção primária é seu mercado principal. A atenção comunitária é um p
 
 Interrupções foram relatadas em 2024 e 2026, então um modo degradado deveria ser especificado, com acesso somente de leitura e um plano alternativo em papel. Cartas não entregues deveriam ser sinalizadas, e o acordo por trás de cada compartilhamento registrado.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Todas as comparações](@/comparar/)

@@ -55,7 +55,7 @@ Cada um destes itens tem uma especificação ou uma página de pesquisa, e ainda
 - Linhas de cuidado projetadas e reprojetadas por clínicos
 - Perfis de ambiente para cuidado agudo, comunitário e de saúde mental, e visões por especialidade
 - Layouts para telemóvel do registo
-- Um ambiente de treinamento e uma [camada de treinamento](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Um ambiente de treinamento e uma [camada de treinamento](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Importação em massa e exportação em massa FHIR
 - Backup e restauração
 

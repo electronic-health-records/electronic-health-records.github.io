@@ -24,4 +24,4 @@ TrakCare তৈরি করে InterSystems, বোস্টনভিত্ত�
 
 জানানো চালুর অসুবিধাগুলো তথ্যের মান ও অপেক্ষার সময়ের প্রতিবেদন ঘিরে ছিল, তাই স্থানান্তরের তথ্য আগে থেকে পরীক্ষা করা উচিত। স্কটল্যান্ডে বোর্ড-বোর্ড চালু করা পরিবেশ অনুযায়ী ধাপে ধাপে চালুর একটি মডেল।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [সব তুলনা](@/তুলনা/)

@@ -24,4 +24,4 @@ Alcidion Group ऑस्ट्रेलिया में सूचीबद्
 
 अलग-अलग खरीदे जाने वाले मॉड्यूल अपनाने का एक संभव मार्ग हैं। बंद-लूप रेफ़रल का डिज़ाइन परिणामों पर भी लागू हो सकता है, और मूल्यांकन की योजना जल्दी बनानी चाहिए।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [सभी तुलनाएँ](@/तुलना/)

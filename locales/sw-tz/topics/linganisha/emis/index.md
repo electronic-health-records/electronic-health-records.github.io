@@ -24,4 +24,4 @@ Huduma ya msingi ndiyo soko kuu. Huduma ya jamii ni bidhaa iliyotajwa. Matumizi 
 
 Kukatika kuliripotiwa mwaka 2024 na 2026, kwa hiyo hali iliyodhoofishwa inapaswa kubainishwa, pamoja na ufikiaji wa kusoma tu na mbadala wa karatasi. Barua zisizofikishwa zinapaswa kuwekewa alama, na makubaliano nyuma ya kila ushirikishaji yarekodiwe.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/emis/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/emis/index.md) · [Ulinganisho wote](@/linganisha/)

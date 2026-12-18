@@ -24,4 +24,4 @@ TrakCare выпускает InterSystems, частная компания из �
 
 Сообщённые трудности при запуске были связаны с качеством данных и отчётностью по срокам ожидания, поэтому данные для миграции нужно проверять заранее. Поэтапное внедрение по советам в Шотландии — одна из моделей поэтапного ввода по условиям помощи.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Все сравнения](@/сравнение/)

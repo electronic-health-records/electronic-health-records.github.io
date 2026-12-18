@@ -24,4 +24,4 @@ Huduma ya wagonjwa wa kulazwa wenye hali ya papo hapo na mtiririko wa dharura ni
 
 Moduli zinazonunuliwa kando ni njia moja inayowezekana ya kuzipokea. Usanifu wa rufaa za mzunguko uliofungwa unaweza pia kutumika kwa matokeo, na tathmini inapaswa kupangwa mapema.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Ulinganisho wote](@/linganisha/)

@@ -16,7 +16,7 @@ The vendor states acute, emergency, theatres, outpatients and pharmacy. Maternit
 
 | Area | System C | This project today |
 |---|---|---|
-| Scope | Acute EPR, pharmacy, maternity and social care | Scaffold: identity, consent, allergies, observations, referrals, audit |
+| Scope | Acute EHR, pharmacy, maternity and social care | Scaffold: identity, consent, allergies, observations, referrals, audit |
 | Interoperability | FHIR claimed; NHS data standards | FHIR R4 and R5 reads for three resources; HL7 v2 ADT inbound |
 | Mobile and patient access | Connect app (vendor) | Mobile layout and patient portal not built |
 
@@ -24,4 +24,4 @@ The vendor states acute, emergency, theatres, outpatients and pharmacy. Maternit
 
 Scope should stay narrow, as comparable breadth would take years. Medicines safety requires its own hazard analysis. Separate maternity and oncology products suggest that specialty views may need their own data structures.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/system-c/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/system-c/index.md) · [All comparisons](@/compare/)

@@ -55,7 +55,7 @@ Patient, AllergyIntolerance, Observation에 대한 FHIR R4 및 R5 읽기. 거부
 - 임상의가 설계하고 재설계하는 진료 경로
 - 급성기, 지역사회, 정신건강을 위한 환경 프로필과 전문 분야별 보기
 - 기록의 모바일 레이아웃
-- 교육 환경과 [교육 오버레이](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- 교육 환경과 [교육 오버레이](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - 대량 가져오기와 FHIR 대량 내보내기
 - 백업 및 복원
 

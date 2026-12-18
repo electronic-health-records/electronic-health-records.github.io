@@ -24,4 +24,4 @@ Primärvård är kärnmarknaden. Modulerna för närvård och psykiatri används
 
 Dokumenterade fel 2018 visar att en registrerad preferens bör testas från början till slut. Delning skulle kunna modelleras som två uttryckliga riktningar, var och en med en registrerad grund, och rättslig status inom psykiatrin som en post och inte som en flagga.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Alla jämförelser](@/jämför/)

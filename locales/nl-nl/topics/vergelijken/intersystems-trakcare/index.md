@@ -24,4 +24,4 @@ Acute en poliklinische zorg zijn de kern. Gebruik in de geestelijke gezondheidsz
 
 De gemelde problemen bij de ingebruikname draaiden om gegevenskwaliteit en wachttijdrapportage, dus migratiegegevens moeten vroeg worden getest. De uitrol board voor board in Schotland is een model voor gefaseerde invoering per setting.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Alle vergelijkingen](@/vergelijken/)

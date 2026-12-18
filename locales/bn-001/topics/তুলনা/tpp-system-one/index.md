@@ -24,4 +24,4 @@ SystmOne তৈরি করে লিডসের The Phoenix Partnership (TPP)
 
 ২০১৮ সালের নথিভুক্ত ত্রুটি ইঙ্গিত দেয় যে লিখে রাখা পছন্দ শুরু থেকে শেষ পর্যন্ত পরীক্ষা করা উচিত। ভাগাভাগি দুটি স্পষ্ট দিক হিসেবে মডেল করা যায়, প্রতিটির লিখিত ভিত্তিসহ, এবং মানসিক স্বাস্থ্যের আইনি অবস্থা পতাকা নয়, রেকর্ড হিসেবে।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [সব তুলনা](@/তুলনা/)

@@ -24,4 +24,4 @@ Acute inpatient care is its core market. Fit for emergency, community, mental he
 
 A US inspector general reported in 2022 that a routing flaw left orders in an unmonitored queue. This project should therefore test orders sent to destinations with no owner, and define downtime behavior early.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [All comparisons](@/compare/)

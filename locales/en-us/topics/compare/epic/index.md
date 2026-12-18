@@ -24,4 +24,4 @@ Acute and ambulatory are its core market. Community use is reported at Royal Dev
 
 Comparable breadth would take years, so the specification’s order of work stands. Any decision-support model would need local validation, and automatic messages need to be limited.
 
-[Read the full note, with sources](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [All comparisons](@/compare/)
+[Read the full note, with sources](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [All comparisons](@/compare/)

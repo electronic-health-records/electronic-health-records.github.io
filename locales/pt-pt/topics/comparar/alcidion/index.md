@@ -24,4 +24,4 @@ O cuidado hospitalar agudo e o fluxo de emergência são seus pontos fortes comp
 
 Módulos comprados separadamente são um caminho possível de adoção. O projeto de encaminhamentos de ciclo fechado também poderia valer para resultados, e uma avaliação deveria ser planejada cedo.
 
-[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Todas as comparações](@/comparar/)
+[Ler a nota completa, com as fontes (em inglês)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Todas as comparações](@/comparar/)

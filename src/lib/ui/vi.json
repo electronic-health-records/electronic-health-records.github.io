@@ -1,5 +1,5 @@
 {
-	"brand": "Hồ sơ bệnh nhân điện tử",
+	"brand": "Hồ sơ sức khỏe điện tử",
 	"notice": "Phần mềm trước khi phát hành. Không dùng cho lâm sàng. Không nhập dữ liệu bệnh nhân thật.",
 	"machineNotice": "Bản dịch này do máy viết và chưa được người nói tiếng Việt xem lại. Bản tiếng Anh là bản có giá trị.",
 	"skip": "Chuyển đến nội dung",
@@ -41,7 +41,7 @@
 		"source": "Mã nguồn trên GitHub",
 		"licence": "Giấy phép",
 		"privacy": "Quyền riêng tư",
-		"independent": "Dự án độc lập. Không liên kết với hoặc được NHS, bất kỳ chính phủ nào hay bất kỳ nhà cung cấp hồ sơ bệnh nhân điện tử nào chứng thực. Không dùng cho lâm sàng."
+		"independent": "Dự án độc lập. Không liên kết với hoặc được NHS, bất kỳ chính phủ nào hay bất kỳ nhà cung cấp hồ sơ sức khỏe điện tử nào chứng thực. Không dùng cho lâm sàng."
 	},
 	"search": {
 		"empty": "Hãy dùng nút tìm kiếm ở đầu trang.",

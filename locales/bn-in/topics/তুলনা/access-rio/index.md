@@ -24,4 +24,4 @@ Access Rio, আগে Servelec Rio, বিক্রি করে The Access Grou
 
 আইনি অবস্থা হওয়া উচিত তার কর্তৃত্বসহ তারিখযুক্ত একটি রেকর্ড। এক দল থেকে ছাড়পত্র দিলে সেবা-পথ বন্ধ হওয়া উচিত নয়। একাধিক প্রোফাইলসহ একটি একক রেকর্ড এই প্রকল্পের পরিকল্পনার কাছাকাছি।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [সব তুলনা](@/তুলনা/)

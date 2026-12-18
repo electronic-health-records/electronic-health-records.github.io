@@ -24,4 +24,4 @@ Psykiatri er kernemarkedet, med Mental Health Act som drivkraft for designet. N�
 
 Juridisk status bør være en dateret registrering med sit grundlag. Udskrivning fra ét team bør ikke afslutte forløbet. En enkelt journal med flere profiler ligger tæt på dette projekts plan.
 
-[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Alle sammenligninger](@/sammenlign/)
+[Læs hele noten med kilder (på engelsk)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Alle sammenligninger](@/sammenlign/)

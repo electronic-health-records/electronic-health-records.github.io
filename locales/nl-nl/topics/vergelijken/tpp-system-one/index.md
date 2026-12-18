@@ -24,4 +24,4 @@ Eerstelijnszorg is de kernmarkt. De modules voor wijkzorg en geestelijke gezondh
 
 Gedocumenteerde fouten in 2018 wijzen erop dat een vastgelegde voorkeur end-to-end moet worden getest. Delen zou kunnen worden gemodelleerd als twee expliciete richtingen, elk met een vastgelegde grondslag, en de juridische status in de geestelijke gezondheidszorg als een registratie en niet als een vlag.
 
-[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Alle vergelijkingen](@/vergelijken/)
+[De volledige notitie met bronnen lezen (in het Engels)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Alle vergelijkingen](@/vergelijken/)

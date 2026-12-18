@@ -24,4 +24,4 @@ Kesehatan jiwa adalah pasar intinya, dengan Mental Health Act sebagai penggerak 
 
 Status hukum sebaiknya berupa catatan bertanggal dengan otoritasnya. Pemulangan dari satu tim tidak boleh menutup alur perawatan. Satu rekam dengan beberapa profil mendekati rencana proyek ini.
 
-[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Semua perbandingan](@/bandingkan/)
+[Baca catatan lengkap, dengan sumber (dalam bahasa Inggris)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Semua perbandingan](@/bandingkan/)

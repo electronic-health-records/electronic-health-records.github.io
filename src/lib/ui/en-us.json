@@ -1,5 +1,5 @@
 {
-	"brand": "Electronic Patient Record",
+	"brand": "Electronic Health Record",
 	"notice": "Pre-release software. Not for clinical use. Do not enter real patient data.",
 	"machineNotice": "",
 	"skip": "Skip to content",
@@ -41,7 +41,7 @@
 		"source": "Source on GitHub",
 		"licence": "License",
 		"privacy": "Privacy",
-		"independent": "Independent project. Not affiliated with or endorsed by the NHS, any government or any EPR supplier. Not for clinical use."
+		"independent": "Independent project. Not affiliated with or endorsed by the NHS, any government or any EHR supplier. Not for clinical use."
 	},
 	"search": {
 		"empty": "Use the search button in the header.",

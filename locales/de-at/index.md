@@ -1,8 +1,8 @@
-# Elektronische Patientenakte als Open Source
+# Elektronische Gesundheitsakte als Open Source
 
 Software für längsschnittliche Patientenakten, öffentlich unter offenen Lizenzen entwickelt.
 
-Das Projekt entwickelt eine elektronische Patientenakte (EPA) mit veröffentlichter Spezifikation, Quellcode und klinischem Gefährdungsprotokoll. Zu den Entwurfsanforderungen gehören eine nur ergänzbare klinische Akte, die Protokollierung jedes Zugriffs und ein Patientenabgleich, der die Gründe jeder Entscheidung festhält. Der größte Teil der geplanten Funktionen ist noch nicht gebaut, und die Software ist für den klinischen Einsatz nicht geeignet.
+Das Projekt entwickelt eine elektronische Gesundheitsakte (EGA) mit veröffentlichter Spezifikation, Quellcode und klinischem Gefährdungsprotokoll. Zu den Entwurfsanforderungen gehören eine nur ergänzbare klinische Akte, die Protokollierung jedes Zugriffs und ein Patientenabgleich, der die Gründe jeder Entscheidung festhält. Der größte Teil der geplanten Funktionen ist noch nicht gebaut, und die Software ist für den klinischen Einsatz nicht geeignet.
 
 ## Entwurfsgrundsätze
 

@@ -24,4 +24,4 @@ Epic Systems একটি ব্যক্তিগত মালিকানা�
 
 তুলনীয় বিস্তারে বছর লাগবে, তাই স্পেসিফিকেশনের কাজের ক্রম বহাল থাকে। যেকোনো সিদ্ধান্ত-সহায়তা মডেলে স্থানীয় যাচাই লাগবে, এবং স্বয়ংক্রিয় বার্তা সীমিত করতে হবে।
 
-[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [সব তুলনা](@/তুলনা/)
+[সূত্রসহ সম্পূর্ণ টীকা পড়ুন (ইংরেজিতে)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [সব তুলনা](@/তুলনা/)

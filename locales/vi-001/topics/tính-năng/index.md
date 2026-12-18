@@ -55,7 +55,7 @@ Mỗi mục sau đều có đặc tả hoặc trang nghiên cứu, và chưa có
 - Các lộ trình chăm sóc do bác sĩ lâm sàng thiết kế và thiết kế lại
 - Hồ sơ theo bối cảnh cho chăm sóc cấp tính, cộng đồng và sức khỏe tâm thần, và các góc nhìn theo chuyên khoa
 - Bố cục di động cho hồ sơ
-- Một môi trường đào tạo và một [lớp phủ đào tạo](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- Một môi trường đào tạo và một [lớp phủ đào tạo](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - Nhập hàng loạt và xuất hàng loạt FHIR
 - Sao lưu và khôi phục
 

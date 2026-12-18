@@ -55,7 +55,7 @@ Patient, AllergyIntolerance ও Observation-এর জন্য FHIR R4 ও R5 �
 - ক্লিনিশিয়ানদের নকশা করা ও পুনরায় নকশা করা সেবা-পথ
 - জরুরি, সম্প্রদায় ও মানসিক স্বাস্থ্য সেবার জন্য পরিবেশ-প্রোফাইল এবং বিশেষত্ব অনুযায়ী দৃশ্য
 - রেকর্ডের জন্য মোবাইল বিন্যাস
-- একটি প্রশিক্ষণ পরিবেশ এবং একটি [প্রশিক্ষণ স্তর](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- একটি প্রশিক্ষণ পরিবেশ এবং একটি [প্রশিক্ষণ স্তর](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - বাল্ক আমদানি ও FHIR বাল্ক রপ্তানি
 - ব্যাকআপ ও পুনরুদ্ধার
 

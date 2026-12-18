@@ -24,4 +24,4 @@ Die akute stationäre Versorgung und der Fluss in der Notaufnahme sind die beleg
 
 Getrennt erworbene Module sind ein möglicher Weg zur Einführung. Der Entwurf der Überweisungen im geschlossenen Kreislauf könnte auch für Befunde gelten, und eine Bewertung sollte früh geplant werden.
 
-[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/alcidion/index.md) · [Alle Vergleiche](@/vergleich/)
+[Die vollständige Notiz mit Quellen lesen (auf Englisch)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/alcidion/index.md) · [Alle Vergleiche](@/vergleich/)

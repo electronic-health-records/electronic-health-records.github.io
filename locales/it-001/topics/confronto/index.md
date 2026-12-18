@@ -21,7 +21,7 @@ La colonna commerciale è una generalizzazione da fonti pubbliche. Va letta come
 
 ## Dove i sistemi consolidati sono più avanti
 
-Secondo il [benchmark](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/benchmark.md) del progetto stesso su dodici sistemi open source (30 ottobre 2026), altri sistemi sono sostanzialmente più avanti per funzionalità. OpenEMR è certificato negli Stati Uniti, OpenMRS è una piattaforma consolidata da tempo e Medplum ha proprie certificazioni. Quei sistemi avevano anche punti di forza operativi che a questo progetto mancavano, come cifre di prestazioni pubblicate. Il benchmark nomina ogni lacuna.
+Secondo il [benchmark](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/benchmark.md) del progetto stesso su dodici sistemi open source (30 ottobre 2026), altri sistemi sono sostanzialmente più avanti per funzionalità. OpenEMR è certificato negli Stati Uniti, OpenMRS è una piattaforma consolidata da tempo e Medplum ha proprie certificazioni. Quei sistemi avevano anche punti di forza operativi che a questo progetto mancavano, come cifre di prestazioni pubblicate. Il benchmark nomina ogni lacuna.
 
 ## Pratiche di ingegneria
 

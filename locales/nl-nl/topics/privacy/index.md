@@ -8,8 +8,8 @@ Deze site bewaart twee instellingen in de lokale opslag van uw browser, en pas n
 
 | Sleutel | Wat ze bevat | Voorbeeld |
 |---|---|---|
-| `epr-theme` | Het kleurthema dat u hebt gekozen, of `system` om de lichte of donkere instelling van uw apparaat te volgen | `dark` |
-| `epr-text-size` | De tekstgrootte die u hebt gekozen | `large` |
+| `ehr-theme` | Het kleurthema dat u hebt gekozen, of `system` om de lichte of donkere instelling van uw apparaat te volgen | `dark` |
+| `ehr-text-size` | De tekstgrootte die u hebt gekozen | `large` |
 
 Elke waarde is één woord uit een korte lijst. Ze noemt een instelling, geen persoon: ze bevat geen naam, account, adres, identificatie of overzicht van de pagina’s die u leest. Een eerste bezoek bewaart niets totdat u een instelling wijzigt.
 

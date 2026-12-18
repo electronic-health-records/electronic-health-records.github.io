@@ -7,8 +7,8 @@ Hatua hizi zinatumia data ya mfano. Usitumie data halisi ya wagonjwa. Unahitaji 
 ## Hatua ya 1: pata msimbo
 
 ```sh
-git clone https://github.com/electronic-patient-record/electronic-patient-record.git
-cd electronic-patient-record/electronic-patient-record-matcher-with-rust
+git clone https://github.com/electronic-health-records/electronic-health-records.git
+cd electronic-health-records/electronic-health-record-matcher-with-rust
 ```
 
 ## Hatua ya 2: tengeneza rekodi mbili
@@ -58,7 +58,7 @@ cargo test
 
 ## Hatua ya 6: hatua zinazofuata
 
-- **Kiolesura cha wataalamu wa kliniki:** katika `electronic-patient-record-ui-with-svelte`, endesha `pnpm install` kisha `pnpm dev`. Kinahitaji Node 26 na pnpm, na API kwa data ya moja kwa moja.
-- **API:** inalazimisha kuingia, kwa hiyo inahitaji mtoa utambulisho. [README](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/README.md) ina amri, na [Keycloak kwa uundaji](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/operations/keycloak/README.md) ina zilizobaki.
-- **Vipimo:** anzia kwenye [faharasa](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/index.md).
+- **Kiolesura cha wataalamu wa kliniki:** katika `electronic-health-record-ui-with-svelte`, endesha `pnpm install` kisha `pnpm dev`. Kinahitaji Node 26 na pnpm, na API kwa data ya moja kwa moja.
+- **API:** inalazimisha kuingia, kwa hiyo inahitaji mtoa utambulisho. [README](https://github.com/electronic-health-records/electronic-health-records/blob/main/README.md) ina amri, na [Keycloak kwa uundaji](https://github.com/electronic-health-records/electronic-health-records/blob/main/operations/keycloak/README.md) ina zilizobaki.
+- **Vipimo:** anzia kwenye [faharasa](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/index.md).
 - **Kuchangia:** tazama [kuhusu](@/kuhusu/).

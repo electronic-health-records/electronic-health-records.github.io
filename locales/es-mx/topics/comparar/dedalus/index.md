@@ -24,4 +24,4 @@ La atención aguda es su núcleo. Un módulo Care Manager cubre la atención de 
 
 La falta de entrega sin detectar es un riesgo clave, por lo que el seguimiento de circuito cerrado debería extenderse a las cartas. Los productos se retiran con el tiempo, así que conviene planificar desde el principio el formato del registro y una vía de migración.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Todas las comparaciones](@/comparar/)

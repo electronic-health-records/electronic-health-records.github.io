@@ -2,7 +2,7 @@
 
 Byggestatus, gennemgangsstatus og projekttal.
 
-Et øjebliksbillede fra 5. november 2026. Den aktuelle version er den genererede [implementeringsstatus](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), og [ændringsloggen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) angiver, hvad hver ændring ikke gjorde eller verificerede.
+Et øjebliksbillede fra 5. november 2026. Den aktuelle version er den genererede [implementeringsstatus](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), og [ændringsloggen](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) angiver, hvad hver ændring ikke gjorde eller verificerede.
 
 ## Oversigt
 
@@ -14,7 +14,7 @@ Projektet er et skelet. Der findes kode til punkterne under „Bygget” på [fu
 - Tabellerne over roller og tilladelser er et første udkast og er ikke gennemgået klinisk.
 - Ingen kliniker, jurist eller databeskyttelsesrådgiver har gennemgået specifikationerne.
 - Oversættelser er maskinskrevne, indtil en taler har gennemgået dem.
-- [Risikologgen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) er offentlig.
+- [Risikologgen](https://github.com/electronic-health-records/electronic-health-records/blob/main/governance/clinical-safety/hazard-log.csv) er offentlig.
 
 ## Tal
 

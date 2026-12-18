@@ -8,8 +8,8 @@ Trang web này lưu hai thiết lập trong bộ nhớ cục bộ của trình d
 
 | Khóa | Nội dung | Ví dụ |
 |---|---|---|
-| `epr-theme` | Giao diện màu bạn đã chọn, hoặc `system` để theo thiết lập sáng hoặc tối của thiết bị | `dark` |
-| `epr-text-size` | Cỡ chữ bạn đã chọn | `large` |
+| `ehr-theme` | Giao diện màu bạn đã chọn, hoặc `system` để theo thiết lập sáng hoặc tối của thiết bị | `dark` |
+| `ehr-text-size` | Cỡ chữ bạn đã chọn | `large` |
 
 Mỗi giá trị là một từ trong một danh sách ngắn. Nó gọi tên một thiết lập, không phải một người: không chứa tên, tài khoản, địa chỉ, mã định danh hay bản ghi các trang bạn đọc. Lần truy cập đầu tiên không lưu gì cho đến khi bạn đổi một thiết lập.
 

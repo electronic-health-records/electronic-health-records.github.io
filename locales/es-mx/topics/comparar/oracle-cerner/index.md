@@ -24,4 +24,4 @@ La atención hospitalaria aguda es su mercado principal. No se determinó, a par
 
 Un inspector general de Estados Unidos informó en 2022 de que un fallo de enrutamiento dejaba órdenes en una cola sin supervisión. Por ello, este proyecto debería probar las órdenes enviadas a destinos sin responsable y definir pronto el comportamiento durante las caídas del sistema.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Todas las comparaciones](@/comparar/)

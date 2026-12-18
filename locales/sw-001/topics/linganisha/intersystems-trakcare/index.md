@@ -24,4 +24,4 @@ Huduma ya papo hapo na ya wagonjwa wa nje ndiyo kiini. Matumizi ya afya ya akili
 
 Ugumu ulioripotiwa wakati wa kuanza ulijikita kwenye ubora wa data na ripoti za muda wa kusubiri, kwa hiyo data ya uhamishaji inapaswa kujaribiwa mapema. Utekelezaji bodi kwa bodi nchini Scotland ni mfano mmoja wa kuufanya kwa awamu kulingana na mazingira.
 
-[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/intersystems-trakcare/index.md) · [Ulinganisho wote](@/linganisha/)
+[Soma dokezo kamili, lenye vyanzo (kwa Kiingereza)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/intersystems-trakcare/index.md) · [Ulinganisho wote](@/linganisha/)

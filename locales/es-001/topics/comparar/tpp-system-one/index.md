@@ -24,4 +24,4 @@ La atención primaria es su mercado principal. Los módulos comunitario y de sal
 
 Los errores documentados en 2018 indican que una preferencia registrada debería probarse de extremo a extremo. El intercambio podría modelarse como dos direcciones explícitas, cada una con una base registrada, y el estatus legal en salud mental como un registro y no como una marca.
 
-[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/tpp-system-one/index.md) · [Todas las comparaciones](@/comparar/)
+[Leer la nota completa, con fuentes (en inglés)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/tpp-system-one/index.md) · [Todas las comparaciones](@/comparar/)

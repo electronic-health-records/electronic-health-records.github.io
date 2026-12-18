@@ -24,4 +24,4 @@ Altera — подразделение Harris Healthcare, которая в 2022 
 
 Сопоставимая широта заняла у поставщиков десятилетия, поэтому охват следует оставить узким. Записи, составленные ИИ, нужно считать функцией клинического риска, с записями в журнале опасностей и отдельным состоянием происхождения.
 
-[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/altera/index.md) · [Все сравнения](@/сравнение/)
+[Прочитать полную заметку с источниками (на английском)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/altera/index.md) · [Все сравнения](@/сравнение/)

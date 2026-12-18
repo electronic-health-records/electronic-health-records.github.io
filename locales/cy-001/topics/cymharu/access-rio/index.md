@@ -24,4 +24,4 @@ Iechyd meddwl yw ei brif farchnad, gyda’r Ddeddf Iechyd Meddwl yn sbarduno’r
 
 Dylai statws cyfreithiol fod yn gofnod dyddiedig gyda’i awdurdod. Ni ddylai rhyddhau o un tîm gau’r llwybr. Mae un cofnod gyda sawl proffil yn agos at gynllun y prosiect hwn.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/access-rio/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/access-rio/index.md) · [Pob cymhariaeth](@/cymharu/)

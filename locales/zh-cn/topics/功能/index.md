@@ -55,7 +55,7 @@
 - 由临床医生设计和重新设计的照护路径
 - 急症、社区和精神卫生的场景配置，以及专科视图
 - 记录的移动端布局
-- 培训环境和[培训叠加层](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/training-overlay/index.md)
+- 培训环境和[培训叠加层](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/training-overlay/index.md)
 - 批量导入和 FHIR 批量导出
 - 备份和恢复
 

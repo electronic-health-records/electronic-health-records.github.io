@@ -8,8 +8,8 @@ Diese Website speichert zwei Einstellungen im lokalen Speicher Ihres Browsers, u
 
 | Schlüssel | Was er enthält | Beispiel |
 |---|---|---|
-| `epr-theme` | Das von Ihnen gewählte Farbschema, oder `system`, um der hellen oder dunklen Einstellung Ihres Geräts zu folgen | `dark` |
-| `epr-text-size` | Die von Ihnen gewählte Textgröße | `large` |
+| `ehr-theme` | Das von Ihnen gewählte Farbschema, oder `system`, um der hellen oder dunklen Einstellung Ihres Geräts zu folgen | `dark` |
+| `ehr-text-size` | Die von Ihnen gewählte Textgröße | `large` |
 
 Jeder Wert ist ein Wort aus einer kurzen Liste. Er benennt eine Einstellung, keine Person: Er enthält keinen Namen, kein Konto, keine Adresse, keine Kennung und keine Aufzeichnung der gelesenen Seiten. Ein erster Besuch speichert nichts, bis Sie eine Einstellung ändern.
 

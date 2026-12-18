@@ -24,4 +24,4 @@ Gofal acíwt i gleifion mewnol yw ei brif farchnad. Ni sefydlwyd addasrwydd ar g
 
 Adroddodd arolygydd cyffredinol yn yr Unol Daleithiau yn 2022 fod nam llwybro wedi gadael archebion mewn ciw heb ei fonitro. Dylai’r prosiect hwn felly brofi archebion a anfonir at gyrchfannau heb berchennog, a diffinio ymddygiad amser segur yn gynnar.
 
-[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Pob cymhariaeth](@/cymharu/)
+[Darllen y nodyn llawn, gyda ffynonellau (Saesneg)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Pob cymhariaeth](@/cymharu/)

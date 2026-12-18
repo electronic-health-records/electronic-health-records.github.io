@@ -24,4 +24,4 @@ Epic Systems एक निजी स्वामित्व वाली अम
 
 तुलनीय व्यापकता में वर्षों लगेंगे, इसलिए विनिर्देश में काम का क्रम बना रहता है। किसी भी निर्णय-सहायता मॉडल को स्थानीय सत्यापन की आवश्यकता होगी, और स्वचालित संदेशों को सीमित रखना होगा।
 
-[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/epic/index.md) · [सभी तुलनाएँ](@/तुलना/)
+[स्रोतों सहित पूरी टिप्पणी पढ़ें](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/epic/index.md) · [सभी तुलनाएँ](@/तुलना/)

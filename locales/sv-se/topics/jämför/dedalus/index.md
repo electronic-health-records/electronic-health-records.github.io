@@ -24,4 +24,4 @@ Akutvård är kärnan. En modul, Care Manager, täcker vård av närvårdstyp. A
 
 Oupptäckt uteblivd leverans är en nyckelrisk, så uppföljning med sluten loop bör gälla även brev. Produkter tas ur bruk med tiden, så journalformatet och en migreringsväg bör planeras från början.
 
-[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/dedalus/index.md) · [Alla jämförelser](@/jämför/)
+[Läs hela anteckningen med källor (på engelska)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/dedalus/index.md) · [Alla jämförelser](@/jämför/)

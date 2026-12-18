@@ -24,4 +24,4 @@ Chăm sóc nội trú cấp tính là thị trường cốt lõi. Mức phù h�
 
 Một tổng thanh tra Hoa Kỳ báo cáo năm 2022 rằng một lỗi định tuyến khiến các y lệnh nằm lại trong hàng đợi không được giám sát. Vì vậy dự án này nên kiểm thử các y lệnh gửi đến những đích không có người chịu trách nhiệm, và xác định sớm hành vi khi ngừng hoạt động.
 
-[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/oracle-cerner/index.md) · [Tất cả các so sánh](@/so-sánh/)
+[Đọc toàn bộ ghi chú, kèm nguồn (bằng tiếng Anh)](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/oracle-cerner/index.md) · [Tất cả các so sánh](@/so-sánh/)
