@@ -2,7 +2,7 @@
 
 ビルドの状況、レビューの状況、プロジェクトの数値。
 
-2026年11月5日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
+2026年12月23日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
 
 ## 概要
 
@@ -22,14 +22,14 @@
 
 | 項目 | 値 |
 |---|---|
-| サービスのバージョン | 0.1.0 |
-| 照合機能のバージョン | 0.7.0 |
-| ユーザーインターフェースのバージョン | 0.1.0 |
-| データベースマイグレーション | 26 |
-| ルート登録 | 79 |
-| サービスのテスト | 631、ほかにデータベースが必要なもの 168 |
-| 照合機能のテスト | 110 |
-| ユーザーインターフェースのユニットテスト | 300 |
-| ユーザーインターフェースのエンドツーエンドテスト | 95 |
-| 完了したタスク | 69 |
-| 未完了のタスク | 328 |
+| サービスのバージョン | 0.3.0 |
+| 照合機能のバージョン | 0.10.1 |
+| ユーザーインターフェースのバージョン | 0.3.0 |
+| データベースマイグレーション | 61 |
+| ルート登録 | 174 |
+| サービスのテスト | 1412、ほかにデータベースが必要なもの 386 |
+| 照合機能のテスト | 159 |
+| ユーザーインターフェースのユニットテスト | 705 |
+| ユーザーインターフェースのエンドツーエンドテスト | 224 |
+| 完了したタスク | 338 |
+| 未完了のタスク | 620 |

@@ -2,7 +2,7 @@
 
 Hali ya ujenzi, hali ya mapitio na takwimu za mradi.
 
-Picha ya hali ya tarehe 5 Novemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
+Picha ya hali ya tarehe 23 Desemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
 
 ## Muhtasari
 
@@ -22,14 +22,14 @@ Zimehesabiwa kutoka mti wa msimbo chanzo. Takwimu za majaribio zinahesabu majari
 
 | Ukweli | Thamani |
 |---|---|
-| Toleo la huduma | 0.1.0 |
-| Toleo la kilinganishi | 0.7.0 |
-| Toleo la kiolesura cha mtumiaji | 0.1.0 |
-| Uhamishaji wa hifadhidata | 26 |
-| Usajili wa njia | 79 |
-| Majaribio ya huduma | 631, pamoja na 168 yanayohitaji hifadhidata |
-| Majaribio ya kilinganishi | 110 |
-| Majaribio ya kipimo cha kiolesura cha mtumiaji | 300 |
-| Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 95 |
-| Kazi zilizokamilika | 69 |
-| Kazi zilizo wazi | 328 |
+| Toleo la huduma | 0.3.0 |
+| Toleo la kilinganishi | 0.10.1 |
+| Toleo la kiolesura cha mtumiaji | 0.3.0 |
+| Uhamishaji wa hifadhidata | 61 |
+| Usajili wa njia | 174 |
+| Majaribio ya huduma | 1412, pamoja na 386 yanayohitaji hifadhidata |
+| Majaribio ya kilinganishi | 159 |
+| Majaribio ya kipimo cha kiolesura cha mtumiaji | 705 |
+| Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 224 |
+| Kazi zilizokamilika | 338 |
+| Kazi zilizo wazi | 620 |

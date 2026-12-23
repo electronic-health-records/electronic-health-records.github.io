@@ -2,7 +2,7 @@
 
 État de la construction, état des relectures et chiffres du projet.
 
-Un instantané du 5 novembre 2026. La version à jour est l’[état de l’implémentation](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) généré, et le [journal des modifications](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) indique ce que chaque modification n’a pas fait ou vérifié.
+Un instantané du 23 décembre 2026. La version à jour est l’[état de l’implémentation](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) généré, et le [journal des modifications](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) indique ce que chaque modification n’a pas fait ou vérifié.
 
 ## Résumé
 
@@ -22,14 +22,14 @@ Comptés à partir de l’arborescence des sources. Les chiffres de tests compte
 
 | Fait | Valeur |
 |---|---|
-| Version du service | 0.1.0 |
-| Version du module de rapprochement | 0.7.0 |
-| Version de l’interface utilisateur | 0.1.0 |
-| Migrations de base de données | 26 |
-| Déclarations de routes | 79 |
-| Tests du service | 631, plus 168 qui nécessitent une base de données |
-| Tests du module de rapprochement | 110 |
-| Tests unitaires de l’interface utilisateur | 300 |
-| Tests de bout en bout de l’interface utilisateur | 95 |
-| Tâches terminées | 69 |
-| Tâches ouvertes | 328 |
+| Version du service | 0.3.0 |
+| Version du module de rapprochement | 0.10.1 |
+| Version de l’interface utilisateur | 0.3.0 |
+| Migrations de base de données | 61 |
+| Déclarations de routes | 174 |
+| Tests du service | 1412, plus 386 qui nécessitent une base de données |
+| Tests du module de rapprochement | 159 |
+| Tests unitaires de l’interface utilisateur | 705 |
+| Tests de bout en bout de l’interface utilisateur | 224 |
+| Tâches terminées | 338 |
+| Tâches ouvertes | 620 |

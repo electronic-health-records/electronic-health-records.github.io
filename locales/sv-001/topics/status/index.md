@@ -2,7 +2,7 @@
 
 Byggstatus, granskningsstatus och projektsiffror.
 
-En ögonblicksbild från 5 november 2026. Den aktuella versionen är den genererade [implementeringsstatusen](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), och [ändringsloggen](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) anger vad varje ändring inte gjorde eller verifierade.
+En ögonblicksbild från 23 december 2026. Den aktuella versionen är den genererade [implementeringsstatusen](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md), och [ändringsloggen](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) anger vad varje ändring inte gjorde eller verifierade.
 
 ## Sammanfattning
 
@@ -22,14 +22,14 @@ Räknat från källträdet. Testsiffrorna räknar skrivna tester, inte tester so
 
 | Uppgift | Värde |
 |---|---|
-| Tjänstens version | 0.1.0 |
-| Matcharens version | 0.7.0 |
-| Användargränssnittets version | 0.1.0 |
-| Databasmigreringar | 26 |
-| Routeregistreringar | 79 |
-| Tjänstetester | 631, plus 168 som kräver en databas |
-| Matchartester | 110 |
-| Enhetstester för användargränssnittet | 300 |
-| End-to-end-tester för användargränssnittet | 95 |
-| Uppgifter klara | 69 |
-| Uppgifter öppna | 328 |
+| Tjänstens version | 0.3.0 |
+| Matcharens version | 0.10.1 |
+| Användargränssnittets version | 0.3.0 |
+| Databasmigreringar | 61 |
+| Routeregistreringar | 174 |
+| Tjänstetester | 1412, plus 386 som kräver en databas |
+| Matchartester | 159 |
+| Enhetstester för användargränssnittet | 705 |
+| End-to-end-tester för användargränssnittet | 224 |
+| Uppgifter klara | 338 |
+| Uppgifter öppna | 620 |

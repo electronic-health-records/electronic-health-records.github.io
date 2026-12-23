@@ -2,7 +2,7 @@
 
 構建狀態、審查狀態和專案資料。
 
-2026 年 11 月 5 日的快照。最新版本是自動生成的[實現狀態](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)，[變更日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)說明每項更改未做或未驗證的内容。
+2026 年 12 月 23 日的快照。最新版本是自動生成的[實現狀態](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)，[變更日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)說明每項更改未做或未驗證的内容。
 
 ## 概要
 
@@ -22,14 +22,14 @@
 
 | 事實 | 數值 |
 |---|---|
-| 服務版本 | 0.1.0 |
-| 比對器版本 | 0.7.0 |
-| 使用者介面版本 | 0.1.0 |
-| 資料庫遷移 | 26 |
-| 路由注冊 | 79 |
-| 服務測試 | 631 項，另有 168 項需要資料庫 |
-| 比對器測試 | 110 |
-| 使用者介面單元測試 | 300 |
-| 使用者介面端對端測試 | 95 |
-| 已完成任務 | 69 |
-| 待完成任務 | 328 |
+| 服務版本 | 0.3.0 |
+| 比對器版本 | 0.10.1 |
+| 使用者介面版本 | 0.3.0 |
+| 資料庫遷移 | 61 |
+| 路由注冊 | 174 |
+| 服務測試 | 1412 項，另有 386 項需要資料庫 |
+| 比對器測試 | 159 |
+| 使用者介面單元測試 | 705 |
+| 使用者介面端對端測試 | 224 |
+| 已完成任務 | 338 |
+| 待完成任務 | 620 |

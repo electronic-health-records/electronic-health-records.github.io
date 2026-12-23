@@ -2,7 +2,7 @@
 
 Stato della compilazione, stato delle revisioni e cifre del progetto.
 
-Un’istantanea del 5 novembre 2026. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
+Un’istantanea del 23 dicembre 2026. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
 
 ## Riepilogo
 
@@ -22,14 +22,14 @@ Contate dall’albero dei sorgenti. Le cifre dei test contano i test scritti, no
 
 | Dato | Valore |
 |---|---|
-| Versione del servizio | 0.1.0 |
-| Versione del modulo di abbinamento | 0.7.0 |
-| Versione dell’interfaccia utente | 0.1.0 |
-| Migrazioni del database | 26 |
-| Registrazioni di rotte | 79 |
-| Test del servizio | 631, più 168 che richiedono un database |
-| Test del modulo di abbinamento | 110 |
-| Test unitari dell’interfaccia utente | 300 |
-| Test end-to-end dell’interfaccia utente | 95 |
-| Attività completate | 69 |
-| Attività aperte | 328 |
+| Versione del servizio | 0.3.0 |
+| Versione del modulo di abbinamento | 0.10.1 |
+| Versione dell’interfaccia utente | 0.3.0 |
+| Migrazioni del database | 61 |
+| Registrazioni di rotte | 174 |
+| Test del servizio | 1412, più 386 che richiedono un database |
+| Test del modulo di abbinamento | 159 |
+| Test unitari dell’interfaccia utente | 705 |
+| Test end-to-end dell’interfaccia utente | 224 |
+| Attività completate | 338 |
+| Attività aperte | 620 |

@@ -2,7 +2,7 @@
 
 Statws adeiladu, statws adolygu a ffigurau’r prosiect.
 
-Ciplun o 5 Tachwedd 2026. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
+Ciplun o 23 Rhagfyr 2026. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
 
 ## Crynodeb
 
@@ -22,14 +22,14 @@ Wedi’u cyfrif o’r cod ffynhonnell. Mae ffigurau profion yn cyfrif profion a 
 
 | Ffaith | Gwerth |
 |---|---|
-| Fersiwn y gwasanaeth | 0.1.0 |
-| Fersiwn y parwr | 0.7.0 |
-| Fersiwn y rhyngwyneb | 0.1.0 |
-| Mudiadau cronfa ddata | 26 |
-| Cofrestriadau llwybr | 79 |
-| Profion y gwasanaeth | 631, a 168 arall sydd angen cronfa ddata |
-| Profion y parwr | 110 |
-| Profion uned y rhyngwyneb | 300 |
-| Profion pen-i-ben y rhyngwyneb | 95 |
-| Tasgau wedi’u gwneud | 69 |
-| Tasgau ar agor | 328 |
+| Fersiwn y gwasanaeth | 0.3.0 |
+| Fersiwn y parwr | 0.10.1 |
+| Fersiwn y rhyngwyneb | 0.3.0 |
+| Mudiadau cronfa ddata | 61 |
+| Cofrestriadau llwybr | 174 |
+| Profion y gwasanaeth | 1412, a 386 arall sydd angen cronfa ddata |
+| Profion y parwr | 159 |
+| Profion uned y rhyngwyneb | 705 |
+| Profion pen-i-ben y rhyngwyneb | 224 |
+| Tasgau wedi’u gwneud | 338 |
+| Tasgau ar agor | 620 |

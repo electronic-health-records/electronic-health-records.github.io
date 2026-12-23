@@ -2,7 +2,7 @@
 
 Status build, status tinjauan, dan angka proyek.
 
-Cuplikan pada 5 November 2026. Versi terbarunya adalah [status implementasi](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
+Cuplikan pada 23 Desember 2026. Versi terbarunya adalah [status implementasi](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
 
 ## Ringkasan
 
@@ -22,14 +22,14 @@ Dihitung dari pohon kode sumber. Angka pengujian menghitung pengujian yang ditul
 
 | Fakta | Nilai |
 |---|---|
-| Versi layanan | 0.1.0 |
-| Versi pencocok | 0.7.0 |
-| Versi antarmuka pengguna | 0.1.0 |
-| Migrasi basis data | 26 |
-| Pendaftaran rute | 79 |
-| Pengujian layanan | 631, ditambah 168 yang memerlukan basis data |
-| Pengujian pencocok | 110 |
-| Pengujian unit antarmuka pengguna | 300 |
-| Pengujian end-to-end antarmuka pengguna | 95 |
-| Tugas selesai | 69 |
-| Tugas terbuka | 328 |
+| Versi layanan | 0.3.0 |
+| Versi pencocok | 0.10.1 |
+| Versi antarmuka pengguna | 0.3.0 |
+| Migrasi basis data | 61 |
+| Pendaftaran rute | 174 |
+| Pengujian layanan | 1412, ditambah 386 yang memerlukan basis data |
+| Pengujian pencocok | 159 |
+| Pengujian unit antarmuka pengguna | 705 |
+| Pengujian end-to-end antarmuka pengguna | 224 |
+| Tugas selesai | 338 |
+| Tugas terbuka | 620 |

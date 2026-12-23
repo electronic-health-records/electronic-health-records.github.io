@@ -2,7 +2,7 @@
 
 构建状态、审查状态和项目数据。
 
-2026 年 11 月 5 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
+2026 年 12 月 23 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-health-records/electronic-health-records/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-health-records/electronic-health-records/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
 
 ## 概要
 
@@ -22,14 +22,14 @@
 
 | 事实 | 数值 |
 |---|---|
-| 服务版本 | 0.1.0 |
-| 匹配器版本 | 0.7.0 |
-| 用户界面版本 | 0.1.0 |
-| 数据库迁移 | 26 |
-| 路由注册 | 79 |
-| 服务测试 | 631 项，另有 168 项需要数据库 |
-| 匹配器测试 | 110 |
-| 用户界面单元测试 | 300 |
-| 用户界面端到端测试 | 95 |
-| 已完成任务 | 69 |
-| 待完成任务 | 328 |
+| 服务版本 | 0.3.0 |
+| 匹配器版本 | 0.10.1 |
+| 用户界面版本 | 0.3.0 |
+| 数据库迁移 | 61 |
+| 路由注册 | 174 |
+| 服务测试 | 1412 项，另有 386 项需要数据库 |
+| 匹配器测试 | 159 |
+| 用户界面单元测试 | 705 |
+| 用户界面端到端测试 | 224 |
+| 已完成任务 | 338 |
+| 待完成任务 | 620 |
