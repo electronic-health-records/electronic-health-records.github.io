@@ -33,6 +33,20 @@ for (const page of pages) {
 		if (titles.has(title) && !/en-001/.test(titles.get(title))) problems.push(`${page}: same title as ${titles.get(title)}`);
 		titles.set(title, page);
 	}
+	// The Schema.org block: one on each page but the 404 and the redirects, valid, in the page's language, with the notice.
+	const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => m[1]);
+	if (html.includes('rel="alternate" hreflang')) {
+		if (blocks.length !== 1) problems.push(`${page}: ${blocks.length} JSON-LD blocks, not 1`);
+		try {
+			const graph = JSON.parse(blocks[0] ?? '{}')['@graph'] ?? [];
+			const of = (type) => graph.find((e) => e['@type'] === type);
+			if (!NOTICE.test(of('SoftwareSourceCode')?.description ?? '')) problems.push(`${page}: JSON-LD has no clinical-use notice`);
+			if (!html.toLowerCase().includes(`<html lang="${of('WebPage')?.inLanguage}"`.toLowerCase())) problems.push(`${page}: JSON-LD in another language`);
+			if (/ratingValue|"offers"|"review"/.test(blocks[0])) problems.push(`${page}: JSON-LD claims a rating, price or review`);
+		} catch (error) {
+			problems.push(`${page}: JSON-LD does not parse: ${error.message}`);
+		}
+	}
 	if (html.includes('%ehr.lang%') || html.includes('%ehr.dir%')) problems.push(`${page}: language placeholder left in`);
 	if (!html.includes(`dir="${/\/(ar|ur)-/.test(page) ? 'rtl' : 'ltr'}"`)) problems.push(`${page}: wrong text direction`);
 	if (locale && !html.match(new RegExp(`<html lang="${locale}"`, 'i'))) problems.push(`${page}: wrong html lang`);

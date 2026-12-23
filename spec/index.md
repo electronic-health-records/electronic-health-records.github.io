@@ -9,6 +9,9 @@ A static site, deployed to GitHub Pages by GitHub Actions on each push to `main`
 - **Pages:** home, benefits, features, compare and a page per compared system, tutorial, status, research, about, privacy, search, 404.
   A `### ` run in a page becomes a row of cards (`src/lib/Sections.svelte`).
 - **Search:** client-side over the text of this site, per locale. It does not search the specification, and it needs JavaScript.
+- **Search index:** one for each locale, inside that locale's search page, so a visitor loads one language only.
+- **Schema.org:** `src/lib/jsonld.ts` puts one JSON-LD block on every page (`WebSite`, `SoftwareSourceCode`, `WebPage`) with facts a reader can check in the
+  source repository, and the clinical-use notice. The build check refuses a rating, price or review. There is no `FAQPage`, because the site has no page of questions.
 - **Time zone:** the picker is present, but no page shows a time that depends on it.
 - **Themes:** `PickerBar`'s default list less government and NHS themes (`src/lib/themes.ts`). `scripts/copy-themes.mjs` copies
   them into `static/themes` at build time (the copies are not committed). The theme picker is `svelte-theme-picker` 0.4

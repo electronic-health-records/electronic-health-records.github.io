@@ -18,6 +18,7 @@ export const load = ({ params, route }) => {
 		privacyHref: byName(locale, 'privacy').href,
 		tutorialHref: byName(locale, 'tutorial').href,
 		featuresHref: byName(locale, 'features').href,
-		peers: page ? peers(page) : {}
+		peers: page ? peers(page) : {},
+		described: page ? { href: page.href, title: page.title, subtitle: page.subtitle } : null
 	};
 };

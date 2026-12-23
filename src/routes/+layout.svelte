@@ -5,6 +5,7 @@
 	import { AnnouncementBanner, Footer, Header, SkipLink } from '@lilydesignsystem/svelte-headless';
 	import PickerBar from '@lilydesignsystem/svelte-picker-bar';
 	import { ui } from '#lib/i18n.ts';
+	import { jsonLd } from '#lib/jsonld.ts';
 	import { htmlDir, htmlLang, LOCALE_LABELS, LOCALES } from '#lib/locales.ts';
 	import { REPO, SITE_URL } from '#lib/site.ts';
 	import { themes } from '#lib/themes.ts';
@@ -81,6 +82,9 @@
 	{#each Object.entries(data.peers) as [code, href] (code)}
 		<link rel="alternate" hreflang={code} href={SITE_URL + encodeURI(href as string)} />
 	{/each}
+	{#if data.described}
+		{@html `<script type="application/ld+json">${jsonLd(data.described, htmlLang(data.locale), t.brand, t.notice)}<${'/'}script>`}
+	{/if}
 </svelte:head>
 
 <SkipLink href="#content" label={t.skip} />
