@@ -23,7 +23,7 @@ Geteld in de broncodeboom. Testcijfers tellen geschreven tests, niet tests die i
 | Feit | Waarde |
 |---|---|
 | Versie van de service | 0.3.0 |
-| Versie van de matcher | 0.10.1 |
+| Versie van de matcher | 0.10.2 |
 | Versie van de gebruikersinterface | 0.3.0 |
 | Databasemigraties | 61 |
 | Routeregistraties | 174 |
@@ -32,4 +32,4 @@ Geteld in de broncodeboom. Testcijfers tellen geschreven tests, niet tests die i
 | Unittests van de gebruikersinterface | 705 |
 | End-to-endtests van de gebruikersinterface | 224 |
 | Afgeronde taken | 338 |
-| Openstaande taken | 620 |
+| Openstaande taken | 632 |

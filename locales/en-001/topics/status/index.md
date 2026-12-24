@@ -23,7 +23,7 @@ Counted from the source tree. Test figures count tests written, not tests passin
 | Fact | Value |
 |---|---|
 | Service version | 0.3.0 |
-| Matcher version | 0.10.1 |
+| Matcher version | 0.10.2 |
 | User interface version | 0.3.0 |
 | Database migrations | 61 |
 | Route registrations | 174 |
@@ -32,4 +32,4 @@ Counted from the source tree. Test figures count tests written, not tests passin
 | User interface unit tests | 705 |
 | User interface end-to-end tests | 224 |
 | Tasks done | 338 |
-| Tasks open | 620 |
+| Tasks open | 632 |

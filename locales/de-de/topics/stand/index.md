@@ -23,7 +23,7 @@ Aus dem Quellbaum gezählt. Die Testzahlen zählen geschriebene Tests, nicht Tes
 | Angabe | Wert |
 |---|---|
 | Version des Dienstes | 0.3.0 |
-| Version des Abgleichs | 0.10.1 |
+| Version des Abgleichs | 0.10.2 |
 | Version der Benutzeroberfläche | 0.3.0 |
 | Datenbankmigrationen | 61 |
 | Routenregistrierungen | 174 |
@@ -32,4 +32,4 @@ Aus dem Quellbaum gezählt. Die Testzahlen zählen geschriebene Tests, nicht Tes
 | Unit-Tests der Benutzeroberfläche | 705 |
 | End-to-End-Tests der Benutzeroberfläche | 224 |
 | Erledigte Aufgaben | 338 |
-| Offene Aufgaben | 620 |
+| Offene Aufgaben | 632 |

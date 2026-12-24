@@ -23,7 +23,7 @@ Dihitung dari pohon kode sumber. Angka pengujian menghitung pengujian yang ditul
 | Fakta | Nilai |
 |---|---|
 | Versi layanan | 0.3.0 |
-| Versi pencocok | 0.10.1 |
+| Versi pencocok | 0.10.2 |
 | Versi antarmuka pengguna | 0.3.0 |
 | Migrasi pangkalan data | 61 |
 | Pendaftaran rute | 174 |
@@ -32,4 +32,4 @@ Dihitung dari pohon kode sumber. Angka pengujian menghitung pengujian yang ditul
 | Pengujian unit antarmuka pengguna | 705 |
 | Pengujian end-to-end antarmuka pengguna | 224 |
 | Tugas selesai | 338 |
-| Tugas terbuka | 620 |
+| Tugas terbuka | 632 |

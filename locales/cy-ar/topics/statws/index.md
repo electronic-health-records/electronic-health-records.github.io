@@ -23,7 +23,7 @@ Wedi’u cyfrif o’r cod ffynhonnell. Mae ffigurau profion yn cyfrif profion a 
 | Ffaith | Gwerth |
 |---|---|
 | Fersiwn y gwasanaeth | 0.3.0 |
-| Fersiwn y parwr | 0.10.1 |
+| Fersiwn y parwr | 0.10.2 |
 | Fersiwn y rhyngwyneb | 0.3.0 |
 | Mudiadau cronfa ddata | 61 |
 | Cofrestriadau llwybr | 174 |
@@ -32,4 +32,4 @@ Wedi’u cyfrif o’r cod ffynhonnell. Mae ffigurau profion yn cyfrif profion a 
 | Profion uned y rhyngwyneb | 705 |
 | Profion pen-i-ben y rhyngwyneb | 224 |
 | Tasgau wedi’u gwneud | 338 |
-| Tasgau ar agor | 620 |
+| Tasgau ar agor | 632 |

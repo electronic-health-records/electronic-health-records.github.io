@@ -23,7 +23,7 @@ Comptés à partir de l’arborescence des sources. Les chiffres de tests compte
 | Fait | Valeur |
 |---|---|
 | Version du service | 0.3.0 |
-| Version du module de rapprochement | 0.10.1 |
+| Version du module de rapprochement | 0.10.2 |
 | Version de l’interface utilisateur | 0.3.0 |
 | Migrations de base de données | 61 |
 | Déclarations de routes | 174 |
@@ -32,4 +32,4 @@ Comptés à partir de l’arborescence des sources. Les chiffres de tests compte
 | Tests unitaires de l’interface utilisateur | 705 |
 | Tests de bout en bout de l’interface utilisateur | 224 |
 | Tâches terminées | 338 |
-| Tâches ouvertes | 620 |
+| Tâches ouvertes | 632 |

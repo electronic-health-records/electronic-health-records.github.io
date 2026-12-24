@@ -23,7 +23,7 @@ Contados a partir da árvore de código-fonte. Os números de testes contam test
 | Fato | Valor |
 |---|---|
 | Versão do serviço | 0.3.0 |
-| Versão do módulo de correspondência | 0.10.1 |
+| Versão do módulo de correspondência | 0.10.2 |
 | Versão da interface do usuário | 0.3.0 |
 | Migrações do banco de dados | 61 |
 | Registros de rotas | 174 |
@@ -32,4 +32,4 @@ Contados a partir da árvore de código-fonte. Os números de testes contam test
 | Testes unitários da interface do usuário | 705 |
 | Testes de ponta a ponta da interface do usuário | 224 |
 | Tarefas concluídas | 338 |
-| Tarefas abertas | 620 |
+| Tarefas abertas | 632 |

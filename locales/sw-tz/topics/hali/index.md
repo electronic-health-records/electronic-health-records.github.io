@@ -23,7 +23,7 @@ Zimehesabiwa kutoka mti wa msimbo chanzo. Takwimu za majaribio zinahesabu majari
 | Ukweli | Thamani |
 |---|---|
 | Toleo la huduma | 0.3.0 |
-| Toleo la kilinganishi | 0.10.1 |
+| Toleo la kilinganishi | 0.10.2 |
 | Toleo la kiolesura cha mtumiaji | 0.3.0 |
 | Uhamishaji wa hifadhidata | 61 |
 | Usajili wa njia | 174 |
@@ -32,4 +32,4 @@ Zimehesabiwa kutoka mti wa msimbo chanzo. Takwimu za majaribio zinahesabu majari
 | Majaribio ya kipimo cha kiolesura cha mtumiaji | 705 |
 | Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 224 |
 | Kazi zilizokamilika | 338 |
-| Kazi zilizo wazi | 620 |
+| Kazi zilizo wazi | 632 |
